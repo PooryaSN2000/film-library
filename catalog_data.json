@@ -20,7 +20,9 @@
       "Unknown": 2
     },
     "duplicateMovies": 1,
-    "duplicateSeriesFiles": 26
+    "duplicateSeriesFiles": 26,
+    "completeSeriesCount": 47,
+    "incompleteSeriesCount": 19
   },
   "movies": [
     {
@@ -59,7 +61,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Henry Fonda",
+        "Lee J. Cobb",
+        "Martin Balsam"
+      ],
+      "writer": [
+        "Reginald Rose"
+      ],
+      "awards": "Nominated for 3 Oscars. 16 wins & 12 nominations total",
+      "released": "1957-04-10"
     },
     {
       "id": "tt0268978",
@@ -98,7 +110,18 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Russell Crowe",
+        "Ed Harris",
+        "Jennifer Connelly"
+      ],
+      "writer": [
+        "Akiva Goldsman",
+        "Sylvia Nasar"
+      ],
+      "awards": "Won 4 Oscars. 37 wins & 69 nominations total",
+      "released": "2002-01-04"
     },
     {
       "id": "tt32376165",
@@ -136,7 +159,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Idris Elba",
+        "Rebecca Ferguson",
+        "Gabriel Basso"
+      ],
+      "writer": [
+        "Noah Oppenheim"
+      ],
+      "awards": "Nominated for 1 BAFTA Award. 4 wins & 20 nominations total",
+      "released": "2025-10-24"
     },
     {
       "id": "tt18412256",
@@ -175,7 +208,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Cailee Spaeny",
+        "David Jonsson",
+        "Archie Renaux"
+      ],
+      "writer": [
+        "Dan O&apos;Bannon",
+        "Ronald Shusett",
+        "Fede Alvarez"
+      ],
+      "awards": "Nominated for 1 Oscar. 16 wins & 57 nominations total",
+      "released": "2024-08-16"
     },
     {
       "id": "tt1016150",
@@ -214,7 +259,19 @@
         "subs": "",
         "container": "MP4",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Felix Kammerer",
+        "Albrecht Schuch",
+        "Aaron Hilmer"
+      ],
+      "writer": [
+        "Edward Berger",
+        "Lesley Paterson",
+        "Ian Stokell"
+      ],
+      "awards": "Won 4 Oscars. 59 wins & 89 nominations total",
+      "released": "2022-10-28"
     },
     {
       "id": "tt0169547",
@@ -251,7 +308,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Kevin Spacey",
+        "Annette Bening",
+        "Thora Birch"
+      ],
+      "writer": [
+        "Alan Ball"
+      ],
+      "awards": "Won 5 Oscars. 112 wins & 102 nominations total",
+      "released": "1999-10-01"
     },
     {
       "id": "tt0144084",
@@ -290,7 +357,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Christian Bale",
+        "Justin Theroux",
+        "Josh Lucas"
+      ],
+      "writer": [
+        "Bret Easton Ellis",
+        "Mary Harron",
+        "Guinevere Turner"
+      ],
+      "awards": "7 wins & 11 nominations total",
+      "released": "2000-04-14"
     },
     {
       "id": "tt0211915",
@@ -328,7 +407,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Audrey Tautou",
+        "Mathieu Kassovitz",
+        "Rufus"
+      ],
+      "writer": [
+        "Guillaume Laurant",
+        "Jean-Pierre Jeunet"
+      ],
+      "awards": "Nominated for 5 Oscars. 60 wins & 74 nominations total",
+      "released": "2002-02-08"
     },
     {
       "id": "tt2246565",
@@ -368,7 +458,19 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "James Randi",
+        "Penn Jillette",
+        "Teller"
+      ],
+      "writer": [
+        "Justin Weinstein",
+        "Greg O&apos;Toole",
+        "Tyler Measom"
+      ],
+      "awards": "7 wins & 4 nominations total",
+      "released": "2014-11-02"
     },
     {
       "id": "tt17009710",
@@ -407,7 +509,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Sandra Hüller",
+        "Swann Arlaud",
+        "Milo Machado-Graner"
+      ],
+      "writer": [
+        "Justine Triet",
+        "Arthur Harari"
+      ],
+      "awards": "Won 1 Oscar. 132 wins & 192 nominations total",
+      "released": "2024-03-22"
     },
     {
       "id": "tt28607951",
@@ -446,7 +559,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Mikey Madison",
+        "Paul Weissman",
+        "Lindsey Normington"
+      ],
+      "writer": [
+        "Sean Baker"
+      ],
+      "awards": "Won 5 Oscars. 154 wins & 276 nominations total",
+      "released": "2024-11-08"
     },
     {
       "id": "tt26047818",
@@ -484,7 +607,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Sydney Sweeney",
+        "Glen Powell",
+        "Alexandra Shipp"
+      ],
+      "writer": [
+        "Ilana Wolpert",
+        "Will Gluck"
+      ],
+      "awards": "1 win & 5 nominations total",
+      "released": "2023-12-22"
     },
     {
       "id": "tt9663764",
@@ -523,7 +657,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jason Momoa",
+        "Patrick Wilson",
+        "Yahya Abdul-Mateen II"
+      ],
+      "writer": [
+        "David Leslie Johnson-McGoldrick",
+        "James Wan",
+        "Jason Momoa"
+      ],
+      "awards": "1 win & 6 nominations total",
+      "released": "2023-12-22"
     },
     {
       "id": "tt30057084",
@@ -562,7 +708,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Nicole Kidman",
+        "Harris Dickinson",
+        "Antonio Banderas"
+      ],
+      "writer": [
+        "Halina Reijn"
+      ],
+      "awards": "11 wins & 25 nominations total",
+      "released": "2024-12-25"
     },
     {
       "id": "tt26657236",
@@ -601,7 +757,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Chiwetel Ejiofor",
+        "Renate Reinsve",
+        "Mark Duplass"
+      ],
+      "writer": [
+        "Will Soodik",
+        "Kane Parsons"
+      ],
+      "awards": "16 nominations total",
+      "released": "2026-05-29"
     },
     {
       "id": "tt0372784",
@@ -638,7 +805,19 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Christian Bale",
+        "Michael Caine",
+        "Ken Watanabe"
+      ],
+      "writer": [
+        "Bob Kane",
+        "David S. Goyer",
+        "Christopher Nolan"
+      ],
+      "awards": "Nominated for 1 Oscar. 15 wins & 79 nominations total",
+      "released": "2005-06-15"
     },
     {
       "id": "tt2209418",
@@ -678,7 +857,19 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Ethan Hawke",
+        "Julie Delpy",
+        "Seamus Davey-Fitzpatrick"
+      ],
+      "writer": [
+        "Richard Linklater",
+        "Julie Delpy",
+        "Ethan Hawke"
+      ],
+      "awards": "Nominated for 1 Oscar. 20 wins & 65 nominations total",
+      "released": "2013-06-14"
     },
     {
       "id": "tt0112471",
@@ -719,7 +910,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Ethan Hawke",
+        "Julie Delpy",
+        "Andrea Eckert"
+      ],
+      "writer": [
+        "Richard Linklater",
+        "Kim Krizan"
+      ],
+      "awards": "2 wins & 7 nominations total",
+      "released": "1995-01-27"
     },
     {
       "id": "tt0381681",
@@ -759,7 +961,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Ethan Hawke",
+        "Julie Delpy",
+        "Vernon Dobtcheff"
+      ],
+      "writer": [
+        "Richard Linklater",
+        "Julie Delpy",
+        "Ethan Hawke"
+      ],
+      "awards": "Nominated for 1 Oscar. 10 wins & 32 nominations total",
+      "released": "2004-07-30"
     },
     {
       "id": "tt30988739",
@@ -798,7 +1012,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Michael Fassbender",
+        "Gustaf Skarsgård",
+        "Cate Blanchett"
+      ],
+      "writer": [
+        "David Koepp"
+      ],
+      "awards": "3 wins & 22 nominations total",
+      "released": "2025-03-14"
     },
     {
       "id": "tt0947798",
@@ -836,7 +1060,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Natalie Portman",
+        "Mila Kunis",
+        "Vincent Cassel"
+      ],
+      "writer": [
+        "Mark Heyman",
+        "Andres Heinz",
+        "John J. McLaughlin"
+      ],
+      "awards": "Won 1 Oscar. 98 wins & 279 nominations total",
+      "released": "2010-12-17"
     },
     {
       "id": "tt32536315",
@@ -875,7 +1111,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Ethan Hawke",
+        "Bobby Cannavale",
+        "Andrew Scott"
+      ],
+      "writer": [
+        "Robert Kaplow",
+        "Lorenz Hart",
+        "Elizabeth Weiland"
+      ],
+      "awards": "Nominated for 2 Oscars. 17 wins & 74 nominations total",
+      "released": "2025-10-24"
     },
     {
       "id": "tt12300742",
@@ -914,7 +1162,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Emma Stone",
+        "Jesse Plemons",
+        "Aidan Delbis"
+      ],
+      "writer": [
+        "Will Tracy",
+        "Jang Joon-hwan"
+      ],
+      "awards": "Nominated for 4 Oscars. 12 wins & 150 nominations total",
+      "released": "2025-10-31"
     },
     {
       "id": "tt0264464",
@@ -953,7 +1212,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Leonardo DiCaprio",
+        "Tom Hanks",
+        "Christopher Walken"
+      ],
+      "writer": [
+        "Frank Abagnale Jr.",
+        "Stan Redding",
+        "Jeff Nathanson"
+      ],
+      "awards": "Nominated for 2 Oscars. 16 wins & 46 nominations total",
+      "released": "2002-12-25"
     },
     {
       "id": "tt0317248",
@@ -992,7 +1263,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Alexandre Rodrigues",
+        "Leandro Firmino",
+        "Matheus Nachtergaele"
+      ],
+      "writer": [
+        "Bráulio Mantovani",
+        "Paulo Lins"
+      ],
+      "awards": "Nominated for 4 Oscars. 76 wins & 50 nominations total",
+      "released": "2004-02-13"
     },
     {
       "id": "tt17279496",
@@ -1031,7 +1313,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Kirsten Dunst",
+        "Wagner Moura",
+        "Cailee Spaeny"
+      ],
+      "writer": [
+        "Alex Garland"
+      ],
+      "awards": "10 wins & 62 nominations total",
+      "released": "2024-04-12"
     },
     {
       "id": "tt34890576",
@@ -1070,7 +1362,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Tom Rhys Harries",
+        "Tim Faraday",
+        "Naomi Todd"
+      ],
+      "writer": [
+        "Mike Flanagan",
+        "Hossein Amini"
+      ],
+      "awards": "1 nomination total",
+      "released": "2026-10-23"
     },
     {
       "id": "tt32430579",
@@ -1109,7 +1412,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Chris Hemsworth",
+        "Mark Ruffalo",
+        "Barry Keoghan"
+      ],
+      "writer": [
+        "Bart Layton",
+        "Don Winslow"
+      ],
+      "awards": "1 win & 1 nomination total",
+      "released": "2026-02-13"
     },
     {
       "id": "tt15181326",
@@ -1148,7 +1462,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Bill Skarsgård",
+        "Dacre Montgomery",
+        "Al Pacino"
+      ],
+      "writer": [
+        "Austin Kolodney"
+      ],
+      "awards": "3 wins & 3 nominations total",
+      "released": "2026-01-16"
     },
     {
       "id": "tt6263850",
@@ -1187,7 +1511,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Ryan Reynolds",
+        "Hugh Jackman",
+        "Emma Corrin"
+      ],
+      "writer": [
+        "Ryan Reynolds",
+        "Rhett Reese",
+        "Paul Wernick"
+      ],
+      "awards": "31 wins & 71 nominations total",
+      "released": "2024-07-26"
     },
     {
       "id": "tt9362736",
@@ -1225,7 +1561,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jennifer Lawrence",
+        "Robert Pattinson",
+        "Sissy Spacek"
+      ],
+      "writer": [
+        "Enda Walsh",
+        "Lynne Ramsay",
+        "Alice Birch"
+      ],
+      "awards": "Nominated for 1 BAFTA Award. 7 wins & 50 nominations total",
+      "released": "2025-11-07"
     },
     {
       "id": "tt15047880",
@@ -1264,7 +1612,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Emily Blunt",
+        "Josh O&apos;Connor",
+        "Colin Firth"
+      ],
+      "writer": [
+        "David Koepp",
+        "Steven Spielberg"
+      ],
+      "awards": "4 wins & 32 nominations total",
+      "released": "2026-06-12"
     },
     {
       "id": "tt1853728",
@@ -1302,7 +1661,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Jamie Foxx",
+        "Christoph Waltz",
+        "Leonardo DiCaprio"
+      ],
+      "writer": [
+        "Quentin Tarantino"
+      ],
+      "awards": "Won 2 Oscars. 58 wins & 158 nominations total",
+      "released": "2012-12-25"
     },
     {
       "id": "tt11286314",
@@ -1341,7 +1710,18 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Leonardo DiCaprio",
+        "Jennifer Lawrence",
+        "Meryl Streep"
+      ],
+      "writer": [
+        "Adam McKay",
+        "David Sirota"
+      ],
+      "awards": "Nominated for 4 Oscars. 25 wins & 100 nominations total",
+      "released": "2021-12-24"
     },
     {
       "id": "tt0363163",
@@ -1382,7 +1762,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Bruno Ganz",
+        "Alexandra Maria Lara",
+        "Ulrich Matthes"
+      ],
+      "writer": [
+        "Bernd Eichinger",
+        "Joachim Fest",
+        "Traudl Junge"
+      ],
+      "awards": "Nominated for 1 Oscar. 22 wins & 34 nominations total",
+      "released": "2005-04-08"
     },
     {
       "id": "tt31710990",
@@ -1421,7 +1813,14 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jessica Chastain",
+        "Isaac Hernández",
+        "Rupert Friend"
+      ],
+      "writer": [],
+      "awards": "6 nominations total"
     },
     {
       "id": "tt15239678",
@@ -1460,7 +1859,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson"
+      ],
+      "writer": [
+        "Denis Villeneuve",
+        "Jon Spaihts",
+        "Frank Herbert"
+      ],
+      "awards": "Won 2 Oscars. 126 wins & 375 nominations total",
+      "released": "2024-03-01"
     },
     {
       "id": "tt23149780",
@@ -1499,7 +1910,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jude Law",
+        "Ana de Armas",
+        "Vanessa Kirby"
+      ],
+      "writer": [
+        "Noah Pink",
+        "Ron Howard"
+      ],
+      "awards": "1 nomination total",
+      "released": "2025-08-22"
     },
     {
       "id": "tt0338013",
@@ -1538,7 +1960,19 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Jim Carrey",
+        "Kate Winslet",
+        "Tom Wilkinson"
+      ],
+      "writer": [
+        "Charlie Kaufman",
+        "Michel Gondry",
+        "Pierre Bismuth"
+      ],
+      "awards": "Won 1 Oscar. 73 wins & 111 nominations total",
+      "released": "2004-03-19"
     },
     {
       "id": "tt6710474",
@@ -1578,7 +2012,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Michelle Yeoh",
+        "Stephanie Hsu",
+        "Jamie Lee Curtis"
+      ],
+      "writer": [
+        "Daniel Kwan",
+        "Daniel Scheinert"
+      ],
+      "awards": "Won 7 Oscars. 408 wins & 382 nominations total",
+      "released": "2022-04-08"
     },
     {
       "id": "tt0120663",
@@ -1617,7 +2062,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Tom Cruise",
+        "Nicole Kidman",
+        "Todd Field"
+      ],
+      "writer": [
+        "Stanley Kubrick",
+        "Frederic Raphael",
+        "Arthur Schnitzler"
+      ],
+      "awards": "12 wins & 30 nominations total",
+      "released": "1999-07-16"
     },
     {
       "id": "tt16311594",
@@ -1655,7 +2112,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Brad Pitt",
+        "Damson Idris",
+        "Javier Bardem"
+      ],
+      "writer": [
+        "Joseph Kosinski",
+        "Ehren Kruger"
+      ],
+      "awards": "Won 1 Oscar. 34 wins & 134 nominations total",
+      "released": "2025-06-27"
     },
     {
       "id": "tt4465564",
@@ -1696,7 +2164,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Dakota Johnson",
+        "Jamie Dornan",
+        "Eric Johnson"
+      ],
+      "writer": [
+        "Niall Leonard",
+        "E.L. James"
+      ],
+      "awards": "3 wins & 13 nominations total",
+      "released": "2017-02-10"
     },
     {
       "id": "tt4477536",
@@ -1737,7 +2216,18 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Dakota Johnson",
+        "Jamie Dornan",
+        "Eric Johnson"
+      ],
+      "writer": [
+        "Niall Leonard",
+        "E.L. James"
+      ],
+      "awards": "6 wins & 10 nominations total",
+      "released": "2018-02-09"
     },
     {
       "id": "tt2322441",
@@ -1778,7 +2268,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Dakota Johnson",
+        "Jamie Dornan",
+        "Jennifer Ehle"
+      ],
+      "writer": [
+        "Kelly Marcel",
+        "E.L. James"
+      ],
+      "awards": "Nominated for 1 Oscar. 9 wins & 30 nominations total",
+      "released": "2015-02-13"
     },
     {
       "id": "tt0137523",
@@ -1819,7 +2320,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Brad Pitt",
+        "Edward Norton",
+        "Meat Loaf"
+      ],
+      "writer": [
+        "Chuck Palahniuk",
+        "Jim Uhls"
+      ],
+      "awards": "Nominated for 1 Oscar. 12 wins & 38 nominations total",
+      "released": "1999-10-15"
     },
     {
       "id": "tt35410859",
@@ -1857,7 +2369,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Sebastian Stan",
+        "Renate Reinsve",
+        "Lisa Carlehed"
+      ],
+      "writer": [
+        "Cristian Mungiu"
+      ],
+      "awards": "5 wins & 32 nominations total",
+      "released": "2026-10-23"
     },
     {
       "id": "tt0109830",
@@ -1895,7 +2417,18 @@
         "subs": "",
         "container": "MP4",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise"
+      ],
+      "writer": [
+        "Winston Groom",
+        "Eric Roth"
+      ],
+      "awards": "Won 6 Oscars. 51 wins & 74 nominations total",
+      "released": "1994-07-06"
     },
     {
       "id": "tt1312221",
@@ -1934,7 +2467,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Oscar Isaac",
+        "Jacob Elordi",
+        "Christoph Waltz"
+      ],
+      "writer": [
+        "Guillermo del Toro",
+        "Mary Shelley"
+      ],
+      "awards": "Won 3 Oscars. 93 wins & 285 nominations total",
+      "released": "2025-11-07"
     },
     {
       "id": "tt12037194",
@@ -1973,7 +2517,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Anya Taylor-Joy",
+        "Chris Hemsworth",
+        "Tom Burke"
+      ],
+      "writer": [
+        "George Miller",
+        "Nick Lathouris"
+      ],
+      "awards": "29 wins & 129 nominations total",
+      "released": "2024-05-24"
     },
     {
       "id": "tt11564570",
@@ -2012,7 +2567,17 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p WEBRip"
-      }
+      },
+      "cast": [
+        "Daniel Craig",
+        "Edward Norton",
+        "Kate Hudson"
+      ],
+      "writer": [
+        "Rian Johnson"
+      ],
+      "awards": "Nominated for 1 Oscar. 53 wins & 140 nominations total",
+      "released": "2022-12-23"
     },
     {
       "id": "tt2267998",
@@ -2051,7 +2616,17 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Ben Affleck",
+        "Rosamund Pike",
+        "Neil Patrick Harris"
+      ],
+      "writer": [
+        "Gillian Flynn"
+      ],
+      "awards": "Nominated for 1 Oscar. 65 wins & 192 nominations total",
+      "released": "2014-10-03"
     },
     {
       "id": "tt1341338",
@@ -2090,7 +2665,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Sam Rockwell",
+        "Juno Temple",
+        "Haley Lu Richardson"
+      ],
+      "writer": [
+        "Matthew Robinson"
+      ],
+      "awards": "2 wins & 3 nominations total",
+      "released": "2026-02-13"
     },
     {
       "id": "tt0119217",
@@ -2128,7 +2713,18 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Robin Williams",
+        "Matt Damon",
+        "Ben Affleck"
+      ],
+      "writer": [
+        "Matt Damon",
+        "Ben Affleck"
+      ],
+      "awards": "Won 2 Oscars. 25 wins & 61 nominations total",
+      "released": "1998-01-09"
     },
     {
       "id": "tt0099685",
@@ -2169,7 +2765,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Robert De Niro",
+        "Ray Liotta",
+        "Joe Pesci"
+      ],
+      "writer": [
+        "Nicholas Pileggi",
+        "Martin Scorsese"
+      ],
+      "awards": "Won 1 Oscar. 44 wins & 38 nominations total",
+      "released": "1990-09-21"
     },
     {
       "id": "tt0095327",
@@ -2208,7 +2815,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Tsutomu Tatsumi",
+        "Ayano Shiraishi",
+        "Akemi Yamaguchi"
+      ],
+      "writer": [
+        "Akiyuki Nosaka",
+        "Isao Takahata"
+      ],
+      "awards": "3 wins & 1 nomination total",
+      "released": "1989-07-26"
     },
     {
       "id": "tt14905854",
@@ -2247,7 +2865,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jessie Buckley",
+        "Paul Mescal",
+        "Zac Wishart"
+      ],
+      "writer": [
+        "Chloé Zhao",
+        "Maggie O&apos;Farrell"
+      ],
+      "awards": "Won 1 Oscar. 99 wins & 328 nominations total",
+      "released": "2025-12-05"
     },
     {
       "id": "tt0295297",
@@ -2288,7 +2917,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson"
+      ],
+      "writer": [
+        "J.K. Rowling",
+        "Steve Kloves"
+      ],
+      "awards": "Won 1 BAFTA Award. 14 wins & 50 nominations total",
+      "released": "2002-11-15"
     },
     {
       "id": "tt0926084",
@@ -2327,7 +2967,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Daniel Radcliffe",
+        "Emma Watson",
+        "Rupert Grint"
+      ],
+      "writer": [
+        "Steve Kloves",
+        "J.K. Rowling"
+      ],
+      "awards": "Nominated for 2 Oscars. 16 wins & 55 nominations total",
+      "released": "2010-11-19"
     },
     {
       "id": "tt1201607",
@@ -2366,7 +3017,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Daniel Radcliffe",
+        "Emma Watson",
+        "Rupert Grint"
+      ],
+      "writer": [
+        "Steve Kloves",
+        "J.K. Rowling"
+      ],
+      "awards": "Nominated for 3 Oscars. 50 wins & 96 nominations total",
+      "released": "2011-07-15"
     },
     {
       "id": "tt0330373",
@@ -2405,7 +3067,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Daniel Radcliffe",
+        "Emma Watson",
+        "Rupert Grint"
+      ],
+      "writer": [
+        "Steve Kloves",
+        "J.K. Rowling"
+      ],
+      "awards": "Nominated for 1 Oscar. 13 wins & 48 nominations total",
+      "released": "2005-11-18"
     },
     {
       "id": "tt0417741",
@@ -2444,7 +3117,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Daniel Radcliffe",
+        "Emma Watson",
+        "Rupert Grint"
+      ],
+      "writer": [
+        "Steve Kloves",
+        "J.K. Rowling"
+      ],
+      "awards": "Nominated for 1 Oscar. 9 wins & 39 nominations total",
+      "released": "2009-07-15"
     },
     {
       "id": "tt0373889",
@@ -2483,7 +3167,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Daniel Radcliffe",
+        "Emma Watson",
+        "Rupert Grint"
+      ],
+      "writer": [
+        "Michael Goldenberg",
+        "J.K. Rowling"
+      ],
+      "awards": "Nominated for 2 BAFTA Awards. 17 wins & 50 nominations total",
+      "released": "2007-07-11"
     },
     {
       "id": "tt0304141",
@@ -2524,7 +3219,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Daniel Radcliffe",
+        "Emma Watson",
+        "Rupert Grint"
+      ],
+      "writer": [
+        "J.K. Rowling",
+        "Steve Kloves"
+      ],
+      "awards": "Nominated for 2 Oscars. 17 wins & 56 nominations total",
+      "released": "2004-06-04"
     },
     {
       "id": "tt0241527",
@@ -2565,7 +3271,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson"
+      ],
+      "writer": [
+        "J.K. Rowling",
+        "Steve Kloves"
+      ],
+      "awards": "Nominated for 3 Oscars. 20 wins & 75 nominations total",
+      "released": "2001-11-16"
     },
     {
       "id": "tt7526136",
@@ -2604,7 +3321,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Brad Pitt",
+        "J.K. Simmons",
+        "Anna Lambe"
+      ],
+      "writer": [
+        "Cameron Alexander"
+      ],
+      "awards": "1 nomination total",
+      "released": "2026-09-25"
     },
     {
       "id": "tt20215968",
@@ -2643,7 +3370,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Glen Powell",
+        "Adria Arjona",
+        "Austin Amelio"
+      ],
+      "writer": [
+        "Richard Linklater",
+        "Glen Powell",
+        "Skip Hollandsworth"
+      ],
+      "awards": "6 wins & 19 nominations total",
+      "released": "2024-06-07"
     },
     {
       "id": "tt26443616",
@@ -2682,7 +3421,19 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Piper Curda",
+        "Bobby Moynihan",
+        "Jon Hamm"
+      ],
+      "writer": [
+        "Daniel Chong",
+        "Jesse Andrews",
+        "Jordan Harrison"
+      ],
+      "awards": "1 nomination total",
+      "released": "2026-03-06"
     },
     {
       "id": "tt11995650",
@@ -2720,7 +3471,16 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "AnnaSophia Robb",
+        "Toby Kebbell",
+        "Matt Dillon"
+      ],
+      "writer": [
+        "Peter Gamble"
+      ],
+      "released": "2026-11-20"
     },
     {
       "id": "tt31514146",
@@ -2758,7 +3518,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Robert Aramayo",
+        "Maxine Peake",
+        "Somerled Campbell"
+      ],
+      "writer": [
+        "Kirk Jones"
+      ],
+      "awards": "Won 2 BAFTA Awards. 6 wins & 34 nominations total",
+      "released": "2026-04-24"
     },
     {
       "id": "tt1333644",
@@ -2797,7 +3567,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jason Momoa",
+        "Gerard Butler",
+        "Martin Scorsese"
+      ],
+      "writer": [
+        "Louise Kugelberg",
+        "Julian Schnabel",
+        "Nick Tosches"
+      ],
+      "released": "2025-12-11"
     },
     {
       "id": "tt0107207",
@@ -2836,7 +3617,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Daniel Day-Lewis",
+        "Pete Postlethwaite",
+        "Anthony Brophy"
+      ],
+      "writer": [
+        "Gerry Conlon",
+        "Terry George",
+        "Jim Sheridan"
+      ],
+      "awards": "Nominated for 7 Oscars. 7 wins & 41 nominations total",
+      "released": "1994-02-25"
     },
     {
       "id": "tt1375666",
@@ -2875,7 +3668,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page"
+      ],
+      "writer": [
+        "Christopher Nolan"
+      ],
+      "awards": "Won 4 Oscars. 160 wins & 220 nominations total",
+      "released": "2010-07-16"
     },
     {
       "id": "tt0278504",
@@ -2914,7 +3717,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Al Pacino",
+        "Robin Williams",
+        "Hilary Swank"
+      ],
+      "writer": [
+        "Hillary Seitz",
+        "Nikolaj Frobenius",
+        "Erik Skjoldbjærg"
+      ],
+      "awards": "1 win & 11 nominations total",
+      "released": "2002-05-24"
     },
     {
       "id": "tt0816692",
@@ -2954,7 +3769,18 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p"
-      }
+      },
+      "cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Jessica Chastain"
+      ],
+      "writer": [
+        "Jonathan Nolan",
+        "Christopher Nolan"
+      ],
+      "awards": "Won 1 Oscar. 45 wins & 148 nominations total",
+      "released": "2014-11-07"
     },
     {
       "id": "tt6019206",
@@ -2993,7 +3819,18 @@
         "subs": "SoftSub",
         "container": "MP4",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Vivica A. Fox",
+        "Ambrosia Kelley",
+        "Michael Parks"
+      ],
+      "writer": [
+        "Quentin Tarantino",
+        "Uma Thurman"
+      ],
+      "awards": ". See the Top 250 movies as rated by IMDb users",
+      "released": "2025-12-05"
     },
     {
       "id": "tt5537002",
@@ -3032,7 +3869,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Leonardo DiCaprio",
+        "Robert De Niro",
+        "Lily Gladstone"
+      ],
+      "writer": [
+        "Eric Roth",
+        "Martin Scorsese",
+        "David Grann"
+      ],
+      "awards": "Nominated for 10 Oscars. 142 wins & 427 nominations total",
+      "released": "2023-10-20"
     },
     {
       "id": "tt8946378",
@@ -3071,7 +3920,17 @@
         "subs": "",
         "container": "MP4",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Daniel Craig",
+        "Chris Evans",
+        "Ana de Armas"
+      ],
+      "writer": [
+        "Rian Johnson"
+      ],
+      "awards": "Nominated for 1 Oscar. 52 wins & 114 nominations total",
+      "released": "2019-11-27"
     },
     {
       "id": "tt35511966",
@@ -3111,7 +3970,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Penélope Cruz",
+        "Glenn Close",
+        "Miguel Bernardeau"
+      ],
+      "writer": [
+        "Javier Ambrossi",
+        "Javier Calvo",
+        "Alberto Conejero"
+      ],
+      "awards": "4 wins & 6 nominations total",
+      "released": "2026-12-02"
     },
     {
       "id": "tt32204858",
@@ -3149,7 +4020,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Leonie Benesch",
+        "Sonja Riesen",
+        "Alireza Bayram"
+      ],
+      "writer": [
+        "Petra Biondina Volpe"
+      ],
+      "awards": "9 wins & 8 nominations total",
+      "released": "2025-02-27"
     },
     {
       "id": "tt19653180",
@@ -3186,7 +4067,18 @@
         "subs": "",
         "container": "MP4",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Taraneh Alidoosti",
+        "Saeed Poursamimi",
+        "Navid Mohammadzadeh"
+      ],
+      "writer": [
+        "Saeed Roustayi",
+        "Azad Jafarian"
+      ],
+      "awards": "4 wins & 5 nominations total",
+      "released": "2022-08-24"
     },
     {
       "id": "tt0118799",
@@ -3225,7 +4117,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Roberto Benigni",
+        "Nicoletta Braschi",
+        "Giorgio Cantarini"
+      ],
+      "writer": [
+        "Vincenzo Cerami",
+        "Roberto Benigni"
+      ],
+      "awards": "Won 3 Oscars. 72 wins & 52 nominations total",
+      "released": "1997-12-20"
     },
     {
       "id": "tt0110413",
@@ -3267,7 +4170,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Jean Reno",
+        "Gary Oldman",
+        "Natalie Portman"
+      ],
+      "writer": [
+        "Luc Besson"
+      ],
+      "awards": "5 wins & 16 nominations total",
+      "released": "1994-11-18"
     },
     {
       "id": "tt32916440",
@@ -3306,7 +4219,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Timothée Chalamet",
+        "Gwyneth Paltrow",
+        "Odessa A&apos;zion"
+      ],
+      "writer": [
+        "Ronald Bronstein",
+        "Josh Safdie"
+      ],
+      "awards": "Nominated for 9 Oscars. 44 wins & 302 nominations total",
+      "released": "2025-12-25"
     },
     {
       "id": "tt13651794",
@@ -3344,7 +4268,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Natalie Portman",
+        "Chris Tenzis",
+        "Charles Melton"
+      ],
+      "writer": [
+        "Samy Burch",
+        "Alex Mechanik"
+      ],
+      "awards": "Nominated for 1 Oscar. 44 wins & 185 nominations total",
+      "released": "2023-12-01"
     },
     {
       "id": "tt28014327",
@@ -3384,7 +4319,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Ryan Reynolds",
+        "Kenneth Branagh",
+        "Marcin Dorocinski"
+      ],
+      "writer": [
+        "John Francis Daley",
+        "Jonathan Goldstein"
+      ],
+      "released": "2026-09-04"
     },
     {
       "id": "tt11378946",
@@ -3423,7 +4368,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Jaafar Jackson",
+        "Nia Long",
+        "Colman Domingo"
+      ],
+      "writer": [
+        "John Logan"
+      ],
+      "awards": "16 wins & 22 nominations total",
+      "released": "2026-04-24"
     },
     {
       "id": "tt0405159",
@@ -3461,7 +4416,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Hilary Swank",
+        "Clint Eastwood",
+        "Morgan Freeman"
+      ],
+      "writer": [
+        "Paul Haggis",
+        "F.X. Toole"
+      ],
+      "awards": "Won 4 Oscars. 68 wins & 86 nominations total",
+      "released": "2005-01-28"
     },
     {
       "id": "tt9603208",
@@ -3502,7 +4468,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Tom Cruise",
+        "Hayley Atwell",
+        "Ving Rhames"
+      ],
+      "writer": [
+        "Christopher McQuarrie",
+        "Erik Jendresen",
+        "Bruce Geller"
+      ],
+      "awards": "40 wins & 44 nominations total",
+      "released": "2025-05-23"
     },
     {
       "id": "tt0485947",
@@ -3543,7 +4521,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Jared Leto",
+        "Sarah Polley",
+        "Diane Kruger"
+      ],
+      "writer": [
+        "Jaco Van Dormael"
+      ],
+      "awards": "17 wins & 7 nominations total",
+      "released": "2013-09-26"
     },
     {
       "id": "tt15671028",
@@ -3581,7 +4569,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEBRip"
-      }
+      },
+      "cast": [
+        "Jennifer Lawrence",
+        "Andrew Barth Feldman",
+        "Laura Benanti"
+      ],
+      "writer": [
+        "Gene Stupnitsky",
+        "John Phillips"
+      ],
+      "awards": "1 win & 10 nominations total",
+      "released": "2023-06-23"
     },
     {
       "id": "tt1527793",
@@ -3620,7 +4619,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Lee Byung-hun",
+        "Son Ye-jin",
+        "Woo Seung Kim"
+      ],
+      "writer": [
+        "Donald E. Westlake",
+        "Park Chan-wook",
+        "Lee Kyoung-mi"
+      ],
+      "awards": "23 wins & 109 nominations total",
+      "released": "2026-01-16"
     },
     {
       "id": "tt29567915",
@@ -3659,7 +4670,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Rami Malek",
+        "Russell Crowe",
+        "Michael Shannon"
+      ],
+      "writer": [
+        "James Vanderbilt",
+        "Jack El-Hai"
+      ],
+      "awards": "4 wins & 20 nominations total",
+      "released": "2025-11-07"
     },
     {
       "id": "tt37287335",
@@ -3697,7 +4719,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson"
+      ],
+      "writer": [
+        "Curry Barker"
+      ],
+      "awards": "10 wins & 13 nominations total",
+      "released": "2026-05-15"
     },
     {
       "id": "tt30144839",
@@ -3735,7 +4767,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Leonardo DiCaprio",
+        "Sean Penn",
+        "Benicio Del Toro"
+      ],
+      "writer": [
+        "Paul Thomas Anderson",
+        "Thomas Pynchon"
+      ],
+      "awards": "Won 6 Oscars. 292 wins & 510 nominations total",
+      "released": "2025-09-26"
     },
     {
       "id": "tt0073486",
@@ -3772,7 +4815,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Jack Nicholson",
+        "Louise Fletcher",
+        "Michael Berryman"
+      ],
+      "writer": [
+        "Lawrence Hauben",
+        "Bo Goldman",
+        "Ken Kesey"
+      ],
+      "awards": "Won 5 Oscars. 38 wins & 15 nominations total",
+      "released": "1975-11-21"
     },
     {
       "id": "tt15398776",
@@ -3811,7 +4866,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Cillian Murphy",
+        "Emily Blunt",
+        "Matt Damon"
+      ],
+      "writer": [
+        "Christopher Nolan",
+        "Kai Bird",
+        "Martin Sherwin"
+      ],
+      "awards": "Won 7 Oscars. 370 wins & 378 nominations total",
+      "released": "2023-07-21"
     },
     {
       "id": "tt36589928",
@@ -3850,7 +4917,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jaeden Martell",
+        "Asa Butterfield",
+        "Chris Bauer"
+      ],
+      "writer": [
+        "Ricky Camilleri",
+        "Oscar Boyson"
+      ],
+      "awards": "2 nominations total",
+      "released": "2026-06-01"
     },
     {
       "id": "tt34385689",
@@ -3889,7 +4967,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Adam Driver",
+        "Scarlett Johansson",
+        "Miles Teller"
+      ],
+      "writer": [
+        "James Gray"
+      ],
+      "awards": "1 win & 3 nominations total",
+      "released": "2026-11-20"
     },
     {
       "id": "tt6751668",
@@ -3927,7 +5015,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Song Kang-ho",
+        "Lee Sun-kyun",
+        "Cho Yeo-jeong"
+      ],
+      "writer": [
+        "Bong Joon Ho",
+        "Han Jin-won"
+      ],
+      "awards": "Won 4 Oscars. 309 wins & 261 nominations total",
+      "released": "2019-11-08"
     },
     {
       "id": "tt15574124",
@@ -3966,7 +5065,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Cillian Murphy",
+        "Rebecca Ferguson",
+        "Tim Roth"
+      ],
+      "writer": [
+        "Steven Knight"
+      ],
+      "awards": "1 win & 5 nominations total",
+      "released": "2026-03-20"
     },
     {
       "id": "tt14230458",
@@ -4005,7 +5114,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Emma Stone",
+        "Mark Ruffalo",
+        "Willem Dafoe"
+      ],
+      "writer": [
+        "Tony McNamara",
+        "Alasdair Gray"
+      ],
+      "awards": "Won 4 Oscars. 121 wins & 427 nominations total",
+      "released": "2023-12-22"
     },
     {
       "id": "tt37803364",
@@ -4043,7 +5163,18 @@
         "subs": "SoftSub",
         "container": "MP4",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jeon Do-yeon",
+        "Sul Kyung-gu",
+        "Zo In-sung"
+      ],
+      "writer": [
+        "Lee Chang-dong",
+        "Jungmi Oh"
+      ],
+      "awards": "2 nominations total",
+      "released": "2026-11-06"
     },
     {
       "id": "tt31227572",
@@ -4082,7 +5213,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Elle Fanning",
+        "Dimitrius Schuster-Koloamatangi",
+        "Ravi Narayan"
+      ],
+      "writer": [
+        "Patrick Aison",
+        "Dan Trachtenberg",
+        "Jim Thomas"
+      ],
+      "awards": "5 wins & 27 nominations total",
+      "released": "2025-11-07"
     },
     {
       "id": "tt12042730",
@@ -4124,7 +5267,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Ryan Gosling",
+        "Sandra Hüller",
+        "James Ortiz"
+      ],
+      "writer": [
+        "Drew Goddard",
+        "Andy Weir"
+      ],
+      "awards": "26 wins & 141 nominations total",
+      "released": "2026-03-20"
     },
     {
       "id": "tt0110912",
@@ -4165,7 +5319,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "John Travolta",
+        "Uma Thurman",
+        "Samuel L. Jackson"
+      ],
+      "writer": [
+        "Quentin Tarantino",
+        "Roger Avary"
+      ],
+      "awards": "Won 1 Oscar. 69 wins & 73 nominations total",
+      "released": "1994-10-14"
     },
     {
       "id": "tt0095953",
@@ -4204,7 +5369,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Dustin Hoffman",
+        "Tom Cruise",
+        "Valeria Golino"
+      ],
+      "writer": [
+        "Barry Morrow",
+        "Ron Bass"
+      ],
+      "awards": "Won 4 Oscars. 27 wins & 27 nominations total",
+      "released": "1988-12-16"
     },
     {
       "id": "tt35538033",
@@ -4243,7 +5419,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Austin Abrams",
+        "Paul Walter Hauser",
+        "Zach Cherry"
+      ],
+      "writer": [
+        "Zach Cregger",
+        "Shay Hatten"
+      ],
+      "released": "2026-09-18"
     },
     {
       "id": "tt17351924",
@@ -4281,7 +5467,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Barry Keoghan",
+        "Jacob Elordi",
+        "Rosamund Pike"
+      ],
+      "writer": [
+        "Emerald Fennell"
+      ],
+      "awards": "Nominated for 5 BAFTA Awards. 18 wins & 110 nominations total",
+      "released": "2023-12-22"
     },
     {
       "id": "tt0120815",
@@ -4319,7 +5515,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Tom Hanks",
+        "Matt Damon",
+        "Tom Sizemore"
+      ],
+      "writer": [
+        "Robert Rodat"
+      ],
+      "awards": "Won 5 Oscars. 79 wins & 75 nominations total",
+      "released": "1998-07-24"
     },
     {
       "id": "tt0086250",
@@ -4359,7 +5565,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Al Pacino",
+        "Michelle Pfeiffer",
+        "Steven Bauer"
+      ],
+      "writer": [
+        "Oliver Stone",
+        "Howard Hawks",
+        "Ben Hecht"
+      ],
+      "awards": "1 win & 9 nominations total",
+      "released": "1983-12-09"
     },
     {
       "id": "tt0108052",
@@ -4398,7 +5616,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Liam Neeson",
+        "Ralph Fiennes",
+        "Ben Kingsley"
+      ],
+      "writer": [
+        "Thomas Keneally",
+        "Steven Zaillian"
+      ],
+      "awards": "Won 7 Oscars. 91 wins & 49 nominations total",
+      "released": "1994-02-04"
     },
     {
       "id": "tt8036976",
@@ -4437,7 +5666,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Rachel McAdams",
+        "Dylan O&apos;Brien",
+        "Edyll"
+      ],
+      "writer": [
+        "Damian Shannon",
+        "Mark Swift"
+      ],
+      "awards": "8 nominations total",
+      "released": "2026-01-30"
     },
     {
       "id": "tt27714581",
@@ -4474,7 +5714,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Renate Reinsve",
+        "Stellan Skarsgård",
+        "Inga Ibsdotter Lilleaas"
+      ],
+      "writer": [
+        "Eskil Vogt",
+        "Joachim Trier"
+      ],
+      "awards": "Won 1 Oscar. 84 wins & 314 nominations total",
+      "released": "2025-08-20"
     },
     {
       "id": "tt0114369",
@@ -4513,7 +5764,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Morgan Freeman",
+        "Brad Pitt",
+        "Kevin Spacey"
+      ],
+      "writer": [
+        "Andrew Kevin Walker"
+      ],
+      "awards": "Nominated for 1 Oscar. 29 wins & 44 nominations total",
+      "released": "1995-09-22"
     },
     {
       "id": "tt1130884",
@@ -4553,7 +5814,18 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p"
-      }
+      },
+      "cast": [
+        "Leonardo DiCaprio",
+        "Emily Mortimer",
+        "Mark Ruffalo"
+      ],
+      "writer": [
+        "Laeta Kalogridis",
+        "Dennis Lehane"
+      ],
+      "awards": "11 wins & 66 nominations total",
+      "released": "2010-02-19"
     },
     {
       "id": "tt27196021",
@@ -4590,7 +5862,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Cillian Murphy",
+        "Eileen Walsh",
+        "Emily Watson"
+      ],
+      "writer": [
+        "Enda Walsh",
+        "Claire Keegan"
+      ],
+      "awards": "4 wins & 12 nominations total",
+      "released": "2024-11-08"
     },
     {
       "id": "tt22084616",
@@ -4628,7 +5911,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Tom Holland",
+        "Zendaya",
+        "Mark Ruffalo"
+      ],
+      "writer": [
+        "Chris McKenna",
+        "Erik Sommers",
+        "Stan Lee"
+      ],
+      "awards": "1 nomination total",
+      "released": "2026-07-31"
     },
     {
       "id": "tt10872600",
@@ -4667,7 +5962,19 @@
         "subs": "",
         "container": "MP4",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Tom Holland",
+        "Zendaya",
+        "Benedict Cumberbatch"
+      ],
+      "writer": [
+        "Chris McKenna",
+        "Erik Sommers",
+        "Stan Lee"
+      ],
+      "awards": "Nominated for 1 Oscar. 36 wins & 72 nominations total",
+      "released": "2021-12-17"
     },
     {
       "id": "tt0245429",
@@ -4706,7 +6013,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Miyu Irino",
+        "Rumi Hiiragi",
+        "Mari Natsuki"
+      ],
+      "writer": [
+        "Hayao Miyazaki"
+      ],
+      "awards": "Won 1 Oscar. 58 wins & 31 nominations total",
+      "released": "2003-03-28"
     },
     {
       "id": "tt33247023",
@@ -4744,7 +6061,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Dakota Johnson",
+        "Adria Arjona",
+        "Kyle Marvin"
+      ],
+      "writer": [
+        "Michael Angelo Covino",
+        "Kyle Marvin"
+      ],
+      "awards": "1 win & 11 nominations total",
+      "released": "2025-09-05"
     },
     {
       "id": "tt31723358",
@@ -4783,7 +6111,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Gabriela Andrada",
+        "Mario Ermito",
+        "Celia Freijeiro"
+      ],
+      "writer": [
+        "Ivy Hesh",
+        "Vivien Dakota",
+        "Marina Martín Laguna"
+      ],
+      "released": "2025-09-30"
     },
     {
       "id": "tt35520315",
@@ -4820,7 +6159,17 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jay Stratton",
+        "Luis Elizondo",
+        "Harold Puthoff"
+      ],
+      "writer": [
+        "Dan Farah"
+      ],
+      "awards": "1 win total",
+      "released": "2025-11-21"
     },
     {
       "id": "tt8999762",
@@ -4857,7 +6206,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Adrien Brody",
+        "Felicity Jones",
+        "Guy Pearce"
+      ],
+      "writer": [
+        "Brady Corbet",
+        "Mona Fastvold"
+      ],
+      "awards": "Won 3 Oscars. 140 wins & 362 nominations total",
+      "released": "2025-01-24"
     },
     {
       "id": "tt0468569",
@@ -4895,7 +6255,19 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Christian Bale",
+        "Heath Ledger",
+        "Aaron Eckhart"
+      ],
+      "writer": [
+        "Jonathan Nolan",
+        "Christopher Nolan",
+        "David S. Goyer"
+      ],
+      "awards": "Won 2 Oscars. 164 wins & 165 nominations total",
+      "released": "2008-07-18"
     },
     {
       "id": "tt1345836",
@@ -4933,7 +6305,19 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Christian Bale",
+        "Tom Hardy",
+        "Anne Hathaway"
+      ],
+      "writer": [
+        "Jonathan Nolan",
+        "Christopher Nolan",
+        "David S. Goyer"
+      ],
+      "awards": "Nominated for 1 BAFTA Award. 45 wins & 104 nominations total",
+      "released": "2012-07-20"
     },
     {
       "id": "tt0407887",
@@ -4972,7 +6356,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Leonardo DiCaprio",
+        "Matt Damon",
+        "Jack Nicholson"
+      ],
+      "writer": [
+        "William Monahan",
+        "Alan Mak",
+        "Felix Chong"
+      ],
+      "awards": "Won 4 Oscars. 100 wins & 141 nominations total",
+      "released": "2006-10-06"
     },
     {
       "id": "tt33071426",
@@ -5011,7 +6407,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Zendaya",
+        "Robert Pattinson",
+        "Alana Haim"
+      ],
+      "writer": [
+        "Kristoffer Borgli"
+      ],
+      "awards": "8 nominations total",
+      "released": "2026-04-03"
     },
     {
       "id": "tt27165187",
@@ -5050,7 +6456,16 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Anne Hathaway",
+        "Ewan McGregor",
+        "Maisy Stella"
+      ],
+      "writer": [
+        "David Robert Mitchell"
+      ],
+      "released": "2026-08-14"
     },
     {
       "id": "tt0070047",
@@ -5087,7 +6502,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Ellen Burstyn",
+        "Max von Sydow",
+        "Linda Blair"
+      ],
+      "writer": [
+        "William Peter Blatty"
+      ],
+      "awards": "Won 2 Oscars. 18 wins & 21 nominations total",
+      "released": "1973-12-26"
     },
     {
       "id": "tt1684562",
@@ -5126,7 +6551,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Ryan Gosling",
+        "Emily Blunt",
+        "Aaron Taylor-Johnson"
+      ],
+      "writer": [
+        "Glen A. Larson",
+        "Drew Pearce"
+      ],
+      "awards": "25 wins & 48 nominations total",
+      "released": "2024-05-03"
     },
     {
       "id": "tt10272386",
@@ -5164,7 +6600,18 @@
         "subs": "",
         "container": "MP4",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Anthony Hopkins",
+        "Olivia Colman",
+        "Mark Gatiss"
+      ],
+      "writer": [
+        "Christopher Hampton",
+        "Florian Zeller"
+      ],
+      "awards": "Won 2 Oscars. 39 wins & 171 nominations total",
+      "released": "2021-02-26"
     },
     {
       "id": "tt0119174",
@@ -5203,7 +6650,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Michael Douglas",
+        "Deborah Kara Unger",
+        "Sean Penn"
+      ],
+      "writer": [
+        "John Brancato",
+        "Michael Ferris"
+      ],
+      "awards": "1 nomination total",
+      "released": "1997-09-12"
     },
     {
       "id": "tt0068646",
@@ -5243,7 +6701,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Marlon Brando",
+        "Al Pacino",
+        "James Caan"
+      ],
+      "writer": [
+        "Mario Puzo",
+        "Francis Ford Coppola"
+      ],
+      "awards": "Won 3 Oscars. 31 wins & 31 nominations total",
+      "released": "1972-03-24"
     },
     {
       "id": "tt0071562",
@@ -5283,7 +6752,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Al Pacino",
+        "Robert De Niro",
+        "Robert Duvall"
+      ],
+      "writer": [
+        "Francis Ford Coppola",
+        "Mario Puzo"
+      ],
+      "awards": "Won 6 Oscars. 17 wins & 21 nominations total",
+      "released": "1974-12-18"
     },
     {
       "id": "tt0060196",
@@ -5325,7 +6805,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Clint Eastwood",
+        "Eli Wallach",
+        "Lee Van Cleef"
+      ],
+      "writer": [
+        "Luciano Vincenzoni",
+        "Sergio Leone",
+        "Agenore Incrocci"
+      ],
+      "awards": "2 wins & 5 nominations total",
+      "released": "1967-12-29"
     },
     {
       "id": "tt1343092",
@@ -5363,7 +6855,19 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Leonardo DiCaprio",
+        "Carey Mulligan",
+        "Joel Edgerton"
+      ],
+      "writer": [
+        "Baz Luhrmann",
+        "Craig Pearce",
+        "F. Scott Fitzgerald"
+      ],
+      "awards": "Won 2 Oscars. 51 wins & 86 nominations total",
+      "released": "2013-05-10"
     },
     {
       "id": "tt0120689",
@@ -5402,7 +6906,18 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Tom Hanks",
+        "Michael Clarke Duncan",
+        "David Morse"
+      ],
+      "writer": [
+        "Stephen King",
+        "Frank Darabont"
+      ],
+      "awards": "Nominated for 4 Oscars. 15 wins & 37 nominations total",
+      "released": "1999-12-10"
     },
     {
       "id": "tt14849194",
@@ -5440,7 +6955,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Paul Giamatti",
+        "Da&apos;Vine Joy Randolph",
+        "Dominic Sessa"
+      ],
+      "writer": [
+        "David Hemingson"
+      ],
+      "awards": "Won 1 Oscar. 137 wins & 211 nominations total",
+      "released": "2023-11-10"
     },
     {
       "id": "tt27543632",
@@ -5479,7 +7004,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Sydney Sweeney",
+        "Amanda Seyfried",
+        "Brandon Sklenar"
+      ],
+      "writer": [
+        "Rebecca Sonnenshine",
+        "Freida McFadden"
+      ],
+      "awards": "1 win & 11 nominations total",
+      "released": "2025-12-19"
     },
     {
       "id": "tt14173636",
@@ -5520,7 +7056,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Seth Rogen",
+        "Olivia Wilde",
+        "Penélope Cruz"
+      ],
+      "writer": [
+        "Cesc Gay",
+        "Will McCormack",
+        "Rashida Jones"
+      ],
+      "awards": "2 wins & 8 nominations total",
+      "released": "2026-07-10"
     },
     {
       "id": "tt10374610",
@@ -5558,7 +7106,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Cooper Hoffman",
+        "David Jonsson",
+        "Garrett Wareing"
+      ],
+      "writer": [
+        "JT Mollner",
+        "Stephen King"
+      ],
+      "awards": "5 wins & 20 nominations total",
+      "released": "2025-09-12"
     },
     {
       "id": "tt0120737",
@@ -5599,7 +7158,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Orlando Bloom"
+      ],
+      "writer": [
+        "J.R.R. Tolkien",
+        "Fran Walsh",
+        "Philippa Boyens"
+      ],
+      "awards": "Won 4 Oscars. 126 wins & 127 nominations total",
+      "released": "2001-12-19"
     },
     {
       "id": "tt0167260",
@@ -5640,7 +7211,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Elijah Wood",
+        "Viggo Mortensen",
+        "Ian McKellen"
+      ],
+      "writer": [
+        "J.R.R. Tolkien",
+        "Fran Walsh",
+        "Philippa Boyens"
+      ],
+      "awards": "Won 11 Oscars. 215 wins & 124 nominations total",
+      "released": "2003-12-17"
     },
     {
       "id": "tt0167261",
@@ -5681,7 +7264,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen"
+      ],
+      "writer": [
+        "J.R.R. Tolkien",
+        "Fran Walsh",
+        "Philippa Boyens"
+      ],
+      "awards": "Won 2 Oscars. 132 wins & 139 nominations total",
+      "released": "2002-12-18"
     },
     {
       "id": "tt0133093",
@@ -5722,7 +7317,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Keanu Reeves",
+        "Laurence Fishburne",
+        "Carrie-Anne Moss"
+      ],
+      "writer": [
+        "Lilly Wachowski",
+        "Lana Wachowski"
+      ],
+      "awards": "Won 4 Oscars. 42 wins & 52 nominations total",
+      "released": "1999-03-31"
     },
     {
       "id": "tt9764362",
@@ -5761,7 +7367,18 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p WEBRip"
-      }
+      },
+      "cast": [
+        "Ralph Fiennes",
+        "Anya Taylor-Joy",
+        "Nicholas Hoult"
+      ],
+      "writer": [
+        "Seth Reiss",
+        "Will Tracy"
+      ],
+      "awards": "2 wins & 68 nominations total",
+      "released": "2022-11-18"
     },
     {
       "id": "tt33764258",
@@ -5802,7 +7419,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway"
+      ],
+      "writer": [
+        "Christopher Nolan",
+        "Homer"
+      ],
+      "awards": "4 wins total",
+      "released": "2026-07-17"
     },
     {
       "id": "tt36482679",
@@ -5841,7 +7469,14 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Karina Arroyave",
+        "Tommy Bayiokos",
+        "Steve Buscemi"
+      ],
+      "writer": [],
+      "released": "2026-01-27"
     },
     {
       "id": "tt4364194",
@@ -5881,7 +7516,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Zack Gottsagen",
+        "Ann Pierce",
+        "Dakota Johnson"
+      ],
+      "writer": [
+        "Tyler Nilson",
+        "Michael Schwartz"
+      ],
+      "awards": "21 wins & 16 nominations total",
+      "released": "2019-08-23"
     },
     {
       "id": "tt0253474",
@@ -5922,7 +7568,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Adrien Brody",
+        "Thomas Kretschmann",
+        "Frank Finlay"
+      ],
+      "writer": [
+        "Ronald Harwood",
+        "Wladyslaw Szpilman"
+      ],
+      "awards": "Won 3 Oscars. 57 wins & 74 nominations total",
+      "released": "2003-03-28"
     },
     {
       "id": "tt0482571",
@@ -5961,7 +7618,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Christian Bale",
+        "Hugh Jackman",
+        "Scarlett Johansson"
+      ],
+      "writer": [
+        "Jonathan Nolan",
+        "Christopher Nolan",
+        "Christopher Priest"
+      ],
+      "awards": "Nominated for 2 Oscars. 6 wins & 44 nominations total",
+      "released": "2006-10-20"
     },
     {
       "id": "tt27706593",
@@ -6000,7 +7669,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Matthew McConaughey",
+        "Angelina LookingGlass",
+        "Kurt Russell"
+      ],
+      "writer": [
+        "Andrew Patterson"
+      ],
+      "awards": "1 nomination total",
+      "released": "2026-08-21"
     },
     {
       "id": "tt27847051",
@@ -6039,7 +7718,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Robson Andrade",
+        "Rubens Santos",
+        "Licínio Januário"
+      ],
+      "writer": [
+        "Kleber Mendonça Filho"
+      ],
+      "awards": "Nominated for 4 Oscars. 108 wins & 173 nominations total",
+      "released": "2025-11-06"
     },
     {
       "id": "tt0111161",
@@ -6078,7 +7767,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Tim Robbins",
+        "Morgan Freeman",
+        "Bob Gunton"
+      ],
+      "writer": [
+        "Stephen King",
+        "Frank Darabont"
+      ],
+      "awards": "Nominated for 7 Oscars. 21 wins & 43 nominations total",
+      "released": "1994-10-14"
     },
     {
       "id": "tt32565993",
@@ -6117,7 +7817,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Hugh Jackman",
+        "Brett Goldstein",
+        "Patrick Stewart"
+      ],
+      "writer": [
+        "Craig Mazin",
+        "Leonie Swann"
+      ],
+      "awards": "1 win & 1 nomination total",
+      "released": "2026-05-08"
     },
     {
       "id": "tt0102926",
@@ -6158,7 +7869,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Jodie Foster",
+        "Anthony Hopkins",
+        "Scott Glenn"
+      ],
+      "writer": [
+        "Thomas Harris",
+        "Ted Tally"
+      ],
+      "awards": "Won 5 Oscars. 71 wins & 50 nominations total",
+      "released": "1991-02-14"
     },
     {
       "id": "tt1285016",
@@ -6196,7 +7918,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Jesse Eisenberg",
+        "Andrew Garfield",
+        "Justin Timberlake"
+      ],
+      "writer": [
+        "Aaron Sorkin",
+        "Ben Mezrich"
+      ],
+      "awards": "Won 3 Oscars. 174 wins & 188 nominations total",
+      "released": "2010-10-01"
     },
     {
       "id": "tt17526714",
@@ -6235,7 +7968,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Demi Moore",
+        "Margaret Qualley",
+        "Dennis Quaid"
+      ],
+      "writer": [
+        "Coralie Fargeat"
+      ],
+      "awards": "Won 1 Oscar. 149 wins & 290 nominations total",
+      "released": "2024-09-20"
     },
     {
       "id": "tt0362227",
@@ -6274,7 +8017,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Tom Hanks",
+        "Catherine Zeta-Jones",
+        "Chi McBride"
+      ],
+      "writer": [
+        "Andrew Niccol",
+        "Sacha Gervasi",
+        "Jeff Nathanson"
+      ],
+      "awards": "7 wins & 8 nominations total",
+      "released": "2004-06-18"
     },
     {
       "id": "tt0120382",
@@ -6312,7 +8067,17 @@
         "subs": "",
         "container": "MP4",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Jim Carrey",
+        "Ed Harris",
+        "Laura Linney"
+      ],
+      "writer": [
+        "Andrew Niccol"
+      ],
+      "awards": "Nominated for 3 Oscars. 42 wins & 69 nominations total",
+      "released": "1998-06-05"
     },
     {
       "id": "tt11235772",
@@ -6351,7 +8116,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Sydney Sweeney",
+        "Justice Smith",
+        "Ben Hardy"
+      ],
+      "writer": [
+        "Michael Mohan"
+      ],
+      "awards": "1 nomination total",
+      "released": "2021-09-10"
     },
     {
       "id": "tt29623480",
@@ -6390,7 +8165,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Lupita Nyong&apos;o",
+        "Pedro Pascal",
+        "Kit Connor"
+      ],
+      "writer": [
+        "Chris Sanders",
+        "Peter Brown"
+      ],
+      "awards": "Nominated for 3 Oscars. 96 wins & 108 nominations total",
+      "released": "2024-09-27"
     },
     {
       "id": "tt7160372",
@@ -6429,7 +8215,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Christian Friedel",
+        "Sandra Hüller",
+        "Johann Karthaus"
+      ],
+      "writer": [
+        "Jonathan Glazer",
+        "Martin Amis"
+      ],
+      "awards": "Won 2 Oscars. 73 wins & 187 nominations total",
+      "released": "2024-02-20"
     },
     {
       "id": "tt33095251",
@@ -6468,7 +8265,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Dominic Sessa",
+        "Antonio Banderas",
+        "Emilia Jones"
+      ],
+      "writer": [
+        "Todd Bartels",
+        "Lou Howe",
+        "Matt Johnson"
+      ],
+      "released": "2026-08-21"
     },
     {
       "id": "tt1745960",
@@ -6506,7 +8314,19 @@
         "subs": "",
         "container": "MP4",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Tom Cruise",
+        "Jennifer Connelly",
+        "Miles Teller"
+      ],
+      "writer": [
+        "Ehren Kruger",
+        "Eric Warren Singer",
+        "Christopher McQuarrie"
+      ],
+      "awards": "Won 1 Oscar. 114 wins & 237 nominations total",
+      "released": "2022-05-27"
     },
     {
       "id": "tt29355505",
@@ -6546,7 +8366,18 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Tom Hanks",
+        "Tim Allen",
+        "Joan Cusack"
+      ],
+      "writer": [
+        "Andrew Stanton",
+        "McKenna Harris"
+      ],
+      "awards": "4 nominations total",
+      "released": "2026-06-19"
     },
     {
       "id": "tt0434409",
@@ -6585,7 +8416,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Hugo Weaving",
+        "Natalie Portman",
+        "Rupert Graves"
+      ],
+      "writer": [
+        "Lilly Wachowski",
+        "Lana Wachowski",
+        "David Lloyd"
+      ],
+      "awards": "7 wins & 29 nominations total",
+      "released": "2006-03-17"
     },
     {
       "id": "tt10375624",
@@ -6624,7 +8467,16 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Zoey Deutch",
+        "Nick Robinson",
+        "Harry Shum Jr."
+      ],
+      "writer": [
+        "Leah McKendrick"
+      ],
+      "released": "2026-06-19"
     },
     {
       "id": "tt14364480",
@@ -6663,7 +8515,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Daniel Craig",
+        "Josh O&apos;Connor",
+        "Glenn Close"
+      ],
+      "writer": [
+        "Rian Johnson"
+      ],
+      "awards": "8 wins & 57 nominations total",
+      "released": "2025-12-12"
     },
     {
       "id": "tt27131358",
@@ -6701,7 +8563,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Andrew Garfield",
+        "Florence Pugh",
+        "Grace Delaney"
+      ],
+      "writer": [
+        "Nick Payne"
+      ],
+      "awards": "1 win & 4 nominations total",
+      "released": "2024-10-18"
     },
     {
       "id": "tt3011894",
@@ -6740,7 +8612,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Darío Grandinetti",
+        "María Marull",
+        "Mónica Villa"
+      ],
+      "writer": [
+        "Julian Loyola",
+        "Germán Servidio",
+        "Damián Szifron"
+      ],
+      "awards": "Nominated for 1 Oscar. 50 wins & 58 nominations total",
+      "released": "2014-08-21"
     },
     {
       "id": "tt2056785",
@@ -6779,7 +8663,19 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan"
+      ],
+      "writer": [
+        "Chris Butler",
+        "Colin Meloy",
+        "Carson Ellis"
+      ],
+      "awards": "1 win total",
+      "released": "2026-10-23"
     },
     {
       "id": "tt45368240",
@@ -6818,7 +8714,14 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Billy Evans",
+        "Nathan Fielder",
+        "Elizabeth Holmes"
+      ],
+      "writer": [],
+      "released": "2026-10-16"
     },
     {
       "id": "tt35856037",
@@ -6857,7 +8760,16 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Giancarlo Esposito",
+        "Mahershala Ali",
+        "John Cho"
+      ],
+      "writer": [
+        "Bassam Tariq"
+      ],
+      "released": "2026-09-25"
     },
     {
       "id": "tt5311514",
@@ -6896,7 +8808,17 @@
         "subs": "",
         "container": "MKV",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Ryûnosuke Kamiki",
+        "Mone Kamishiraishi",
+        "Ryo Narita"
+      ],
+      "writer": [
+        "Makoto Shinkai"
+      ],
+      "awards": "17 wins & 28 nominations total",
+      "released": "2017-04-07"
     },
     {
       "id": "tt26443597",
@@ -6936,7 +8858,17 @@
         "subs": "SoftSub",
         "container": "MKV",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Ginnifer Goodwin",
+        "Jason Bateman",
+        "Ke Huy Quan"
+      ],
+      "writer": [
+        "Jared Bush"
+      ],
+      "awards": "Nominated for 1 Oscar. 20 wins & 90 nominations total",
+      "released": "2025-11-26"
     }
   ],
   "series": [
@@ -6976,7 +8908,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (6)",
@@ -6994,7 +8929,25 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Peter Claffey",
+        "Dexter Sol Ansell",
+        "Daniel Ings"
+      ],
+      "writer": [
+        "George R.R. Martin",
+        "Ira Parker"
+      ],
+      "awards": "Won 1 Primetime Emmy. 1 win & 22 nominations total",
+      "released": "2026-01-18",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 12,
+      "missingSeasons": [
+        2
+      ],
+      "missingEpisodeCount": 0,
+      "isComplete": false
     },
     {
       "id": "tt31806037",
@@ -7030,7 +8983,10 @@
             4
           ],
           "count": 4,
-          "range": "1–4"
+          "range": "1–4",
+          "officialCount": 4,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (4)",
@@ -7048,7 +9004,24 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Stephen Graham",
+        "Owen Cooper",
+        "Ashley Walters"
+      ],
+      "writer": [
+        "Stephen Graham",
+        "Jack Thorne",
+        "Philip Barantini"
+      ],
+      "awards": "Won 8 Primetime Emmys. 67 wins & 69 nominations total",
+      "released": "2025-03-13",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 4,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt13649112",
@@ -7087,7 +9060,10 @@
             7
           ],
           "count": 7,
-          "range": "1–7"
+          "range": "1–7",
+          "officialCount": 7,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (7)",
@@ -7105,7 +9081,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Richard Gadd",
+        "Jessica Gunning",
+        "Nava Mau"
+      ],
+      "writer": [
+        "Richard Gadd"
+      ],
+      "awards": "Won 6 Primetime Emmys. 41 wins & 67 nominations total",
+      "released": "2024-04-11",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 7,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt0185906",
@@ -7147,7 +9138,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10)",
@@ -7165,7 +9159,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Scott Grimes",
+        "Damian Lewis",
+        "Ron Livingston"
+      ],
+      "writer": [
+        "Tom Hanks",
+        "Steven Spielberg"
+      ],
+      "awards": "Won 6 Primetime Emmys. 34 wins & 26 nominations total",
+      "released": "2001-09-09",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 10,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt2017109",
@@ -7207,7 +9217,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -7224,7 +9237,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -7241,7 +9257,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -7256,7 +9275,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (10) · S03 (10) · S04 (8)",
@@ -7274,7 +9296,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Antony Starr",
+        "Ivana Milicevic",
+        "Ulrich Thomsen"
+      ],
+      "writer": [
+        "David Schickler",
+        "Jonathan Tropper"
+      ],
+      "awards": "Won 1 Primetime Emmy. 4 wins & 10 nominations total",
+      "released": "2013-01-11",
+      "officialSeasonCount": 4,
+      "officialEpisodeCount": 38,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt3032476",
@@ -7315,7 +9353,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -7332,7 +9373,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -7349,7 +9393,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -7366,7 +9413,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 5,
@@ -7383,7 +9433,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 6,
@@ -7403,7 +9456,10 @@
             13
           ],
           "count": 13,
-          "range": "1–13"
+          "range": "1–13",
+          "officialCount": 13,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (10) · S03 (10) · S04 (10) · S05 (10) · S06 (13)",
@@ -7421,7 +9477,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Bob Odenkirk",
+        "Rhea Seehorn",
+        "Jonathan Banks"
+      ],
+      "writer": [
+        "Vince Gilligan",
+        "Peter Gould"
+      ],
+      "awards": "Nominated for 53 Primetime Emmys. 66 wins & 317 nominations total",
+      "released": "2015-02-08",
+      "officialSeasonCount": 6,
+      "officialEpisodeCount": 63,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt4301160",
@@ -7459,7 +9531,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (6)",
@@ -7477,7 +9552,22 @@
         "bitDepth": "10bit",
         "subs": "",
         "qualityLabel": "720p WEB-DL"
-      }
+      },
+      "cast": [
+        "Taron Egerton",
+        "Paul Walter Hauser",
+        "Greg Kinnear"
+      ],
+      "writer": [
+        "Dennis Lehane"
+      ],
+      "awards": "Won 2 Primetime Emmys. 9 wins & 23 nominations total",
+      "released": "2022-07-08",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 6,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt2085059",
@@ -7512,7 +9602,10 @@
             3
           ],
           "count": 3,
-          "range": "1–3"
+          "range": "1–3",
+          "officialCount": 3,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -7523,7 +9616,10 @@
             4
           ],
           "count": 4,
-          "range": "1–4"
+          "range": "1–4",
+          "officialCount": 3,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -7536,7 +9632,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -7549,7 +9648,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 5,
@@ -7559,7 +9661,10 @@
             3
           ],
           "count": 3,
-          "range": "1–3"
+          "range": "1–3",
+          "officialCount": 3,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 6,
@@ -7571,7 +9676,10 @@
             5
           ],
           "count": 5,
-          "range": "1–5"
+          "range": "1–5",
+          "officialCount": 5,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 7,
@@ -7584,7 +9692,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (3) · S02 (4) · S03 (6) · S04 (6) · S05 (3) · S06 (5) · S07 (6)",
@@ -7602,7 +9713,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Anjana Vasan",
+        "Cristin Milioti",
+        "Jesse Plemons"
+      ],
+      "writer": [
+        "Charlie Brooker"
+      ],
+      "awards": "Won 6 Primetime Emmys. 49 wins & 186 nominations total",
+      "released": "2011-12-04",
+      "officialSeasonCount": 7,
+      "officialEpisodeCount": 32,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt3398228",
@@ -7646,7 +9772,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -7665,7 +9794,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -7684,7 +9816,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -7703,7 +9838,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 5,
@@ -7722,7 +9860,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 6,
@@ -7745,7 +9886,10 @@
             16
           ],
           "count": 16,
-          "range": "1–16"
+          "range": "1–16",
+          "officialCount": 16,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (12) · S02 (12) · S03 (12) · S04 (12) · S05 (12) · S06 (16)",
@@ -7763,7 +9907,22 @@
         "bitDepth": "",
         "subs": "",
         "qualityLabel": "720p WEBRip"
-      }
+      },
+      "cast": [
+        "Will Arnett",
+        "Amy Sedaris",
+        "Alison Brie"
+      ],
+      "writer": [
+        "Raphael Bob-Waksberg"
+      ],
+      "awards": "Nominated for 3 Primetime Emmys. 35 wins & 43 nominations total",
+      "released": "2014-08-22",
+      "officialSeasonCount": 6,
+      "officialEpisodeCount": 76,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt0903747",
@@ -7802,7 +9961,10 @@
             7
           ],
           "count": 7,
-          "range": "1–7"
+          "range": "1–7",
+          "officialCount": 7,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -7822,7 +9984,10 @@
             13
           ],
           "count": 13,
-          "range": "1–13"
+          "range": "1–13",
+          "officialCount": 13,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -7842,7 +10007,10 @@
             13
           ],
           "count": 13,
-          "range": "1–13"
+          "range": "1–13",
+          "officialCount": 13,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -7862,7 +10030,10 @@
             13
           ],
           "count": 13,
-          "range": "1–13"
+          "range": "1–13",
+          "officialCount": 13,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 5,
@@ -7885,7 +10056,10 @@
             16
           ],
           "count": 16,
-          "range": "1–16"
+          "range": "1–16",
+          "officialCount": 16,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (7) · S02 (13) · S03 (13) · S04 (13) · S05 (16)",
@@ -7903,7 +10077,22 @@
         "bitDepth": "",
         "subs": "",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Bryan Cranston",
+        "Aaron Paul",
+        "Anna Gunn"
+      ],
+      "writer": [
+        "Vince Gilligan"
+      ],
+      "awards": "Won 16 Primetime Emmys. 172 wins & 269 nominations total",
+      "released": "2008-01-20",
+      "officialSeasonCount": 5,
+      "officialEpisodeCount": 62,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt7366338",
@@ -7940,7 +10129,10 @@
             5
           ],
           "count": 5,
-          "range": "1–5"
+          "range": "1–5",
+          "officialCount": 5,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (5)",
@@ -7958,7 +10150,22 @@
         "bitDepth": "",
         "subs": "",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jared Harris",
+        "Jessie Buckley",
+        "Stellan Skarsgård"
+      ],
+      "writer": [
+        "Craig Mazin"
+      ],
+      "awards": "Won 10 Primetime Emmys. 87 wins & 60 nominations total",
+      "released": "2019-05-06",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 5,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt2395695",
@@ -8002,7 +10209,10 @@
             13
           ],
           "count": 13,
-          "range": "1–13"
+          "range": "1–13",
+          "officialCount": 13,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (13)",
@@ -8020,7 +10230,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Neil deGrasse Tyson",
+        "Carl Sagan",
+        "Christopher Emerson"
+      ],
+      "writer": [],
+      "awards": "Won 4 Primetime Emmys. 17 wins & 23 nominations total",
+      "released": "2014-03-09",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 26,
+      "missingSeasons": [
+        2
+      ],
+      "missingEpisodeCount": 0,
+      "isComplete": false
     },
     {
       "id": "tt5753856",
@@ -8062,7 +10287,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -8077,7 +10305,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -8092,7 +10323,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (8) · S03 (8)",
@@ -8110,7 +10344,23 @@
         "bitDepth": "",
         "subs": "",
         "qualityLabel": "720p WEB-DL"
-      }
+      },
+      "cast": [
+        "Louis Hofmann",
+        "Karoline Eichhorn",
+        "Lisa Vicari"
+      ],
+      "writer": [
+        "Baran bo Odar",
+        "Jantje Friese"
+      ],
+      "awards": "8 wins & 23 nominations total",
+      "released": "2017-12-01",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 26,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt19231492",
@@ -8151,7 +10401,10 @@
             9
           ],
           "count": 9,
-          "range": "1–9"
+          "range": "1–9",
+          "officialCount": 9,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -8160,7 +10413,19 @@
             2
           ],
           "count": 2,
-          "range": "1–2"
+          "range": "1–2",
+          "officialCount": 10,
+          "missingEpisodes": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "complete": false
         }
       ],
       "seasonsSummary": "S01 (9) · S02 (2)",
@@ -8178,7 +10443,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Joel Edgerton",
+        "Jennifer Connelly",
+        "Alice Braga"
+      ],
+      "writer": [
+        "Blake Crouch"
+      ],
+      "awards": "Nominated for 1 Primetime Emmy. 5 nominations total",
+      "released": "2024-05-08",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 19,
+      "missingSeasons": [],
+      "missingEpisodeCount": 8,
+      "isComplete": false
     },
     {
       "id": "tt0348914",
@@ -8224,7 +10504,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -8243,7 +10526,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -8262,7 +10548,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (12) · S02 (12) · S03 (12)",
@@ -8280,7 +10569,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Timothy Olyphant",
+        "Ian McShane",
+        "Molly Parker"
+      ],
+      "writer": [
+        "David Milch"
+      ],
+      "awards": "Won 8 Primetime Emmys. 28 wins & 85 nominations total",
+      "released": "2004-03-21",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 36,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt21097264",
@@ -8317,7 +10621,10 @@
             7
           ],
           "count": 7,
-          "range": "1–7"
+          "range": "1–7",
+          "officialCount": 7,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (7)",
@@ -8335,7 +10642,19 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Florence Pugh",
+        "Christopher Abbott",
+        "Mike Faist"
+      ],
+      "writer": [],
+      "released": "2026-10-01",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 7,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt8772296",
@@ -8378,7 +10697,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -8393,7 +10715,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -8408,7 +10733,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8) · S02 (8) · S03 (8)",
@@ -8426,7 +10754,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Zendaya",
+        "Hunter Schafer",
+        "Maude Apatow"
+      ],
+      "writer": [
+        "Sam Levinson"
+      ],
+      "awards": "Won 9 Primetime Emmys. 46 wins & 129 nominations total",
+      "released": "2019-06-16",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 24,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt12637874",
@@ -8466,7 +10809,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -8481,7 +10827,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8) · S02 (8)",
@@ -8499,7 +10848,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Ella Purnell",
+        "Aaron Moten",
+        "Walton Goggins"
+      ],
+      "writer": [
+        "Geneva Robertson-Dworet",
+        "Graham Wagner"
+      ],
+      "awards": "Won 3 Primetime Emmys. 19 wins & 90 nominations total",
+      "released": "2024-04-10",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 16,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt0944947",
@@ -8540,7 +10905,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -8557,7 +10925,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -8574,7 +10945,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -8591,7 +10965,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 5,
@@ -8608,7 +10985,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 6,
@@ -8625,7 +11005,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 7,
@@ -8639,7 +11022,10 @@
             7
           ],
           "count": 7,
-          "range": "1–7"
+          "range": "1–7",
+          "officialCount": 7,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 8,
@@ -8652,7 +11038,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (10) · S03 (10) · S04 (10) · S05 (10) · S06 (10) · S07 (7) · S08 (6)",
@@ -8670,7 +11059,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Emilia Clarke",
+        "Peter Dinklage",
+        "Kit Harington"
+      ],
+      "writer": [
+        "David Benioff",
+        "D.B. Weiss"
+      ],
+      "awards": "Won 59 Primetime Emmys. 396 wins & 656 nominations total",
+      "released": "2011-04-17",
+      "officialSeasonCount": 8,
+      "officialEpisodeCount": 73,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt13159924",
@@ -8710,7 +11115,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -8725,7 +11133,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8) · S02 (8)",
@@ -8743,7 +11154,24 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jaz Sinclair",
+        "Lizze Broadway",
+        "Maddie Phillips"
+      ],
+      "writer": [
+        "Evan Goldberg",
+        "Eric Kripke",
+        "Craig Rosenberg"
+      ],
+      "awards": "Nominated for 1 Primetime Emmy. 3 wins & 23 nominations total",
+      "released": "2023-09-29",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 16,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt13918446",
@@ -8777,7 +11205,17 @@
             2
           ],
           "count": 2,
-          "range": "1–2"
+          "range": "1–2",
+          "officialCount": 8,
+          "missingEpisodes": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "complete": false
         }
       ],
       "seasonsSummary": "S01 (2)",
@@ -8795,7 +11233,21 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Arabella Stanton",
+        "Dominic McLaughlin",
+        "Alastair Stout"
+      ],
+      "writer": [
+        "Francesca Gardiner"
+      ],
+      "released": "2026-12-25",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 8,
+      "missingSeasons": [],
+      "missingEpisodeCount": 6,
+      "isComplete": false
     },
     {
       "id": "tt11198330",
@@ -8837,7 +11289,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -8852,7 +11307,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -8867,7 +11325,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (8) · S03 (8)",
@@ -8886,7 +11347,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p / 720p WEB-DL"
-      }
+      },
+      "cast": [
+        "Matt Smith",
+        "Emma D&apos;Arcy",
+        "Olivia Cooke"
+      ],
+      "writer": [
+        "Ryan J. Condal",
+        "George R.R. Martin"
+      ],
+      "awards": "Won 2 Primetime Emmys. 23 wins & 103 nominations total",
+      "released": "2022-08-21",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 26,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt14586350",
@@ -8936,7 +11413,10 @@
             18
           ],
           "count": 18,
-          "range": "1–18"
+          "range": "1–18",
+          "officialCount": 7,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -8951,7 +11431,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": null,
+          "missingEpisodes": [],
+          "complete": null
         },
         {
           "season": 3,
@@ -8967,7 +11450,10 @@
             9
           ],
           "count": 9,
-          "range": "1–9"
+          "range": "1–9",
+          "officialCount": null,
+          "missingEpisodes": [],
+          "complete": null
         },
         {
           "season": 4,
@@ -8984,7 +11470,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": null,
+          "missingEpisodes": [],
+          "complete": null
         }
       ],
       "seasonsSummary": "S01 (18) · S02 (8) · S03 (9) · S04 (10)",
@@ -9002,7 +11491,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Elizabeth Olsen",
+        "Jesse Plemons",
+        "Lily Rabe"
+      ],
+      "writer": [
+        "David E. Kelley"
+      ],
+      "awards": "Nominated for 1 Primetime Emmy. 1 win & 13 nominations total",
+      "released": "2023-04-27",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 7,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt31137273",
@@ -9041,7 +11545,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8)",
@@ -9059,7 +11566,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Elle Fanning",
+        "Nick Offerman",
+        "Greg Kinnear"
+      ],
+      "writer": [
+        "David E. Kelley"
+      ],
+      "awards": "Won 3 Primetime Emmys. 4 wins & 24 nominations total",
+      "released": "2026-04-15",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 8,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt5290382",
@@ -9101,7 +11623,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -9113,7 +11638,15 @@
             5
           ],
           "count": 5,
-          "range": "1–5"
+          "range": "1–5",
+          "officialCount": 9,
+          "missingEpisodes": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "complete": false
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (5)",
@@ -9132,7 +11665,22 @@
         "bitDepth": "",
         "subs": "",
         "qualityLabel": "1080p / 720p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jonathan Groff",
+        "Holt McCallany",
+        "Anna Torv"
+      ],
+      "writer": [
+        "Joe Penhall"
+      ],
+      "awards": "Nominated for 2 Primetime Emmys. 5 wins & 34 nominations total",
+      "released": "2017-10-13",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 19,
+      "missingSeasons": [],
+      "missingEpisodeCount": 4,
+      "isComplete": false
     },
     {
       "id": "tt6468322",
@@ -9176,7 +11724,10 @@
             13
           ],
           "count": 13,
-          "range": "1–13"
+          "range": "1–13",
+          "officialCount": 13,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -9191,7 +11742,12 @@
             9
           ],
           "count": 8,
-          "range": "1–2, 4–9"
+          "range": "1–2, 4–9",
+          "officialCount": 9,
+          "missingEpisodes": [
+            3
+          ],
+          "complete": false
         },
         {
           "season": 3,
@@ -9206,7 +11762,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -9221,7 +11780,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 5,
@@ -9238,7 +11800,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (13) · S02 (8) · S03 (8) · S04 (8) · S05 (10)",
@@ -9257,7 +11822,19 @@
         "bitDepth": "",
         "subs": "",
         "qualityLabel": "720p / 1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Úrsula Corberó",
+        "Itziar Ituño",
+        "Álvaro Morte"
+      ],
+      "writer": [],
+      "awards": "38 wins & 48 nominations total",
+      "officialSeasonCount": 5,
+      "officialEpisodeCount": 48,
+      "missingSeasons": [],
+      "missingEpisodeCount": 1,
+      "isComplete": false
     },
     {
       "id": "tt2707408",
@@ -9299,7 +11876,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -9316,7 +11896,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -9333,7 +11916,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (10) · S03 (10)",
@@ -9351,7 +11937,24 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Pedro Pascal",
+        "Wagner Moura",
+        "Boyd Holbrook"
+      ],
+      "writer": [
+        "Carlo Bernard",
+        "Chris Brancato",
+        "Doug Miro"
+      ],
+      "awards": "Nominated for 3 Primetime Emmys. 9 wins & 22 nominations total",
+      "released": "2015-08-28",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 30,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt26933824",
@@ -9393,7 +11996,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -9409,7 +12015,12 @@
             9
           ],
           "count": 9,
-          "range": "1–9"
+          "range": "1–9",
+          "officialCount": 10,
+          "missingEpisodes": [
+            10
+          ],
+          "complete": false
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (9)",
@@ -9427,7 +12038,24 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Adam Brody",
+        "Timothy Simons",
+        "Kristen Bell"
+      ],
+      "writer": [
+        "Erin Foster"
+      ],
+      "awards": "Nominated for 5 Primetime Emmys. 5 wins & 46 nominations total",
+      "released": "2024-09-26",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 30,
+      "missingSeasons": [
+        3
+      ],
+      "missingEpisodeCount": 1,
+      "isComplete": false
     },
     {
       "id": "tt9059760",
@@ -9470,7 +12098,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (12)",
@@ -9488,7 +12119,22 @@
         "bitDepth": "",
         "subs": "SoftSub",
         "qualityLabel": "720p WEB-DL"
-      }
+      },
+      "cast": [
+        "Paul Mescal",
+        "Daisy Edgar-Jones",
+        "Desmond Eastwood"
+      ],
+      "writer": [
+        "Catherine Magee"
+      ],
+      "awards": "Nominated for 4 Primetime Emmys. 19 wins & 52 nominations total",
+      "released": "2020-04-29",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 12,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt33546863",
@@ -9528,7 +12174,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8)",
@@ -9546,7 +12195,24 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Ella Bright",
+        "Belmont Cameli",
+        "Mika Abdalla"
+      ],
+      "writer": [
+        "Louisa Levy"
+      ],
+      "awards": "1 win & 3 nominations total",
+      "released": "2026-05-13",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 9,
+      "missingSeasons": [
+        2
+      ],
+      "missingEpisodeCount": 0,
+      "isComplete": false
     },
     {
       "id": "tt9892936",
@@ -9586,7 +12252,19 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 16,
+          "missingEpisodes": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "complete": false
         }
       ],
       "seasonsSummary": "S01 (8)",
@@ -9604,7 +12282,20 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Claudio Cataño",
+        "Susana Morales Cañas",
+        "Viña Machado"
+      ],
+      "writer": [],
+      "awards": "14 wins & 22 nominations total",
+      "released": "2024-12-11",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 16,
+      "missingSeasons": [],
+      "missingEpisodeCount": 8,
+      "isComplete": false
     },
     {
       "id": "tt3006802",
@@ -9652,7 +12343,10 @@
             16
           ],
           "count": 16,
-          "range": "1–16"
+          "range": "1–16",
+          "officialCount": 16,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -9672,7 +12366,10 @@
             13
           ],
           "count": 13,
-          "range": "1–13"
+          "range": "1–13",
+          "officialCount": 13,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -9692,7 +12389,10 @@
             13
           ],
           "count": 13,
-          "range": "1–13"
+          "range": "1–13",
+          "officialCount": 13,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -9712,7 +12412,10 @@
             13
           ],
           "count": 13,
-          "range": "1–13"
+          "range": "1–13",
+          "officialCount": 13,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 5,
@@ -9731,7 +12434,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 6,
@@ -9746,7 +12452,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 7,
@@ -9769,7 +12478,10 @@
             16
           ],
           "count": 16,
-          "range": "1–16"
+          "range": "1–16",
+          "officialCount": 16,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 8,
@@ -9786,7 +12498,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (16) · S02 (13) · S03 (13) · S04 (13) · S05 (12) · S06 (8) · S07 (16) · S08 (10)",
@@ -9805,7 +12520,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p / 720p BluRay"
-      }
+      },
+      "cast": [
+        "Caitríona Balfe",
+        "Sam Heughan",
+        "Sophie Skelton"
+      ],
+      "writer": [
+        "Ronald D. Moore"
+      ],
+      "awards": "Nominated for 4 Primetime Emmys. 38 wins & 96 nominations total",
+      "released": "2014-08-09",
+      "officialSeasonCount": 8,
+      "officialEpisodeCount": 101,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt18332852",
@@ -9847,7 +12577,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -9855,7 +12588,20 @@
             1
           ],
           "count": 1,
-          "range": "1"
+          "range": "1",
+          "officialCount": 10,
+          "missingEpisodes": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "complete": false
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (1)",
@@ -9873,7 +12619,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jeremy Irvine",
+        "Hermione Corfield",
+        "Harriet Slater"
+      ],
+      "writer": [
+        "Matthew B. Roberts"
+      ],
+      "awards": "5 nominations total",
+      "released": "2025-08-08",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 20,
+      "missingSeasons": [],
+      "missingEpisodeCount": 9,
+      "isComplete": false
     },
     {
       "id": "tt2442560",
@@ -9910,7 +12671,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -9923,7 +12687,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -9936,7 +12703,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -9949,7 +12719,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 5,
@@ -9962,7 +12735,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 6,
@@ -9975,7 +12751,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (6) · S02 (6) · S03 (6) · S04 (6) · S05 (6) · S06 (6)",
@@ -9994,7 +12773,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "720p / 1080p BluRay"
-      }
+      },
+      "cast": [
+        "Cillian Murphy",
+        "Paul Anderson",
+        "Sophie Rundle"
+      ],
+      "writer": [
+        "Steven Knight"
+      ],
+      "awards": "Won 1 BAFTA Award. 25 wins & 56 nominations total",
+      "released": "2014-09-30",
+      "officialSeasonCount": 6,
+      "officialEpisodeCount": 36,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt22202452",
@@ -10034,7 +12828,10 @@
             9
           ],
           "count": 9,
-          "range": "1–9"
+          "range": "1–9",
+          "officialCount": 9,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (9)",
@@ -10053,7 +12850,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p / 2160p WEB-DL"
-      }
+      },
+      "cast": [
+        "Rhea Seehorn",
+        "Karolina Wydra",
+        "Carlos-Manuel Vesga"
+      ],
+      "writer": [
+        "Vince Gilligan"
+      ],
+      "awards": "Won 6 Primetime Emmys. 24 wins & 59 nominations total",
+      "released": "2025-11-07",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 9,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt33270420",
@@ -10093,7 +12905,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8)",
@@ -10111,7 +12926,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Emilia Clarke",
+        "Haley Lu Richardson",
+        "Adrian Lester"
+      ],
+      "writer": [
+        "Susanna Fogel",
+        "David Iserson"
+      ],
+      "awards": "Nominated for 1 Primetime Emmy. 2 nominations total",
+      "released": "2026-01-15",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 8,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt37692332",
@@ -10148,7 +12979,16 @@
             5
           ],
           "count": 5,
-          "range": "1–5"
+          "range": "1–5",
+          "officialCount": 10,
+          "missingEpisodes": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "complete": false
         }
       ],
       "seasonsSummary": "S01 (5)",
@@ -10166,7 +13006,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Keith David",
+        "Stephanie Beatriz",
+        "Jim Rash"
+      ],
+      "writer": [
+        "Dan Harmon",
+        "James Siciliano"
+      ],
+      "released": "2026-07-27",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 10,
+      "missingSeasons": [],
+      "missingEpisodeCount": 5,
+      "isComplete": false
     },
     {
       "id": "tt2861424",
@@ -10209,7 +13064,10 @@
             11
           ],
           "count": 11,
-          "range": "1–11"
+          "range": "1–11",
+          "officialCount": 11,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -10226,7 +13084,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -10243,7 +13104,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -10260,7 +13124,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 5,
@@ -10277,7 +13144,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 6,
@@ -10294,7 +13164,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 7,
@@ -10311,7 +13184,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 8,
@@ -10328,7 +13204,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 9,
@@ -10345,7 +13224,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (11) · S02 (10) · S03 (10) · S04 (10) · S05 (10) · S06 (10) · S07 (10) · S08 (10) · S09 (10)",
@@ -10363,7 +13245,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Chris Parnell",
+        "Spencer Grammer",
+        "Sarah Chalke"
+      ],
+      "writer": [
+        "Dan Harmon",
+        "Justin Roiland"
+      ],
+      "awards": "Won 2 Primetime Emmys. 18 wins & 42 nominations total",
+      "released": "2013-12-02",
+      "officialSeasonCount": 9,
+      "officialEpisodeCount": 91,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt0384766",
@@ -10407,7 +13305,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -10424,7 +13325,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (12) · S02 (10)",
@@ -10442,7 +13346,24 @@
         "bitDepth": "",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Kevin McKidd",
+        "Ray Stevenson",
+        "Polly Walker"
+      ],
+      "writer": [
+        "Bruno Heller",
+        "William J. MacDonald",
+        "John Milius"
+      ],
+      "awards": "Won 7 Primetime Emmys. 19 wins & 36 nominations total",
+      "released": "2005-08-28",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 22,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt11280740",
@@ -10483,7 +13404,10 @@
             9
           ],
           "count": 9,
-          "range": "1–9"
+          "range": "1–9",
+          "officialCount": 9,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -10500,7 +13424,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (9) · S02 (10)",
@@ -10518,7 +13445,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Adam Scott",
+        "Britt Lower",
+        "Zach Cherry"
+      ],
+      "writer": [
+        "Dan Erickson"
+      ],
+      "awards": "Won 10 Primetime Emmys. 51 wins & 202 nominations total",
+      "released": "2022-02-18",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 19,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt1586680",
@@ -10565,7 +13507,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -10584,7 +13529,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -10603,7 +13551,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -10622,7 +13573,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 5,
@@ -10641,7 +13595,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 6,
@@ -10660,7 +13617,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 7,
@@ -10679,7 +13639,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 8,
@@ -10697,7 +13660,12 @@
             12
           ],
           "count": 11,
-          "range": "1–8, 10–12"
+          "range": "1–8, 10–12",
+          "officialCount": 12,
+          "missingEpisodes": [
+            9
+          ],
+          "complete": false
         },
         {
           "season": 9,
@@ -10718,7 +13686,10 @@
             14
           ],
           "count": 14,
-          "range": "1–14"
+          "range": "1–14",
+          "officialCount": 14,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 10,
@@ -10737,7 +13708,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 11,
@@ -10756,7 +13730,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (12) · S02 (12) · S03 (12) · S04 (12) · S05 (12) · S06 (12) · S07 (12) · S08 (11) · S09 (14) · S10 (12) · S11 (12)",
@@ -10775,7 +13752,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "720p / 1080p BluRay"
-      }
+      },
+      "cast": [
+        "Emmy Rossum",
+        "William H. Macy",
+        "Jeremy Allen White"
+      ],
+      "writer": [
+        "Paul Abbott",
+        "John Wells"
+      ],
+      "awards": "Won 4 Primetime Emmys. 17 wins & 68 nominations total",
+      "released": "2011-01-09",
+      "officialSeasonCount": 11,
+      "officialEpisodeCount": 134,
+      "missingSeasons": [],
+      "missingEpisodeCount": 1,
+      "isComplete": false
     },
     {
       "id": "tt1475582",
@@ -10827,7 +13820,10 @@
             3
           ],
           "count": 3,
-          "range": "1–3"
+          "range": "1–3",
+          "officialCount": 3,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -10837,7 +13833,10 @@
             3
           ],
           "count": 3,
-          "range": "1–3"
+          "range": "1–3",
+          "officialCount": 3,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -10847,7 +13846,10 @@
             3
           ],
           "count": 3,
-          "range": "1–3"
+          "range": "1–3",
+          "officialCount": 3,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -10857,7 +13859,10 @@
             3
           ],
           "count": 3,
-          "range": "1–3"
+          "range": "1–3",
+          "officialCount": 3,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (3) · S02 (3) · S03 (3) · S04 (3)",
@@ -10875,7 +13880,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Benedict Cumberbatch",
+        "Martin Freeman",
+        "Una Stubbs"
+      ],
+      "writer": [
+        "Mark Gatiss",
+        "Steven Moffat"
+      ],
+      "awards": "Won 9 Primetime Emmys. 95 wins & 185 nominations total",
+      "released": "2010-10-24",
+      "officialSeasonCount": 4,
+      "officialEpisodeCount": 12,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt2575988",
@@ -10913,7 +13934,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -10930,7 +13954,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -10947,7 +13974,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -10964,7 +13994,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 5,
@@ -10979,7 +14012,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 6,
@@ -10993,7 +14029,10 @@
             7
           ],
           "count": 7,
-          "range": "1–7"
+          "range": "1–7",
+          "officialCount": 7,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8) · S02 (10) · S03 (10) · S04 (10) · S05 (8) · S06 (7)",
@@ -11011,7 +14050,24 @@
         "bitDepth": "",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Thomas Middleditch",
+        "T.J. Miller",
+        "Josh Brener"
+      ],
+      "writer": [
+        "John Altschuler",
+        "Mike Judge",
+        "Dave Krinsky"
+      ],
+      "awards": "Won 2 Primetime Emmys. 16 wins & 101 nominations total",
+      "released": "2014-04-06",
+      "officialSeasonCount": 6,
+      "officialEpisodeCount": 53,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt14688458",
@@ -11053,7 +14109,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -11069,7 +14128,12 @@
             10
           ],
           "count": 9,
-          "range": "1–7, 9–10"
+          "range": "1–7, 9–10",
+          "officialCount": 10,
+          "missingEpisodes": [
+            8
+          ],
+          "complete": false
         },
         {
           "season": 3,
@@ -11086,7 +14150,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (9) · S03 (10)",
@@ -11104,7 +14171,24 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Rebecca Ferguson",
+        "Shane McRae",
+        "Common"
+      ],
+      "writer": [
+        "Graham Yost"
+      ],
+      "awards": "Nominated for 2 Primetime Emmys. 5 wins & 33 nominations total",
+      "released": "2023-05-05",
+      "officialSeasonCount": 4,
+      "officialEpisodeCount": 40,
+      "missingSeasons": [
+        4
+      ],
+      "missingEpisodeCount": 1,
+      "isComplete": false
     },
     {
       "id": "tt1442449",
@@ -11149,7 +14233,10 @@
             13
           ],
           "count": 13,
-          "range": "1–13"
+          "range": "1–13",
+          "officialCount": 13,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -11166,7 +14253,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -11183,7 +14273,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (13) · S02 (10) · S03 (10)",
@@ -11201,7 +14294,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Andy Whitfield",
+        "Lucy Lawless",
+        "Manu Bennett"
+      ],
+      "writer": [
+        "Steven S. DeKnight"
+      ],
+      "awards": "4 wins & 16 nominations total",
+      "released": "2010-01-22",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 33,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt39020004",
@@ -11235,7 +14343,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (6)",
@@ -11253,7 +14364,15 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [],
+      "writer": [],
+      "awards": "Nominated for 1 Primetime Emmy. 1 win & 4 nominations total",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 6,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt29921437",
@@ -11294,7 +14413,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10)",
@@ -11312,7 +14434,24 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Nick E. Tarabay",
+        "Graham McTavish",
+        "Tenika Davis"
+      ],
+      "writer": [
+        "Steven S. DeKnight"
+      ],
+      "awards": "1 win & 1 nomination total",
+      "released": "2025-12-05",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 11,
+      "missingSeasons": [
+        2
+      ],
+      "missingEpisodeCount": 0,
+      "isComplete": false
     },
     {
       "id": "tt30460310",
@@ -11352,7 +14491,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8)",
@@ -11370,7 +14512,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Nicolas Cage",
+        "Lamorne Morris",
+        "Li Jun Li"
+      ],
+      "writer": [
+        "Oren Uziel"
+      ],
+      "awards": "Won 5 Primetime Emmys. 7 wins & 9 nominations total",
+      "released": "2026-05-25",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 8,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt10919420",
@@ -11411,7 +14568,10 @@
             9
           ],
           "count": 9,
-          "range": "1–9"
+          "range": "1–9",
+          "officialCount": 9,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -11425,7 +14585,10 @@
             7
           ],
           "count": 7,
-          "range": "1–7"
+          "range": "1–7",
+          "officialCount": 7,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -11438,7 +14601,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (9) · S02 (7) · S03 (6)",
@@ -11456,7 +14622,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Lee Jung-jae",
+        "Wi Ha-joon",
+        "Jeon Young-soo"
+      ],
+      "writer": [
+        "Hwang Dong-hyuk"
+      ],
+      "awards": "Won 6 Primetime Emmys. 58 wins & 90 nominations total",
+      "released": "2021-09-17",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 22,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt7660850",
@@ -11497,7 +14678,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -11514,7 +14698,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -11530,7 +14717,10 @@
             9
           ],
           "count": 9,
-          "range": "1–9"
+          "range": "1–9",
+          "officialCount": 9,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -11547,7 +14737,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (10) · S03 (9) · S04 (10)",
@@ -11565,7 +14758,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEBRip"
-      }
+      },
+      "cast": [
+        "Nicholas Braun",
+        "Brian Cox",
+        "Kieran Culkin"
+      ],
+      "writer": [
+        "Jesse Armstrong"
+      ],
+      "awards": "Won 19 Primetime Emmys. 142 wins & 265 nominations total",
+      "released": "2018-06-03",
+      "officialSeasonCount": 4,
+      "officialEpisodeCount": 39,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt10986410",
@@ -11606,7 +14814,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -11625,7 +14836,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -11644,7 +14858,10 @@
             12
           ],
           "count": 12,
-          "range": "1–12"
+          "range": "1–12",
+          "officialCount": 12,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -11659,7 +14876,13 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 10,
+          "missingEpisodes": [
+            9,
+            10
+          ],
+          "complete": false
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (12) · S03 (12) · S04 (8)",
@@ -11677,7 +14900,24 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jason Sudeikis",
+        "Hannah Waddingham",
+        "Jeremy Swift"
+      ],
+      "writer": [
+        "Brendan Hunt",
+        "Joe Kelly",
+        "Bill Lawrence"
+      ],
+      "awards": "Won 13 Primetime Emmys. 75 wins & 217 nominations total",
+      "released": "2020-08-14",
+      "officialSeasonCount": 4,
+      "officialEpisodeCount": 44,
+      "missingSeasons": [],
+      "missingEpisodeCount": 2,
+      "isComplete": false
     },
     {
       "id": "tt1190634",
@@ -11717,7 +14957,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -11732,7 +14975,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -11746,7 +14992,12 @@
             8
           ],
           "count": 7,
-          "range": "1–3, 5–8"
+          "range": "1–3, 5–8",
+          "officialCount": 8,
+          "missingEpisodes": [
+            4
+          ],
+          "complete": false
         },
         {
           "season": 5,
@@ -11761,7 +15012,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S02 (8) · S03 (8) · S04 (7) · S05 (8)",
@@ -11780,7 +15034,24 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p / 720p WEB-DL"
-      }
+      },
+      "cast": [
+        "Karl Urban",
+        "Jack Quaid",
+        "Antony Starr"
+      ],
+      "writer": [
+        "Eric Kripke"
+      ],
+      "awards": "Won 5 Primetime Emmys. 31 wins & 108 nominations total",
+      "released": "2019-07-26",
+      "officialSeasonCount": 5,
+      "officialEpisodeCount": 40,
+      "missingSeasons": [
+        1
+      ],
+      "missingEpisodeCount": 1,
+      "isComplete": false
     },
     {
       "id": "tt31987295",
@@ -11819,7 +15090,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8)",
@@ -11837,7 +15111,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Tim Robinson",
+        "Lake Bell",
+        "Sophia Lillis"
+      ],
+      "writer": [
+        "Zach Kanin",
+        "Tim Robinson"
+      ],
+      "awards": "Nominated for 2 Primetime Emmys. 1 win & 11 nominations total",
+      "released": "2025-10-12",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 8,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt4998350",
@@ -11877,7 +15167,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -11893,7 +15186,10 @@
             9
           ],
           "count": 9,
-          "range": "1–9"
+          "range": "1–9",
+          "officialCount": 9,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -11908,7 +15204,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8) · S02 (9) · S03 (8)",
@@ -11926,7 +15225,23 @@
         "bitDepth": "",
         "subs": "SoftSub",
         "qualityLabel": "720p BluRay"
-      }
+      },
+      "cast": [
+        "James Franco",
+        "Maggie Gyllenhaal",
+        "Lawrence Gilliard Jr."
+      ],
+      "writer": [
+        "George Pelecanos",
+        "David Simon"
+      ],
+      "awards": "1 win & 18 nominations total",
+      "released": "2017-08-25",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 25,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt32493765",
@@ -11961,7 +15276,10 @@
             4
           ],
           "count": 4,
-          "range": "1–4"
+          "range": "1–4",
+          "officialCount": 4,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (4)",
@@ -11979,7 +15297,17 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Morgan Freeman"
+      ],
+      "writer": [],
+      "released": "2026-03-06",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 4,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt6257970",
@@ -12019,7 +15347,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -12034,7 +15365,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8) · S02 (8)",
@@ -12052,7 +15386,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jessica Barden",
+        "Alex Lawther",
+        "Steve Oram"
+      ],
+      "writer": [
+        "Jonathan Entwistle"
+      ],
+      "awards": "Nominated for 2 Primetime Emmys. 12 wins & 17 nominations total",
+      "released": "2017-10-24",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 16,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt31038430",
@@ -12092,7 +15441,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8)",
@@ -12110,7 +15462,24 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Alexandria DeBerry",
+        "Malin Akerman",
+        "George Ferrier"
+      ],
+      "writer": [
+        "Rebecca Perry Cutter"
+      ],
+      "awards": "2 wins & 5 nominations total",
+      "released": "2025-07-21",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 16,
+      "missingSeasons": [
+        2
+      ],
+      "missingEpisodeCount": 0,
+      "isComplete": false
     },
     {
       "id": "tt3581920",
@@ -12151,7 +15520,10 @@
             9
           ],
           "count": 9,
-          "range": "1–9"
+          "range": "1–9",
+          "officialCount": 9,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -12165,7 +15537,10 @@
             7
           ],
           "count": 7,
-          "range": "1–7"
+          "range": "1–7",
+          "officialCount": 7,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (9) · S02 (7)",
@@ -12183,7 +15558,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Bella Ramsey",
+        "Pedro Pascal",
+        "Gabriel Luna"
+      ],
+      "writer": [
+        "Neil Druckmann",
+        "Craig Mazin"
+      ],
+      "awards": "Won 9 Primetime Emmys. 110 wins & 208 nominations total",
+      "released": "2023-01-15",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 16,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt2699128",
@@ -12225,7 +15616,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -12242,7 +15636,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -12257,7 +15654,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10) · S02 (10) · S03 (8)",
@@ -12275,7 +15675,23 @@
         "bitDepth": "",
         "subs": "",
         "qualityLabel": "720p BluRay"
-      }
+      },
+      "cast": [
+        "Justin Theroux",
+        "Amy Brenneman",
+        "Christopher Eccleston"
+      ],
+      "writer": [
+        "Damon Lindelof",
+        "Tom Perrotta"
+      ],
+      "awards": "Nominated for 1 Primetime Emmy. 23 wins & 84 nominations total",
+      "released": "2014-06-29",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 28,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt15435876",
@@ -12314,7 +15730,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8)",
@@ -12332,7 +15751,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Colin Farrell",
+        "Cristin Milioti",
+        "Rhenzy Feliz"
+      ],
+      "writer": [
+        "Lauren LeFranc"
+      ],
+      "awards": "Won 9 Primetime Emmys. 56 wins & 65 nominations total",
+      "released": "2024-09-19",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 8,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt31938062",
@@ -12377,7 +15811,10 @@
             15
           ],
           "count": 15,
-          "range": "1–15"
+          "range": "1–15",
+          "officialCount": 15,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -12399,7 +15836,10 @@
             15
           ],
           "count": 15,
-          "range": "1–15"
+          "range": "1–15",
+          "officialCount": 15,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (15) · S02 (15)",
@@ -12417,7 +15857,24 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Noah Wyle",
+        "Patrick Ball",
+        "Katherine LaNasa"
+      ],
+      "writer": [
+        "R. Scott Gemmill"
+      ],
+      "awards": "Won 11 Primetime Emmys. 69 wins & 110 nominations total",
+      "released": "2025-01-09",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 45,
+      "missingSeasons": [
+        3
+      ],
+      "missingEpisodeCount": 0,
+      "isComplete": false
     },
     {
       "id": "tt10048342",
@@ -12454,7 +15911,10 @@
             7
           ],
           "count": 7,
-          "range": "1–7"
+          "range": "1–7",
+          "officialCount": 7,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (7)",
@@ -12472,7 +15932,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Anya Taylor-Joy",
+        "Chloe Pirrie",
+        "Bill Camp"
+      ],
+      "writer": [
+        "Scott Frank",
+        "Allan Scott"
+      ],
+      "awards": "Won 11 Primetime Emmys. 55 wins & 44 nominations total",
+      "released": "2020-10-23",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 7,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt23649128",
@@ -12513,7 +15989,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10)",
@@ -12531,7 +16010,26 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Seth Rogen",
+        "Ike Barinholtz",
+        "Chase Sui Wonders"
+      ],
+      "writer": [
+        "Evan Goldberg",
+        "Alex Gregory",
+        "Peter Huyck"
+      ],
+      "awards": "Won 13 Primetime Emmys. 63 wins & 74 nominations total",
+      "released": "2025-03-26",
+      "officialSeasonCount": 2,
+      "officialEpisodeCount": 20,
+      "missingSeasons": [
+        2
+      ],
+      "missingEpisodeCount": 0,
+      "isComplete": false
     },
     {
       "id": "tt13406094",
@@ -12569,7 +16067,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -12583,7 +16084,10 @@
             7
           ],
           "count": 7,
-          "range": "1–7"
+          "range": "1–7",
+          "officialCount": 7,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -12598,7 +16102,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (6) · S02 (7) · S03 (8)",
@@ -12616,7 +16123,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Jon Gries",
+        "Natasha Rothwell",
+        "Jennifer Coolidge"
+      ],
+      "writer": [
+        "Mike White"
+      ],
+      "awards": "Won 16 Primetime Emmys. 83 wins & 228 nominations total",
+      "released": "2021-07-11",
+      "officialSeasonCount": 3,
+      "officialEpisodeCount": 21,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt2356777",
@@ -12656,7 +16178,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 2,
@@ -12671,7 +16196,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 3,
@@ -12686,7 +16214,10 @@
             8
           ],
           "count": 8,
-          "range": "1–8"
+          "range": "1–8",
+          "officialCount": 8,
+          "missingEpisodes": [],
+          "complete": true
         },
         {
           "season": 4,
@@ -12699,7 +16230,10 @@
             6
           ],
           "count": 6,
-          "range": "1–6"
+          "range": "1–6",
+          "officialCount": 6,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (8) · S02 (8) · S03 (8) · S04 (6)",
@@ -12717,7 +16251,23 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p BluRay"
-      }
+      },
+      "cast": [
+        "Vince Vaughn",
+        "Colin Farrell",
+        "Rachel McAdams"
+      ],
+      "writer": [
+        "Nic Pizzolatto",
+        "Issa López"
+      ],
+      "awards": "Won 6 Primetime Emmys. 48 wins & 171 nominations total",
+      "released": "2014-01-12",
+      "officialSeasonCount": 4,
+      "officialEpisodeCount": 30,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     },
     {
       "id": "tt33332385",
@@ -12759,7 +16309,10 @@
             10
           ],
           "count": 10,
-          "range": "1–10"
+          "range": "1–10",
+          "officialCount": 10,
+          "missingEpisodes": [],
+          "complete": true
         }
       ],
       "seasonsSummary": "S01 (10)",
@@ -12777,7 +16330,22 @@
         "bitDepth": "10bit",
         "subs": "SoftSub",
         "qualityLabel": "1080p WEB-DL"
-      }
+      },
+      "cast": [
+        "Matthew Rhys",
+        "Kate O&apos;Flynn",
+        "Kevin Carroll"
+      ],
+      "writer": [
+        "Katie Dippold"
+      ],
+      "awards": "Won 14 Primetime Emmys. 24 wins & 15 nominations total",
+      "released": "2026-04-29",
+      "officialSeasonCount": 1,
+      "officialEpisodeCount": 10,
+      "missingSeasons": [],
+      "missingEpisodeCount": 0,
+      "isComplete": true
     }
   ]
 }

@@ -1107,6 +1107,9 @@ HTML_TEMPLATE = r"""<!doctype html>
         <option value="10bit">10bit</option>
         <option value="softsub">SoftSub</option>
         <option value="dubbed">Farsi Dubbed</option>
+        <option value="complete">Complete Series</option>
+        <option value="incomplete">Incomplete Series</option>
+        <option value="awards">Oscar / Emmy Winners</option>
         <option value="duplicates">Has duplicates</option>
       </select>
 
@@ -1220,6 +1223,9 @@ HTML_TEMPLATE = r"""<!doctype html>
           item.plot,
           (item.genres || []).join(" "),
           (item.director || []).join(" "),
+          (item.writer || []).join(" "),
+          (item.cast || []).join(" "),
+          item.awards || "",
           item.collection || "",
           item.country || "",
           item.seasonsSummary || "",
@@ -1388,7 +1394,13 @@ HTML_TEMPLATE = r"""<!doctype html>
           const pills = (item.seasons || []).map(
             (s) => `<span class="season-pill" title="Episodes ${esc(s.range)}">S${String(s.season).padStart(2, "0")}: ${s.count}</span>`
           ).join("");
-          const totalPill = `<span class="season-pill season-pill-total">${item.seasonCount}S · ${item.episodeCount} ep</span>`;
+          const totalLabel = item.isComplete === true
+            ? `${item.seasonCount}S · ${item.episodeCount} ep ✓`
+            : item.isComplete === false && item.officialEpisodeCount
+              ? `${item.seasonCount}/${item.officialSeasonCount}S · ${item.episodeCount}/${item.officialEpisodeCount} ep`
+              : `${item.seasonCount}S · ${item.episodeCount} ep`;
+          const totalClass = item.isComplete === false ? "season-pill dup-dot" : "season-pill season-pill-total";
+          const totalPill = `<span class="${totalClass}" title="${item.isComplete === true ? "All official episodes present" : item.isComplete === false ? "Missing seasons or episodes on drive" : ""}">${totalLabel}</span>`;
           const plotPreview = item.plot ? `<p class="plot-text">${esc(item.plot)}</p>` : "";
           plotColHtml = `<div class="seasons-inline">${totalPill}${pills}</div>${plotPreview}`;
         } else {
@@ -1506,6 +1518,9 @@ HTML_TEMPLATE = r"""<!doctype html>
         if (qf === "10bit") return (q.bitDepth || "").toLowerCase() === "10bit";
         if (qf === "softsub") return (q.subs || "").toLowerCase() === "softsub";
         if (qf === "dubbed") return eds.some((e) => e.includes("dubbed"));
+        if (qf === "complete") return item.type === "series" && item.isComplete === true;
+        if (qf === "incomplete") return item.type === "series" && item.isComplete === false;
+        if (qf === "awards") return /won\s+\d+\s+(oscar|primetime emmy|emmy|golden globe)/i.test(item.awards || "");
         if (qf === "duplicates") return (item.duplicatePaths && item.duplicatePaths.length > 0) || item.duplicateFiles > 0;
         return true;
       }
@@ -1629,6 +1644,19 @@ HTML_TEMPLATE = r"""<!doctype html>
           </div>
         `;
 
+        const awardsHtml = item.awards
+          ? `<div class="dialog-section"><h2>Awards</h2><div class="mono-path" style="font-family:var(--font-sans);color:var(--text)">${esc(item.awards)}</div></div>`
+          : "";
+
+        const crewItems = [];
+        if ((item.director || []).length) crewItems.push(["Director", item.director.join(", ")]);
+        if ((item.writer || []).length) crewItems.push([isSeries ? "Creator / Writer" : "Writer", item.writer.join(", ")]);
+        if ((item.cast || []).length) crewItems.push(["Cast", item.cast.join(", ")]);
+        if (item.released) crewItems.push(["Released", item.released]);
+        const crewHtml = crewItems.length
+          ? `<div class="dialog-section"><h2>Cast &amp; Crew</h2><div class="kv-grid" style="margin-top:0">${crewItems.map(([k, v]) => `<div class="kv-item"><strong>${esc(k)}</strong>${esc(v)}</div>`).join("")}</div></div>`
+          : "";
+
         // Release / Quality section
         const q = item.quality || {};
         const qFields = [];
@@ -1659,18 +1687,27 @@ HTML_TEMPLATE = r"""<!doctype html>
         let seasonsHtml = "";
         if (isSeries) {
           const rows = (item.seasons || []).map((s) => {
-            const missing = findMissingEpisodes(s.episodes);
+            const missing = (s.missingEpisodes && s.missingEpisodes.length)
+              ? s.missingEpisodes
+              : findMissingEpisodes(s.episodes);
+            const countText = s.officialCount != null
+              ? `${s.count} / ${s.officialCount} ${s.complete ? "✓" : ""}`
+              : `${s.count} episode${s.count === 1 ? "" : "s"}`;
             const missingHtml = missing.length
-              ? `<span class="missing-tag" title="Missing episodes before last available episode">Missing: ${missing.join(", ")}</span>`
+              ? `<span class="missing-tag" title="Missing episodes from official list">Missing: ${missing.slice(0, 12).join(", ")}${missing.length > 12 ? "…" : ""}</span>`
               : "";
             return `
               <tr>
                 <td><strong>Season ${s.season}</strong></td>
-                <td>${s.count} episode${s.count === 1 ? "" : "s"}</td>
+                <td>${countText}</td>
                 <td>Ep ${esc(s.range)}${missingHtml}</td>
               </tr>
             `;
           }).join("");
+
+          const missingSeasonsHtml = (item.missingSeasons && item.missingSeasons.length)
+            ? `<div class="warn-note"><strong>Missing seasons on drive:</strong> Season ${item.missingSeasons.join(", Season ")}</div>`
+            : "";
 
           const specialsEntries = Object.entries(item.specials || {});
           const specialsHtml = specialsEntries.length
@@ -1685,13 +1722,18 @@ HTML_TEMPLATE = r"""<!doctype html>
             ? `<div class="warn-note"><strong>Cleanup note:</strong> ${item.duplicateFiles} duplicate episode file${item.duplicateFiles === 1 ? "" : "s"} detected in this folder.</div>`
             : "";
 
+          const compTitle = item.officialEpisodeCount
+            ? `${item.seasonCount}/${item.officialSeasonCount} seasons · ${item.episodeCount}/${item.officialEpisodeCount} episodes${item.isComplete ? " ✓ Complete" : ""}`
+            : `${item.seasonCount} seasons · ${item.episodeCount} episodes`;
+
           seasonsHtml = `
             <div class="dialog-section">
-              <h2>Seasons &amp; Episodes on Drive (${item.seasonCount} seasons · ${item.episodeCount} episodes)</h2>
+              <h2>Seasons &amp; Episodes on Drive (${compTitle})</h2>
               <table class="season-table">
                 <thead><tr><th>Season</th><th>Count</th><th>Episodes Available</th></tr></thead>
                 <tbody>${rows}</tbody>
               </table>
+              ${missingSeasonsHtml}
               ${specialsHtml}
               ${extrasHtml}
               ${dupHtml}
@@ -1722,6 +1764,8 @@ HTML_TEMPLATE = r"""<!doctype html>
           ${statusBarHtml}
           ${plotHtml}
           ${genresHtml}
+          ${crewHtml}
+          ${awardsHtml}
           ${qualitySectionHtml}
           ${seasonsHtml}
           <div class="dialog-section">
