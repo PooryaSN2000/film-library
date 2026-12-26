@@ -601,6 +601,324 @@ HTML_TEMPLATE = r"""<!doctype html>
       }
     }
 
+    /* Grid View */
+    .grid-view {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
+      gap: 14px;
+    }
+
+    .grid-view[hidden] {
+      display: none;
+    }
+
+    .grid-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 0.12s, border-color 0.15s, box-shadow 0.15s;
+      position: relative;
+    }
+
+    .grid-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    .grid-card[hidden] {
+      display: none;
+    }
+
+    .grid-poster-wrap {
+      position: relative;
+      aspect-ratio: 2 / 3;
+      background: var(--surface-subtle);
+      overflow: hidden;
+    }
+
+    .grid-poster {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .grid-poster-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: 650;
+      color: var(--text-faint);
+      background: var(--surface-subtle);
+    }
+
+    .grid-rating-overlay {
+      position: absolute;
+      top: 7px;
+      left: 7px;
+      background: rgba(15, 15, 18, 0.82);
+      color: #fbbf24;
+      font-size: 11px;
+      font-weight: 650;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-variant-numeric: tabular-nums;
+      backdrop-filter: blur(4px);
+    }
+
+    .grid-status-overlay {
+      position: absolute;
+      top: 7px;
+      right: 7px;
+      width: 14px;
+      height: 14px;
+      margin: 0;
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      background: rgba(15, 15, 18, 0.55);
+      backdrop-filter: blur(3px);
+    }
+
+    .grid-body {
+      padding: 9px 10px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .grid-title {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .grid-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      font-size: 11px;
+      color: var(--text-faint);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Similar Titles */
+    .similar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+      gap: 10px;
+    }
+
+    .similar-card {
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      border-radius: 6px;
+      padding: 0;
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      font: inherit;
+      color: var(--text);
+      transition: border-color 0.15s, transform 0.12s;
+    }
+
+    .similar-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+
+    .similar-poster {
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      display: block;
+      background: var(--surface);
+    }
+
+    .similar-poster-fallback {
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--text-faint);
+      background: var(--surface);
+    }
+
+    .similar-info {
+      padding: 5px 6px 6px;
+    }
+
+    .similar-title {
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.25;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .similar-sub {
+      margin-top: 2px;
+      font-size: 10px;
+      color: var(--text-faint);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .collection-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--text);
+      border-radius: 5px;
+      padding: 3px 8px;
+      font-size: 11.5px;
+      font-weight: 500;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .collection-link-btn:hover {
+      background: var(--surface-hover);
+    }
+
+    /* Stats Modal */
+    .stats-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .stats-kpi {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .stats-kpi-val {
+      font-size: 18px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+    }
+
+    .stats-kpi-lbl {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-faint);
+    }
+
+    .bar-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 115px 1fr 42px;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .bar-label {
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .bar-track {
+      height: 8px;
+      background: var(--surface-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: var(--text);
+      border-radius: 999px;
+    }
+
+    .bar-count {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      color: var(--text-faint);
+      font-size: 11.5px;
+    }
+
+    .progress-bar {
+      display: flex;
+      height: 10px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      margin-bottom: 8px;
+    }
+
+    .top-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .top-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font: inherit;
+      font-size: 12.5px;
+      color: var(--text);
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .top-item:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .stats-two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .collection-chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
     .title-row {
       display: flex;
       align-items: flex-start;
@@ -1132,6 +1450,7 @@ HTML_TEMPLATE = r"""<!doctype html>
         <div class="stats" id="header-stats"></div>
         <div class="header-actions">
           <button type="button" class="icon-btn icon-btn-primary" id="random-pick" title="Pick a random title from current list">Pick</button>
+          <button type="button" class="icon-btn" id="open-stats" title="Library insights and statistics">Stats</button>
           <button type="button" class="icon-btn" id="export-csv" title="Export filtered rows to CSV">CSV</button>
           <button type="button" class="icon-btn" id="backup-status" title="Download watch status backup JSON">Backup</button>
           <button type="button" class="icon-btn" id="restore-status" title="Restore watch status backup JSON">Restore</button>
@@ -1152,6 +1471,11 @@ HTML_TEMPLATE = r"""<!doctype html>
         <button type="button" class="tab-btn" data-filter-type="series" aria-pressed="false">
           Series <span class="tab-count" id="count-series">0</span>
         </button>
+      </div>
+
+      <div class="tabs" role="group" aria-label="View mode">
+        <button type="button" class="tab-btn" data-view-mode="table" aria-pressed="true">Table</button>
+        <button type="button" class="tab-btn" data-view-mode="grid" aria-pressed="false">Grid</button>
       </div>
 
       <div class="search-wrap">
@@ -1202,6 +1526,10 @@ HTML_TEMPLATE = r"""<!doctype html>
         <option value="duplicates">Has duplicates</option>
       </select>
 
+      <select id="collection-filter" class="select-input" aria-label="Filter by collection or franchise">
+        <option value="">All collections</option>
+      </select>
+
       <select id="status-filter" class="select-input" aria-label="Filter by watch status">
         <option value="">All statuses</option>
         <option value="watched">Watched</option>
@@ -1224,7 +1552,7 @@ HTML_TEMPLATE = r"""<!doctype html>
 
     <div class="sr-only" role="status" aria-live="polite" id="live-status"></div>
 
-    <div class="table-wrapper" role="region" aria-labelledby="catalog-caption" tabindex="0">
+    <div class="table-wrapper" id="table-wrapper" role="region" aria-labelledby="catalog-caption" tabindex="0">
       <table id="catalog-table">
         <caption id="catalog-caption">Offline movie and TV series dataset</caption>
         <thead>
@@ -1272,6 +1600,9 @@ HTML_TEMPLATE = r"""<!doctype html>
       <div class="empty-state" id="empty-state" hidden>No titles match the current search or filters.</div>
     </div>
 
+    <div class="grid-view" id="grid-view" hidden></div>
+    <div class="empty-state" id="grid-empty-state" hidden>No titles match the current search or filters.</div>
+
     <footer class="footer">
       Click any title for full IMDb plot summary, release quality details, and exact episode breakdown. Watch status is saved locally in this browser.
     </footer>
@@ -1281,10 +1612,15 @@ HTML_TEMPLATE = r"""<!doctype html>
     <div class="dialog-inner" id="dialog-body"></div>
   </dialog>
 
+  <dialog id="stats-dialog" closedby="any" aria-labelledby="stats-dialog-title">
+    <div class="dialog-inner" id="stats-body"></div>
+  </dialog>
+
   <script id="catalog-data" type="application/json">__CATALOG_JSON__</script>
   <script>
     (() => {
       const STORAGE_KEY = "film-catalog-watch-status-v1";
+      const VIEW_KEY = "film-catalog-view-mode-v1";
       const DATA = JSON.parse(document.getElementById("catalog-data").textContent);
       const ITEMS = [...DATA.movies, ...DATA.series];
       const ITEM_BY_KEY = new Map();
@@ -1330,6 +1666,9 @@ HTML_TEMPLATE = r"""<!doctype html>
       });
 
       const table = document.getElementById("catalog-table");
+      const tableWrapper = document.getElementById("table-wrapper");
+      const gridView = document.getElementById("grid-view");
+      const gridEmptyEl = document.getElementById("grid-empty-state");
       const tbody = document.getElementById("catalog-tbody");
       const statusEl = document.getElementById("live-status");
       const emptyEl = document.getElementById("empty-state");
@@ -1341,13 +1680,18 @@ HTML_TEMPLATE = r"""<!doctype html>
       const ratingSelect = document.getElementById("rating-filter");
       const yearSelect = document.getElementById("year-filter");
       const qualitySelect = document.getElementById("quality-filter");
+      const collectionSelect = document.getElementById("collection-filter");
       const statusSelect = document.getElementById("status-filter");
       const dialog = document.getElementById("detail-dialog");
       const dialogBody = document.getElementById("dialog-body");
+      const statsDialog = document.getElementById("stats-dialog");
+      const statsBody = document.getElementById("stats-body");
       const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
 
       let activeType = "all";
+      let viewMode = localStorage.getItem(VIEW_KEY) === "grid" ? "grid" : "table";
       const rowsByKey = new Map();
+      const cardsByKey = new Map();
 
       function esc(str) {
         return String(str ?? "")
@@ -1426,20 +1770,38 @@ HTML_TEMPLATE = r"""<!doctype html>
         genreSelect.appendChild(opt);
       });
 
+      // Populate collections filter
+      const colMap = new Map();
+      ITEMS.forEach((it) => {
+        if (it.collection) colMap.set(it.collection, (colMap.get(it.collection) || 0) + 1);
+      });
+      [...colMap.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).forEach(([name, cnt]) => {
+        const opt = document.createElement("option");
+        opt.value = name;
+        opt.textContent = `${name} (${cnt})`;
+        collectionSelect.appendChild(opt);
+      });
+
       function updateRowStatusUI(item) {
         const tr = rowsByKey.get(item._key);
-        if (!tr) return;
         const st = getStatus(item);
-        const dot = tr.querySelector(".status-dot-btn");
-        dot.dataset.status = st;
-        dot.title = st ? `Status: ${STATUS_LABELS[st]} (click to change)` : "Mark status (click to cycle)";
-        dot.setAttribute("aria-label", dot.title);
-
-        const tagSlot = tr.querySelector(".status-tag-slot");
-        if (st && STATUS_LABELS[st]) {
-          tagSlot.innerHTML = `<span class="status-tag status-tag-${st}">${STATUS_LABELS[st]}</span>`;
-        } else {
-          tagSlot.innerHTML = "";
+        const dotTitle = st ? `Status: ${STATUS_LABELS[st]} (click to change)` : "Mark status (click to cycle)";
+        if (tr) {
+          const dot = tr.querySelector(".status-dot-btn");
+          dot.dataset.status = st;
+          dot.title = dotTitle;
+          dot.setAttribute("aria-label", dotTitle);
+          const tagSlot = tr.querySelector(".status-tag-slot");
+          tagSlot.innerHTML = st && STATUS_LABELS[st]
+            ? `<span class="status-tag status-tag-${st}">${STATUS_LABELS[st]}</span>`
+            : "";
+        }
+        const card = cardsByKey.get(item._key);
+        if (card) {
+          const cDot = card.querySelector(".status-dot-btn");
+          cDot.dataset.status = st;
+          cDot.title = dotTitle;
+          cDot.setAttribute("aria-label", dotTitle);
         }
       }
 
@@ -1462,8 +1824,9 @@ HTML_TEMPLATE = r"""<!doctype html>
         return `<img class="${cls}" src="${esc(item.poster)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fallback-cls="${fallbackCls}" data-initials="${init}">`;
       }
 
-      // Build table rows once
+      // Build table rows and grid cards once
       const frag = document.createDocumentFragment();
+      const gridFrag = document.createDocumentFragment();
       ITEMS.forEach((item) => {
         const tr = document.createElement("tr");
         tr.dataset.key = item._key;
@@ -1546,10 +1909,46 @@ HTML_TEMPLATE = r"""<!doctype html>
 
         rowsByKey.set(item._key, tr);
         frag.appendChild(tr);
+
+        const card = document.createElement("article");
+        card.className = "grid-card";
+        card.dataset.key = item._key;
+        card.innerHTML = `
+          <div class="grid-poster-wrap">
+            ${posterMarkup(item, "grid-poster", "grid-poster-fallback")}
+            ${item.rating != null ? `<span class="grid-rating-overlay">★ ${item.rating.toFixed(1)}</span>` : ""}
+            <button type="button" class="status-dot-btn grid-status-overlay" data-cycle-status="${item._key}" data-status=""></button>
+          </div>
+          <div class="grid-body">
+            <div class="grid-title">${esc(item.title)}</div>
+            <div class="grid-meta">
+              <span>${esc(item.year ?? "—")} · ${isSeries ? `${item.seasonCount}S` : "Movie"}</span>
+              <span>${esc(q.resolution || "")}</span>
+            </div>
+          </div>
+        `;
+        cardsByKey.set(item._key, card);
+        gridFrag.appendChild(card);
         updateRowStatusUI(item);
       });
       tbody.appendChild(frag);
+      gridView.appendChild(gridFrag);
       updateHeaderStats();
+
+      function applyViewMode(mode) {
+        viewMode = mode === "grid" ? "grid" : "table";
+        localStorage.setItem(VIEW_KEY, viewMode);
+        document.querySelectorAll("[data-view-mode]").forEach((b) => {
+          b.setAttribute("aria-pressed", String(b.dataset.viewMode === viewMode));
+        });
+        tableWrapper.hidden = viewMode !== "table";
+        gridView.hidden = viewMode !== "grid";
+        applyFilters();
+      }
+
+      document.querySelectorAll("[data-view-mode]").forEach((btn) => {
+        btn.addEventListener("click", () => applyViewMode(btn.dataset.viewMode));
+      });
 
       document.addEventListener("error", (e) => {
         const img = e.target;
@@ -1566,7 +1965,14 @@ HTML_TEMPLATE = r"""<!doctype html>
         const move = typeof tbody.moveBefore === "function"
           ? (row) => tbody.moveBefore(row, null)
           : (row) => tbody.appendChild(row);
-        for (const row of orderedRows) move(row);
+        const moveCard = typeof gridView.moveBefore === "function"
+          ? (el) => gridView.moveBefore(el, null)
+          : (el) => gridView.appendChild(el);
+        for (const row of orderedRows) {
+          move(row);
+          const card = cardsByKey.get(row.dataset.key);
+          if (card) moveCard(card);
+        }
       }
 
       function sortBy(button, forcedDirection) {
@@ -1655,50 +2061,55 @@ HTML_TEMPLATE = r"""<!doctype html>
         const minRating = Number(ratingSelect.value) || 0;
         const yf = yearSelect.value;
         const qf = qualitySelect.value;
+        const cf = collectionSelect.value;
         const sf = statusSelect.value;
         let visible = 0;
 
         for (const item of ITEMS) {
           const tr = rowsByKey.get(item._key);
+          const card = cardsByKey.get(item._key);
           const matchType = activeType === "all" || item.type === activeType;
           const matchGenre = !genre || (item.genres || []).includes(genre);
           const matchRating = minRating === 0 || (item.rating != null && item.rating >= minRating);
           const matchQuery = !q || item._search.includes(q);
           const matchYear = matchYearFilter(item, yf);
           const matchQuality = matchQualityFilter(item, qf);
+          const matchCol = !cf || item.collection === cf;
           const st = getStatus(item);
           const matchStatus = !sf || (sf === "unwatched" ? !st : st === sf);
-          const show = matchType && matchGenre && matchRating && matchQuery && matchYear && matchQuality && matchStatus;
+          const show = matchType && matchGenre && matchRating && matchQuery && matchYear && matchQuality && matchCol && matchStatus;
           tr.hidden = !show;
+          if (card) card.hidden = !show;
           if (show) visible++;
         }
 
-        const hasFilter = activeType !== "all" || Boolean(q) || Boolean(genre) || minRating > 0 || Boolean(yf) || Boolean(qf) || Boolean(sf);
+        const hasFilter = activeType !== "all" || Boolean(q) || Boolean(genre) || minRating > 0 || Boolean(yf) || Boolean(qf) || Boolean(cf) || Boolean(sf);
         clearBtn.hidden = !hasFilter;
-        emptyEl.hidden = visible > 0;
+        emptyEl.hidden = viewMode !== "table" || visible > 0;
+        gridEmptyEl.hidden = viewMode !== "grid" || visible > 0;
         visibleSummaryEl.textContent = visible === ITEMS.length
           ? `Showing all ${visible} titles`
           : `Showing ${visible} of ${ITEMS.length} titles`;
         statusEl.textContent = `${visible} titles shown`;
       }
 
-      document.querySelectorAll(".tab-btn").forEach((btn) => {
+      document.querySelectorAll(".tab-btn[data-filter-type]").forEach((btn) => {
         btn.addEventListener("click", () => {
           activeType = btn.dataset.filterType;
-          document.querySelectorAll(".tab-btn").forEach((b) => {
+          document.querySelectorAll(".tab-btn[data-filter-type]").forEach((b) => {
             b.setAttribute("aria-pressed", String(b === btn));
           });
           applyFilters();
         });
       });
 
-      [searchInput, genreSelect, ratingSelect, yearSelect, qualitySelect, statusSelect].forEach((el) => {
+      [searchInput, genreSelect, ratingSelect, yearSelect, qualitySelect, collectionSelect, statusSelect].forEach((el) => {
         el.addEventListener(el === searchInput ? "input" : "change", applyFilters);
       });
 
       clearBtn.addEventListener("click", () => {
         activeType = "all";
-        document.querySelectorAll(".tab-btn").forEach((b) => {
+        document.querySelectorAll(".tab-btn[data-filter-type]").forEach((b) => {
           b.setAttribute("aria-pressed", String(b.dataset.filterType === "all"));
         });
         searchInput.value = "";
@@ -1706,6 +2117,7 @@ HTML_TEMPLATE = r"""<!doctype html>
         ratingSelect.value = "0";
         yearSelect.value = "";
         qualitySelect.value = "";
+        collectionSelect.value = "";
         statusSelect.value = "";
         applyFilters();
       });
@@ -1722,6 +2134,29 @@ HTML_TEMPLATE = r"""<!doctype html>
           applyFilters();
         }
       });
+
+      function findSimilarTitles(target) {
+        const tGenres = new Set(target.genres || []);
+        const tDir = new Set([...(target.director || []), ...(target.writer || [])].map((x) => x.toLowerCase()));
+        return ITEMS
+          .filter((it) => it._key !== target._key)
+          .map((it) => {
+            let score = 0;
+            if (target.collection && it.collection === target.collection) score += 100;
+            const iDir = [...(it.director || []), ...(it.writer || [])];
+            iDir.forEach((d) => { if (tDir.has(d.toLowerCase())) score += 14; });
+            (it.genres || []).forEach((g) => { if (tGenres.has(g)) score += 8; });
+            if (it.type === target.type) score += 2;
+            if (it.rating != null && target.rating != null) {
+              score += Math.max(0, 3 - Math.abs(it.rating - target.rating));
+            }
+            return { item: it, score };
+          })
+          .filter((x) => x.score >= 10)
+          .sort((a, b) => b.score - a.score || (b.item.rating || 0) - (a.item.rating || 0))
+          .slice(0, 6)
+          .map((x) => x.item);
+      }
 
       // Detail Dialog
       function openDetail(item) {
@@ -1868,12 +2303,32 @@ HTML_TEMPLATE = r"""<!doctype html>
           ? `<div class="kv-item"><strong>Director</strong>${esc(item.director.join(", "))}</div>`
           : "";
         const colHtml = item.collection
-          ? `<div class="kv-item"><strong>Collection</strong>${esc(item.collection)}</div>`
+          ? `<div class="kv-item"><strong>Collection</strong><button type="button" class="collection-link-btn" data-filter-col="${esc(item.collection)}">${esc(item.collection)} (${colMap.get(item.collection) || 0})</button></div>`
           : "";
         const dupMovieHtml = (item.duplicatePaths || []).length
           ? `<div class="warn-note"><strong>Duplicate copy also found at:</strong> ${item.duplicatePaths.map(esc).join(", ")}</div>`
           : "";
         const fullPath = item.path;
+
+        const similar = findSimilarTitles(item);
+        const similarHtml = similar.length
+          ? `
+            <div class="dialog-section">
+              <h2>${item.collection ? "In Collection &amp; Similar on Your Drive" : "Similar on Your Drive"}</h2>
+              <div class="similar-grid">
+                ${similar.map((sim) => `
+                  <button type="button" class="similar-card" data-open-sim="${sim._key}">
+                    ${posterMarkup(sim, "similar-poster", "similar-poster-fallback")}
+                    <div class="similar-info">
+                      <div class="similar-title">${esc(sim.title)}</div>
+                      <div class="similar-sub">${sim.rating != null ? "★ " + sim.rating.toFixed(1) : "—"} · ${esc(sim.year ?? "")}</div>
+                    </div>
+                  </button>
+                `).join("")}
+              </div>
+            </div>
+          `
+          : "";
 
         dialogBody.innerHTML = `
           <div class="dialog-header">
@@ -1910,9 +2365,23 @@ HTML_TEMPLATE = r"""<!doctype html>
             </div>
             ${dupMovieHtml}
           </div>
+          ${similarHtml}
         `;
 
         document.getElementById("dialog-close-btn").addEventListener("click", () => dialog.close());
+        dialogBody.querySelectorAll("[data-open-sim]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const sim = ITEM_BY_KEY.get(btn.dataset.openSim);
+            if (sim) openDetail(sim);
+          });
+        });
+        dialogBody.querySelectorAll("[data-filter-col]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            collectionSelect.value = btn.dataset.filterCol;
+            dialog.close();
+            applyFilters();
+          });
+        });
         document.getElementById("copy-path-btn").addEventListener("click", async (ev) => {
           try {
             await navigator.clipboard.writeText(fullPath);
@@ -1940,7 +2409,7 @@ HTML_TEMPLATE = r"""<!doctype html>
         dialog.showModal();
       }
 
-      tbody.addEventListener("click", (e) => {
+      function handleCatalogClick(e) {
         const dot = e.target.closest("[data-cycle-status]");
         if (dot) {
           e.stopPropagation();
@@ -1963,12 +2432,148 @@ HTML_TEMPLATE = r"""<!doctype html>
           if (item) openDetail(item);
           return;
         }
-        const tr = e.target.closest("tr[data-key]");
-        if (tr && !window.getSelection().toString()) {
-          const item = ITEM_BY_KEY.get(tr.dataset.key);
+        const el = e.target.closest("[data-key]");
+        if (el && !window.getSelection().toString()) {
+          const item = ITEM_BY_KEY.get(el.dataset.key);
           if (item) openDetail(item);
         }
-      });
+      }
+
+      tbody.addEventListener("click", handleCatalogClick);
+      gridView.addEventListener("click", handleCatalogClick);
+
+      // Stats Modal
+      function openStatsModal() {
+        const rated = ITEMS.filter((x) => x.rating != null);
+        const avgRating = rated.length
+          ? (rated.reduce((sum, x) => sum + x.rating, 0) / rated.length).toFixed(2)
+          : "—";
+
+        const watched = ITEMS.filter((x) => getStatus(x) === "watched").length;
+        const watching = ITEMS.filter((x) => getStatus(x) === "watching").length;
+        const towatch = ITEMS.filter((x) => getStatus(x) === "towatch").length;
+        const unwatched = ITEMS.length - watched - watching - towatch;
+        const pct = (n) => `${((n / ITEMS.length) * 100).toFixed(1)}%`;
+
+        const genreCounts = new Map();
+        ITEMS.forEach((it) => (it.genres || []).forEach((g) => genreCounts.set(g, (genreCounts.get(g) || 0) + 1)));
+        const topGenres = [...genreCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8);
+        const maxG = topGenres[0]?.[1] || 1;
+
+        const decades = [
+          ["2020s", (y) => y >= 2020],
+          ["2010s", (y) => y >= 2010 && y <= 2019],
+          ["2000s", (y) => y >= 2000 && y <= 2009],
+          ["1990s", (y) => y >= 1990 && y <= 1999],
+          ["Classic (<1990)", (y) => y < 1990],
+        ].map(([label, fn]) => [label, ITEMS.filter((it) => it.year && fn(it.year)).length]);
+        const maxD = Math.max(...decades.map((d) => d[1]), 1);
+
+        const dirCounts = new Map();
+        DATA.movies.forEach((m) => (m.director || []).forEach((d) => dirCounts.set(d, (dirCounts.get(d) || 0) + 1)));
+        const topDirs = [...dirCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 7);
+        const maxDir = topDirs[0]?.[1] || 1;
+
+        const srcCounts = new Map();
+        DATA.movies.forEach((m) => {
+          const s = (m.quality && m.quality.source) || "Other";
+          srcCounts.set(s, (srcCounts.get(s) || 0) + 1);
+        });
+        const topSrc = [...srcCounts.entries()].sort((a, b) => b[1] - a[1]);
+        const maxSrc = topSrc[0]?.[1] || 1;
+
+        const topMovies = [...DATA.movies].filter((x) => x.rating != null).sort((a, b) => b.rating - a.rating || (b.votes || 0) - (a.votes || 0)).slice(0, 5);
+        const topSeries = [...DATA.series].filter((x) => x.rating != null).sort((a, b) => b.rating - a.rating || (b.votes || 0) - (a.votes || 0)).slice(0, 5);
+
+        const completeS = DATA.series.filter((s) => s.isComplete === true).length;
+        const incompleteS = DATA.series.filter((s) => s.isComplete === false).length;
+
+        const renderBars = (rows, max) => `<div class="bar-list">${rows.map(([lbl, cnt]) => `
+          <div class="bar-row">
+            <span class="bar-label" title="${esc(lbl)}">${esc(lbl)}</span>
+            <div class="bar-track"><div class="bar-fill" style="width:${(cnt / max * 100).toFixed(1)}%"></div></div>
+            <span class="bar-count">${cnt}</span>
+          </div>
+        `).join("")}</div>`;
+
+        statsBody.innerHTML = `
+          <div class="dialog-header">
+            <div>
+              <h1 class="dialog-title" id="stats-dialog-title">Library Insights</h1>
+              <div class="dialog-meta">${DATA.stats.movieCount} movies · ${DATA.stats.seriesCount} series · ${DATA.stats.totalEpisodes.toLocaleString("en-US")} episodes</div>
+            </div>
+            <button type="button" class="dialog-close" id="stats-close-btn" aria-label="Close statistics" autofocus>×</button>
+          </div>
+
+          <div class="stats-kpi-grid">
+            <div class="stats-kpi"><div class="stats-kpi-val">${avgRating}</div><div class="stats-kpi-lbl">Avg IMDb</div></div>
+            <div class="stats-kpi"><div class="stats-kpi-val">${esc(DATA.stats.totalSizeLabel)}</div><div class="stats-kpi-lbl">On Disk</div></div>
+            <div class="stats-kpi"><div class="stats-kpi-val">${completeS}/${DATA.series.length}</div><div class="stats-kpi-lbl">Complete Series</div></div>
+            <div class="stats-kpi"><div class="stats-kpi-val">${colMap.size}</div><div class="stats-kpi-lbl">Collections</div></div>
+          </div>
+
+          <div class="dialog-section">
+            <h2>Watch Progress (${watched} of ${ITEMS.length} watched)</h2>
+            <div class="progress-bar">
+              <div style="width:${pct(watched)};background:#22c55e" title="Watched: ${watched}"></div>
+              <div style="width:${pct(watching)};background:#3b82f6" title="Watching: ${watching}"></div>
+              <div style="width:${pct(towatch)};background:#a855f7" title="To Watch: ${towatch}"></div>
+            </div>
+            <div style="font-size:12px;color:var(--text-faint)">Watched: ${watched} · Watching: ${watching} · To Watch: ${towatch} · Unwatched: ${unwatched}</div>
+          </div>
+
+          <div class="stats-two-col">
+            <div class="dialog-section"><h2>Top Genres</h2>${renderBars(topGenres, maxG)}</div>
+            <div class="dialog-section"><h2>Release Decades</h2>${renderBars(decades, maxD)}</div>
+          </div>
+
+          <div class="stats-two-col">
+            <div class="dialog-section"><h2>Top Movie Directors</h2>${renderBars(topDirs, maxDir)}</div>
+            <div class="dialog-section"><h2>Movie Sources (${incompleteS} incomplete series)</h2>${renderBars(topSrc, maxSrc)}</div>
+          </div>
+
+          <div class="dialog-section">
+            <h2>Collections &amp; Franchises</h2>
+            <div class="collection-chip-list">
+              ${[...colMap.entries()].sort((a, b) => b[1] - a[1]).map(([name, cnt]) => `<button type="button" class="collection-link-btn" data-stats-col="${esc(name)}">${esc(name)} (${cnt})</button>`).join("")}
+            </div>
+          </div>
+
+          <div class="stats-two-col">
+            <div class="dialog-section">
+              <h2>Top Rated Movies</h2>
+              <div class="top-list">
+                ${topMovies.map((it) => `<button type="button" class="top-item" data-stats-open="${it._key}"><span>${esc(it.title)}</span><strong style="color:var(--star)">★ ${it.rating.toFixed(1)}</strong></button>`).join("")}
+              </div>
+            </div>
+            <div class="dialog-section">
+              <h2>Top Rated Series</h2>
+              <div class="top-list">
+                ${topSeries.map((it) => `<button type="button" class="top-item" data-stats-open="${it._key}"><span>${esc(it.title)}</span><strong style="color:var(--star)">★ ${it.rating.toFixed(1)}</strong></button>`).join("")}
+              </div>
+            </div>
+          </div>
+        `;
+
+        document.getElementById("stats-close-btn").addEventListener("click", () => statsDialog.close());
+        statsBody.querySelectorAll("[data-stats-open]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const item = ITEM_BY_KEY.get(btn.dataset.statsOpen);
+            statsDialog.close();
+            if (item) openDetail(item);
+          });
+        });
+        statsBody.querySelectorAll("[data-stats-col]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            collectionSelect.value = btn.dataset.statsCol;
+            statsDialog.close();
+            applyFilters();
+          });
+        });
+        statsDialog.showModal();
+      }
+
+      document.getElementById("open-stats").addEventListener("click", openStatsModal);
 
       // Random Pick
       document.getElementById("random-pick").addEventListener("click", () => {
@@ -2012,13 +2617,15 @@ HTML_TEMPLATE = r"""<!doctype html>
 
       // Fallback light-dismiss when <dialog closedby> is unsupported
       if (!("closedBy" in HTMLDialogElement.prototype)) {
-        const outside = (e) => {
-          const r = dialog.getBoundingClientRect();
-          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-        };
-        let pressedOutside = false;
-        dialog.addEventListener("pointerdown", (e) => { pressedOutside = outside(e); });
-        dialog.addEventListener("pointerup", (e) => { if (pressedOutside && outside(e)) dialog.close(); });
+        for (const dlg of [dialog, statsDialog]) {
+          const outside = (e) => {
+            const r = dlg.getBoundingClientRect();
+            return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+          };
+          let pressedOutside = false;
+          dlg.addEventListener("pointerdown", (e) => { pressedOutside = outside(e); });
+          dlg.addEventListener("pointerup", (e) => { if (pressedOutside && outside(e)) dlg.close(); });
+        }
       }
 
       // Theme toggle (persisted)
@@ -2070,7 +2677,7 @@ HTML_TEMPLATE = r"""<!doctype html>
         URL.revokeObjectURL(a.href);
       });
 
-      applyFilters();
+      applyViewMode(viewMode);
     })();
   </script>
 </body>

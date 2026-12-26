@@ -22,7 +22,23 @@
     "duplicateMovies": 1,
     "duplicateSeriesFiles": 26,
     "completeSeriesCount": 47,
-    "incompleteSeriesCount": 19
+    "incompleteSeriesCount": 19,
+    "collections": {
+      "Harry Potter": 9,
+      "The Dark Knight Trilogy": 3,
+      "Before Trilogy": 3,
+      "Fifty Shades": 3,
+      "Knives Out": 3,
+      "Spider-Man": 3,
+      "The Lord of the Rings": 3,
+      "Game of Thrones Universe": 3,
+      "Spartacus": 3,
+      "Peaky Blinders": 2,
+      "The Godfather": 2,
+      "Breaking Bad Universe": 2,
+      "The Boys Universe": 2,
+      "Outlander": 2
+    }
   },
   "movies": [
     {
@@ -803,7 +819,7 @@
         "Christopher Nolan"
       ],
       "country": "United States, United Kingdom",
-      "collection": null,
+      "collection": "The Dark Knight Trilogy",
       "sizeBytes": 1721747097,
       "sizeLabel": "1.6 GB",
       "path": "Movies/Batman Begins 2005",
@@ -854,7 +870,7 @@
         "Richard Linklater"
       ],
       "country": "United States",
-      "collection": null,
+      "collection": "Before Trilogy",
       "sizeBytes": 3173604132,
       "sizeLabel": "3.0 GB",
       "path": "Movies/Before Midnight 2013",
@@ -908,7 +924,7 @@
         "Richard Linklater"
       ],
       "country": "United States, Austria",
-      "collection": null,
+      "collection": "Before Trilogy",
       "sizeBytes": 2561664291,
       "sizeLabel": "2.4 GB",
       "path": "Movies/Before Sunrise 1995",
@@ -960,7 +976,7 @@
         "Richard Linklater"
       ],
       "country": "United States",
-      "collection": null,
+      "collection": "Before Trilogy",
       "sizeBytes": 3879460145,
       "sizeLabel": "3.6 GB",
       "path": "Movies/Before Sunset 2004",
@@ -2187,7 +2203,7 @@
         "James Foley"
       ],
       "country": "China, Japan, United States, Canada",
-      "collection": null,
+      "collection": "Fifty Shades",
       "sizeBytes": 2136613935,
       "sizeLabel": "2.0 GB",
       "path": "Movies/Fifty Shades Darker 2017",
@@ -2240,7 +2256,7 @@
         "James Foley"
       ],
       "country": "China, United States, France, Canada, Japan",
-      "collection": null,
+      "collection": "Fifty Shades",
       "sizeBytes": 1828099432,
       "sizeLabel": "1.7 GB",
       "path": "Movies/Fifty Shades Freed 2018",
@@ -2293,7 +2309,7 @@
         "Sam Taylor-Johnson"
       ],
       "country": "United States",
-      "collection": null,
+      "collection": "Fifty Shades",
       "sizeBytes": 1431708174,
       "sizeLabel": "1.3 GB",
       "path": "Movies/Fifty Shades of Grey 2015",
@@ -2600,7 +2616,7 @@
         "Rian Johnson"
       ],
       "country": "United States, United Kingdom",
-      "collection": null,
+      "collection": "Knives Out",
       "sizeBytes": 2972359784,
       "sizeLabel": "2.8 GB",
       "path": "Movies/Glass Onion A Knives Out Mystery 2022",
@@ -3980,7 +3996,7 @@
         "Rian Johnson"
       ],
       "country": "United States",
-      "collection": null,
+      "collection": "Knives Out",
       "sizeBytes": 2327908097,
       "sizeLabel": "2.2 GB",
       "path": "Movies/Knives Out 2019",
@@ -5148,7 +5164,7 @@
         "Tom Harper"
       ],
       "country": "United Kingdom, France, United States",
-      "collection": null,
+      "collection": "Peaky Blinders",
       "sizeBytes": 1538621631,
       "sizeLabel": "1.4 GB",
       "path": "Movies/Peaky Blinders The Immortal Man 2026",
@@ -6011,7 +6027,7 @@
         "Destin Daniel Cretton"
       ],
       "country": "United States, Canada, United Kingdom, Germany",
-      "collection": null,
+      "collection": "Spider-Man",
       "sizeBytes": 2341653474,
       "sizeLabel": "2.2 GB",
       "path": "Movies/Spider Man Brand New Day 2026",
@@ -6063,7 +6079,7 @@
         "Jon Watts"
       ],
       "country": "United States",
-      "collection": null,
+      "collection": "Spider-Man",
       "sizeBytes": 2933066258,
       "sizeLabel": "2.7 GB",
       "path": "Movies/Spider Man No Way Home 2021",
@@ -6362,7 +6378,7 @@
         "Christopher Nolan"
       ],
       "country": "United States, United Kingdom",
-      "collection": null,
+      "collection": "The Dark Knight Trilogy",
       "sizeBytes": 2139876468,
       "sizeLabel": "2.0 GB",
       "path": "Movies/The Dark Knight 2008",
@@ -6413,7 +6429,7 @@
         "Christopher Nolan"
       ],
       "country": "United Kingdom, United States",
-      "collection": null,
+      "collection": "The Dark Knight Trilogy",
       "sizeBytes": 2705304286,
       "sizeLabel": "2.5 GB",
       "path": "Movies/Batman The Dark Knight Rises 2012",
@@ -6815,7 +6831,7 @@
         "Francis Ford Coppola"
       ],
       "country": "United States",
-      "collection": null,
+      "collection": "The Godfather",
       "sizeBytes": 3370048603,
       "sizeLabel": "3.1 GB",
       "path": "Movies/The Godfather 1972",
@@ -6867,7 +6883,7 @@
         "Francis Ford Coppola"
       ],
       "country": "United States",
-      "collection": null,
+      "collection": "The Godfather",
       "sizeBytes": 3897266428,
       "sizeLabel": "3.6 GB",
       "path": "Movies/The Godfather Part II 1974",
@@ -7281,7 +7297,7 @@
         "Peter Jackson"
       ],
       "country": "New Zealand, United States",
-      "collection": null,
+      "collection": "The Lord of the Rings",
       "sizeBytes": 3857092817,
       "sizeLabel": "3.6 GB",
       "path": "Movies/The Lord of the Rings The Fellowship of the Ring 2001",
@@ -7335,7 +7351,7 @@
         "Peter Jackson"
       ],
       "country": "New Zealand, United States",
-      "collection": null,
+      "collection": "The Lord of the Rings",
       "sizeBytes": 6124298417,
       "sizeLabel": "5.7 GB",
       "path": "Movies/The Lord of the Rings The Return of the King 2003",
@@ -7389,7 +7405,7 @@
         "Peter Jackson"
       ],
       "country": "New Zealand, United States",
-      "collection": null,
+      "collection": "The Lord of the Rings",
       "sizeBytes": 5910106052,
       "sizeLabel": "5.5 GB",
       "path": "Movies/The Lord of the Rings The Two Towers 2002",
@@ -8667,7 +8683,7 @@
         "Rian Johnson"
       ],
       "country": "United States",
-      "collection": null,
+      "collection": "Knives Out",
       "sizeBytes": 2721025225,
       "sizeLabel": "2.5 GB",
       "path": "Movies/Wake Up Dead Man A Knives Out Mystery 2025",
@@ -9125,7 +9141,8 @@
       ],
       "missingEpisodeCount": 0,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt27497448/img"
+      "poster": "https://images.metahub.space/poster/small/tt27497448/img",
+      "collection": "Game of Thrones Universe"
     },
     {
       "id": "tt31806037",
@@ -9200,7 +9217,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt31806037/img"
+      "poster": "https://images.metahub.space/poster/small/tt31806037/img",
+      "collection": null
     },
     {
       "id": "tt13649112",
@@ -9276,7 +9294,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt13649112/img"
+      "poster": "https://images.metahub.space/poster/small/tt13649112/img",
+      "collection": null
     },
     {
       "id": "tt0185906",
@@ -9356,7 +9375,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt0185906/img"
+      "poster": "https://images.metahub.space/poster/small/tt0185906/img",
+      "collection": null
     },
     {
       "id": "tt2017109",
@@ -9494,7 +9514,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt2017109/img"
+      "poster": "https://images.metahub.space/poster/small/tt2017109/img",
+      "collection": null
     },
     {
       "id": "tt3032476",
@@ -9676,7 +9697,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt3032476/img"
+      "poster": "https://images.metahub.space/poster/small/tt3032476/img",
+      "collection": "Breaking Bad Universe"
     },
     {
       "id": "tt4301160",
@@ -9751,7 +9773,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt4301160/img"
+      "poster": "https://images.metahub.space/poster/small/tt4301160/img",
+      "collection": null
     },
     {
       "id": "tt2085059",
@@ -9913,7 +9936,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt2085059/img"
+      "poster": "https://images.metahub.space/poster/small/tt2085059/img",
+      "collection": null
     },
     {
       "id": "tt3398228",
@@ -10108,7 +10132,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt3398228/img"
+      "poster": "https://images.metahub.space/poster/small/tt3398228/img",
+      "collection": null
     },
     {
       "id": "tt0903747",
@@ -10279,7 +10304,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt0903747/img"
+      "poster": "https://images.metahub.space/poster/small/tt0903747/img",
+      "collection": "Breaking Bad Universe"
     },
     {
       "id": "tt7366338",
@@ -10353,7 +10379,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt7366338/img"
+      "poster": "https://images.metahub.space/poster/small/tt7366338/img",
+      "collection": null
     },
     {
       "id": "tt2395695",
@@ -10434,7 +10461,8 @@
       ],
       "missingEpisodeCount": 0,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt2395695/img"
+      "poster": "https://images.metahub.space/poster/small/tt2395695/img",
+      "collection": null
     },
     {
       "id": "tt5753856",
@@ -10550,7 +10578,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt5753856/img"
+      "poster": "https://images.metahub.space/poster/small/tt5753856/img",
+      "collection": null
     },
     {
       "id": "tt19231492",
@@ -10649,7 +10678,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 8,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt19231492/img"
+      "poster": "https://images.metahub.space/poster/small/tt19231492/img",
+      "collection": null
     },
     {
       "id": "tt0348914",
@@ -10776,7 +10806,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt0348914/img"
+      "poster": "https://images.metahub.space/poster/small/tt0348914/img",
+      "collection": null
     },
     {
       "id": "tt21097264",
@@ -10847,7 +10878,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt21097264/img"
+      "poster": "https://images.metahub.space/poster/small/tt21097264/img",
+      "collection": null
     },
     {
       "id": "tt8772296",
@@ -10963,7 +10995,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt8772296/img"
+      "poster": "https://images.metahub.space/poster/small/tt8772296/img",
+      "collection": null
     },
     {
       "id": "tt12637874",
@@ -11059,7 +11092,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt12637874/img"
+      "poster": "https://images.metahub.space/poster/small/tt12637874/img",
+      "collection": null
     },
     {
       "id": "tt0944947",
@@ -11271,7 +11305,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt0944947/img"
+      "poster": "https://images.metahub.space/poster/small/tt0944947/img",
+      "collection": "Game of Thrones Universe"
     },
     {
       "id": "tt13159924",
@@ -11368,7 +11403,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt13159924/img"
+      "poster": "https://images.metahub.space/poster/small/tt13159924/img",
+      "collection": "The Boys Universe"
     },
     {
       "id": "tt13918446",
@@ -11445,7 +11481,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 6,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt13918446/img"
+      "poster": "https://images.metahub.space/poster/small/tt13918446/img",
+      "collection": "Harry Potter"
     },
     {
       "id": "tt11198330",
@@ -11562,7 +11599,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt11198330/img"
+      "poster": "https://images.metahub.space/poster/small/tt11198330/img",
+      "collection": "Game of Thrones Universe"
     },
     {
       "id": "tt14586350",
@@ -11706,7 +11744,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt14586350/img"
+      "poster": "https://images.metahub.space/poster/small/tt14586350/img",
+      "collection": null
     },
     {
       "id": "tt31137273",
@@ -11782,7 +11821,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt31137273/img"
+      "poster": "https://images.metahub.space/poster/small/tt31137273/img",
+      "collection": null
     },
     {
       "id": "tt5290382",
@@ -11882,7 +11922,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 4,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt5290382/img"
+      "poster": "https://images.metahub.space/poster/small/tt5290382/img",
+      "collection": null
     },
     {
       "id": "tt6468322",
@@ -12037,7 +12078,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 1,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt6468322/img"
+      "poster": "https://images.metahub.space/poster/small/tt6468322/img",
+      "collection": null
     },
     {
       "id": "tt2707408",
@@ -12158,7 +12200,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt2707408/img"
+      "poster": "https://images.metahub.space/poster/small/tt2707408/img",
+      "collection": null
     },
     {
       "id": "tt26933824",
@@ -12260,7 +12303,8 @@
       ],
       "missingEpisodeCount": 1,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt26933824/img"
+      "poster": "https://images.metahub.space/poster/small/tt26933824/img",
+      "collection": null
     },
     {
       "id": "tt9059760",
@@ -12340,7 +12384,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt9059760/img"
+      "poster": "https://images.metahub.space/poster/small/tt9059760/img",
+      "collection": null
     },
     {
       "id": "tt33546863",
@@ -12419,7 +12464,8 @@
       ],
       "missingEpisodeCount": 0,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt33546863/img"
+      "poster": "https://images.metahub.space/poster/small/tt33546863/img",
+      "collection": null
     },
     {
       "id": "tt9892936",
@@ -12503,7 +12549,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 8,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt9892936/img"
+      "poster": "https://images.metahub.space/poster/small/tt9892936/img",
+      "collection": null
     },
     {
       "id": "tt3006802",
@@ -12744,7 +12791,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt3006802/img"
+      "poster": "https://images.metahub.space/poster/small/tt3006802/img",
+      "collection": "Outlander"
     },
     {
       "id": "tt18332852",
@@ -12844,7 +12892,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 9,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt18332852/img"
+      "poster": "https://images.metahub.space/poster/small/tt18332852/img",
+      "collection": "Outlander"
     },
     {
       "id": "tt2442560",
@@ -12999,7 +13048,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt2442560/img"
+      "poster": "https://images.metahub.space/poster/small/tt2442560/img",
+      "collection": "Peaky Blinders"
     },
     {
       "id": "tt22202452",
@@ -13077,7 +13127,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt22202452/img"
+      "poster": "https://images.metahub.space/poster/small/tt22202452/img",
+      "collection": null
     },
     {
       "id": "tt33270420",
@@ -13155,7 +13206,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt33270420/img"
+      "poster": "https://images.metahub.space/poster/small/tt33270420/img",
+      "collection": null
     },
     {
       "id": "tt37692332",
@@ -13235,7 +13287,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 5,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt37692332/img"
+      "poster": "https://images.metahub.space/poster/small/tt37692332/img",
+      "collection": null
     },
     {
       "id": "tt2861424",
@@ -13476,7 +13529,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt2861424/img"
+      "poster": "https://images.metahub.space/poster/small/tt2861424/img",
+      "collection": null
     },
     {
       "id": "tt0384766",
@@ -13579,7 +13633,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt0384766/img"
+      "poster": "https://images.metahub.space/poster/small/tt0384766/img",
+      "collection": null
     },
     {
       "id": "tt11280740",
@@ -13677,7 +13732,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt11280740/img"
+      "poster": "https://images.metahub.space/poster/small/tt11280740/img",
+      "collection": null
     },
     {
       "id": "tt1586680",
@@ -13986,7 +14042,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 1,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt1586680/img"
+      "poster": "https://images.metahub.space/poster/small/tt1586680/img",
+      "collection": null
     },
     {
       "id": "tt1475582",
@@ -14115,7 +14172,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt1475582/img"
+      "poster": "https://images.metahub.space/poster/small/tt1475582/img",
+      "collection": null
     },
     {
       "id": "tt2575988",
@@ -14287,7 +14345,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt2575988/img"
+      "poster": "https://images.metahub.space/poster/small/tt2575988/img",
+      "collection": null
     },
     {
       "id": "tt14688458",
@@ -14409,7 +14468,8 @@
       ],
       "missingEpisodeCount": 1,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt14688458/img"
+      "poster": "https://images.metahub.space/poster/small/tt14688458/img",
+      "collection": null
     },
     {
       "id": "tt1442449",
@@ -14531,7 +14591,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt1442449/img"
+      "poster": "https://images.metahub.space/poster/small/tt1442449/img",
+      "collection": "Spartacus"
     },
     {
       "id": "tt39020004",
@@ -14595,7 +14656,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://m.media-amazon.com/images/M/MV5BYTUyMGNkNjMtYzU1Mi00ODYzLTk0OWMtZDVjMDBjOGQ5YWU2XkEyXkFqcGc@._V1_UX300_.jpg"
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTUyMGNkNjMtYzU1Mi00ODYzLTk0OWMtZDVjMDBjOGQ5YWU2XkEyXkFqcGc@._V1_UX300_.jpg",
+      "collection": "Spartacus"
     },
     {
       "id": "tt29921437",
@@ -14675,7 +14737,8 @@
       ],
       "missingEpisodeCount": 0,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt29921437/img"
+      "poster": "https://images.metahub.space/poster/small/tt29921437/img",
+      "collection": "Spartacus"
     },
     {
       "id": "tt30460310",
@@ -14752,7 +14815,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt30460310/img"
+      "poster": "https://images.metahub.space/poster/small/tt30460310/img",
+      "collection": "Spider-Man"
     },
     {
       "id": "tt10919420",
@@ -14863,7 +14927,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt10919420/img"
+      "poster": "https://images.metahub.space/poster/small/tt10919420/img",
+      "collection": null
     },
     {
       "id": "tt7660850",
@@ -15000,7 +15065,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt7660850/img"
+      "poster": "https://images.metahub.space/poster/small/tt7660850/img",
+      "collection": null
     },
     {
       "id": "tt10986410",
@@ -15145,7 +15211,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 2,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt10986410/img"
+      "poster": "https://images.metahub.space/poster/small/tt10986410/img",
+      "collection": null
     },
     {
       "id": "tt1190634",
@@ -15280,7 +15347,8 @@
       ],
       "missingEpisodeCount": 1,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt1190634/img"
+      "poster": "https://images.metahub.space/poster/small/tt1190634/img",
+      "collection": "The Boys Universe"
     },
     {
       "id": "tt31987295",
@@ -15357,7 +15425,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt31987295/img"
+      "poster": "https://images.metahub.space/poster/small/tt31987295/img",
+      "collection": null
     },
     {
       "id": "tt4998350",
@@ -15472,7 +15541,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt4998350/img"
+      "poster": "https://images.metahub.space/poster/small/tt4998350/img",
+      "collection": null
     },
     {
       "id": "tt32493765",
@@ -15539,7 +15609,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt32493765/img"
+      "poster": "https://images.metahub.space/poster/small/tt32493765/img",
+      "collection": null
     },
     {
       "id": "tt6257970",
@@ -15634,7 +15705,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt6257970/img"
+      "poster": "https://images.metahub.space/poster/small/tt6257970/img",
+      "collection": null
     },
     {
       "id": "tt31038430",
@@ -15713,7 +15785,8 @@
       ],
       "missingEpisodeCount": 0,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt31038430/img"
+      "poster": "https://images.metahub.space/poster/small/tt31038430/img",
+      "collection": null
     },
     {
       "id": "tt3581920",
@@ -15809,7 +15882,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt3581920/img"
+      "poster": "https://images.metahub.space/poster/small/tt3581920/img",
+      "collection": null
     },
     {
       "id": "tt2699128",
@@ -15927,7 +16001,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt2699128/img"
+      "poster": "https://images.metahub.space/poster/small/tt2699128/img",
+      "collection": null
     },
     {
       "id": "tt15435876",
@@ -16003,7 +16078,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt15435876/img"
+      "poster": "https://images.metahub.space/poster/small/tt15435876/img",
+      "collection": null
     },
     {
       "id": "tt31938062",
@@ -16112,7 +16188,8 @@
       ],
       "missingEpisodeCount": 0,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt31938062/img"
+      "poster": "https://images.metahub.space/poster/small/tt31938062/img",
+      "collection": null
     },
     {
       "id": "tt10048342",
@@ -16187,7 +16264,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt10048342/img"
+      "poster": "https://images.metahub.space/poster/small/tt10048342/img",
+      "collection": null
     },
     {
       "id": "tt23649128",
@@ -16269,7 +16347,8 @@
       ],
       "missingEpisodeCount": 0,
       "isComplete": false,
-      "poster": "https://images.metahub.space/poster/small/tt23649128/img"
+      "poster": "https://images.metahub.space/poster/small/tt23649128/img",
+      "collection": null
     },
     {
       "id": "tt13406094",
@@ -16379,7 +16458,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt13406094/img"
+      "poster": "https://images.metahub.space/poster/small/tt13406094/img",
+      "collection": null
     },
     {
       "id": "tt2356777",
@@ -16509,7 +16589,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt2356777/img"
+      "poster": "https://images.metahub.space/poster/small/tt2356777/img",
+      "collection": null
     },
     {
       "id": "tt33332385",
@@ -16588,7 +16669,8 @@
       "missingSeasons": [],
       "missingEpisodeCount": 0,
       "isComplete": true,
-      "poster": "https://images.metahub.space/poster/small/tt33332385/img"
+      "poster": "https://images.metahub.space/poster/small/tt33332385/img",
+      "collection": null
     }
   ]
 }
