@@ -1526,10 +1526,6 @@ HTML_TEMPLATE = r"""<!doctype html>
         <option value="duplicates">Has duplicates</option>
       </select>
 
-      <select id="collection-filter" class="select-input" aria-label="Filter by collection or franchise">
-        <option value="">All collections</option>
-      </select>
-
       <select id="status-filter" class="select-input" aria-label="Filter by watch status">
         <option value="">All statuses</option>
         <option value="watched">Watched</option>
@@ -1680,7 +1676,6 @@ HTML_TEMPLATE = r"""<!doctype html>
       const ratingSelect = document.getElementById("rating-filter");
       const yearSelect = document.getElementById("year-filter");
       const qualitySelect = document.getElementById("quality-filter");
-      const collectionSelect = document.getElementById("collection-filter");
       const statusSelect = document.getElementById("status-filter");
       const dialog = document.getElementById("detail-dialog");
       const dialogBody = document.getElementById("dialog-body");
@@ -1689,6 +1684,7 @@ HTML_TEMPLATE = r"""<!doctype html>
       const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
 
       let activeType = "all";
+      let activeCollection = "";
       let viewMode = localStorage.getItem(VIEW_KEY) === "grid" ? "grid" : "table";
       const rowsByKey = new Map();
       const cardsByKey = new Map();
@@ -1770,16 +1766,10 @@ HTML_TEMPLATE = r"""<!doctype html>
         genreSelect.appendChild(opt);
       });
 
-      // Populate collections filter
+      // Count collections for detail & stats modals
       const colMap = new Map();
       ITEMS.forEach((it) => {
         if (it.collection) colMap.set(it.collection, (colMap.get(it.collection) || 0) + 1);
-      });
-      [...colMap.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).forEach(([name, cnt]) => {
-        const opt = document.createElement("option");
-        opt.value = name;
-        opt.textContent = `${name} (${cnt})`;
-        collectionSelect.appendChild(opt);
       });
 
       function updateRowStatusUI(item) {
@@ -2061,7 +2051,7 @@ HTML_TEMPLATE = r"""<!doctype html>
         const minRating = Number(ratingSelect.value) || 0;
         const yf = yearSelect.value;
         const qf = qualitySelect.value;
-        const cf = collectionSelect.value;
+        const cf = activeCollection;
         const sf = statusSelect.value;
         let visible = 0;
 
@@ -2087,9 +2077,10 @@ HTML_TEMPLATE = r"""<!doctype html>
         clearBtn.hidden = !hasFilter;
         emptyEl.hidden = viewMode !== "table" || visible > 0;
         gridEmptyEl.hidden = viewMode !== "grid" || visible > 0;
+        const colSuffix = cf ? ` in ${cf}` : "";
         visibleSummaryEl.textContent = visible === ITEMS.length
           ? `Showing all ${visible} titles`
-          : `Showing ${visible} of ${ITEMS.length} titles`;
+          : `Showing ${visible} of ${ITEMS.length} titles${colSuffix}`;
         statusEl.textContent = `${visible} titles shown`;
       }
 
@@ -2103,12 +2094,13 @@ HTML_TEMPLATE = r"""<!doctype html>
         });
       });
 
-      [searchInput, genreSelect, ratingSelect, yearSelect, qualitySelect, collectionSelect, statusSelect].forEach((el) => {
+      [searchInput, genreSelect, ratingSelect, yearSelect, qualitySelect, statusSelect].forEach((el) => {
         el.addEventListener(el === searchInput ? "input" : "change", applyFilters);
       });
 
       clearBtn.addEventListener("click", () => {
         activeType = "all";
+        activeCollection = "";
         document.querySelectorAll(".tab-btn[data-filter-type]").forEach((b) => {
           b.setAttribute("aria-pressed", String(b.dataset.filterType === "all"));
         });
@@ -2117,7 +2109,6 @@ HTML_TEMPLATE = r"""<!doctype html>
         ratingSelect.value = "0";
         yearSelect.value = "";
         qualitySelect.value = "";
-        collectionSelect.value = "";
         statusSelect.value = "";
         applyFilters();
       });
@@ -2377,7 +2368,7 @@ HTML_TEMPLATE = r"""<!doctype html>
         });
         dialogBody.querySelectorAll("[data-filter-col]").forEach((btn) => {
           btn.addEventListener("click", () => {
-            collectionSelect.value = btn.dataset.filterCol;
+            activeCollection = btn.dataset.filterCol;
             dialog.close();
             applyFilters();
           });
@@ -2565,7 +2556,7 @@ HTML_TEMPLATE = r"""<!doctype html>
         });
         statsBody.querySelectorAll("[data-stats-col]").forEach((btn) => {
           btn.addEventListener("click", () => {
-            collectionSelect.value = btn.dataset.statsCol;
+            activeCollection = btn.dataset.statsCol;
             statsDialog.close();
             applyFilters();
           });
