@@ -267,12 +267,29 @@ HTML_TEMPLATE = r"""<!doctype html>
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
-      padding: 16px 0 12px;
+      gap: 6px;
+      padding: 14px 0 12px;
+    }
+
+    @media (min-width: 1120px) {
+      .controls {
+        flex-wrap: nowrap;
+      }
+      .search-wrap {
+        flex: 1 1 180px;
+        min-width: 140px;
+      }
+      .select-input {
+        flex: 0 1 auto;
+        min-width: 0;
+        max-width: 150px;
+        padding: 0 6px;
+      }
     }
 
     .tabs {
       display: inline-flex;
+      flex-shrink: 0;
       background: var(--surface-subtle);
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
@@ -285,9 +302,9 @@ HTML_TEMPLATE = r"""<!doctype html>
       background: transparent;
       color: var(--text-muted);
       font-family: inherit;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 500;
-      padding: 5px 10px;
+      padding: 5px 8px;
       border-radius: 4px;
       cursor: pointer;
       transition: background 0.12s, color 0.12s;
@@ -301,14 +318,14 @@ HTML_TEMPLATE = r"""<!doctype html>
     }
 
     .tab-count {
-      font-size: 11px;
+      font-size: 10.5px;
       color: var(--text-faint);
       font-variant-numeric: tabular-nums;
       margin-left: 2px;
     }
 
     .search-wrap {
-      flex: 1 1 220px;
+      flex: 1 1 200px;
       position: relative;
       display: flex;
       align-items: center;
@@ -316,21 +333,21 @@ HTML_TEMPLATE = r"""<!doctype html>
 
     .search-icon {
       position: absolute;
-      left: 10px;
+      left: 9px;
       color: var(--text-faint);
       pointer-events: none;
     }
 
     .search-input {
       width: 100%;
-      height: 34px;
-      padding: 0 12px 0 31px;
+      height: 32px;
+      padding: 0 10px 0 29px;
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
       background: var(--surface);
       color: var(--text);
       font-family: inherit;
-      font-size: 13px;
+      font-size: 12.5px;
     }
 
     .search-input::placeholder {
@@ -338,14 +355,14 @@ HTML_TEMPLATE = r"""<!doctype html>
     }
 
     .select-input {
-      height: 34px;
-      padding: 0 22px 0 9px;
+      height: 32px;
+      padding: 0 8px;
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
       background: var(--surface);
       color: var(--text);
       font-family: inherit;
-      font-size: 12.5px;
+      font-size: 12px;
       cursor: pointer;
     }
 
