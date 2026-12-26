@@ -494,8 +494,97 @@
     }
 
     .col-title {
-      min-width: 215px;
-      max-width: 270px;
+      min-width: 260px;
+      max-width: 310px;
+    }
+
+    .title-cell-wrap {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .poster-thumb {
+      flex-shrink: 0;
+      width: 36px;
+      height: 54px;
+      border-radius: 4px;
+      object-fit: cover;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .poster-fallback {
+      flex-shrink: 0;
+      width: 36px;
+      height: 54px;
+      border-radius: 4px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-faint);
+      font-size: 11px;
+      font-weight: 650;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .title-cell-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .dialog-top-hero {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }
+
+    .dialog-poster {
+      flex-shrink: 0;
+      width: 110px;
+      height: 165px;
+      border-radius: 8px;
+      object-fit: cover;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .dialog-poster-fallback {
+      flex-shrink: 0;
+      width: 110px;
+      height: 165px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-faint);
+      font-size: 22px;
+      font-weight: 650;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dialog-hero-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    @media (max-width: 520px) {
+      .dialog-top-hero {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .dialog-meta,
+      .status-bar {
+        justify-content: center;
+      }
     }
 
     .title-row {
@@ -1251,7 +1340,8 @@
         "Reginald Rose"
       ],
       "awards": "Nominated for 3 Oscars. 16 wins & 12 nominations total",
-      "released": "1957-04-10"
+      "released": "1957-04-10",
+      "poster": "https://images.metahub.space/poster/small/tt0050083/img"
     },
     {
       "id": "tt0268978",
@@ -1301,7 +1391,8 @@
         "Sylvia Nasar"
       ],
       "awards": "Won 4 Oscars. 37 wins & 69 nominations total",
-      "released": "2002-01-04"
+      "released": "2002-01-04",
+      "poster": "https://images.metahub.space/poster/small/tt0268978/img"
     },
     {
       "id": "tt32376165",
@@ -1349,7 +1440,8 @@
         "Noah Oppenheim"
       ],
       "awards": "Nominated for 1 BAFTA Award. 4 wins & 20 nominations total",
-      "released": "2025-10-24"
+      "released": "2025-10-24",
+      "poster": "https://images.metahub.space/poster/small/tt32376165/img"
     },
     {
       "id": "tt18412256",
@@ -1400,7 +1492,8 @@
         "Fede Alvarez"
       ],
       "awards": "Nominated for 1 Oscar. 16 wins & 57 nominations total",
-      "released": "2024-08-16"
+      "released": "2024-08-16",
+      "poster": "https://images.metahub.space/poster/small/tt18412256/img"
     },
     {
       "id": "tt1016150",
@@ -1451,7 +1544,8 @@
         "Ian Stokell"
       ],
       "awards": "Won 4 Oscars. 59 wins & 89 nominations total",
-      "released": "2022-10-28"
+      "released": "2022-10-28",
+      "poster": "https://images.metahub.space/poster/small/tt1016150/img"
     },
     {
       "id": "tt0169547",
@@ -1498,7 +1592,8 @@
         "Alan Ball"
       ],
       "awards": "Won 5 Oscars. 112 wins & 102 nominations total",
-      "released": "1999-10-01"
+      "released": "1999-10-01",
+      "poster": "https://images.metahub.space/poster/small/tt0169547/img"
     },
     {
       "id": "tt0144084",
@@ -1549,7 +1644,8 @@
         "Guinevere Turner"
       ],
       "awards": "7 wins & 11 nominations total",
-      "released": "2000-04-14"
+      "released": "2000-04-14",
+      "poster": "https://images.metahub.space/poster/small/tt0144084/img"
     },
     {
       "id": "tt0211915",
@@ -1598,7 +1694,8 @@
         "Jean-Pierre Jeunet"
       ],
       "awards": "Nominated for 5 Oscars. 60 wins & 74 nominations total",
-      "released": "2002-02-08"
+      "released": "2002-02-08",
+      "poster": "https://images.metahub.space/poster/small/tt0211915/img"
     },
     {
       "id": "tt2246565",
@@ -1650,7 +1747,8 @@
         "Tyler Measom"
       ],
       "awards": "7 wins & 4 nominations total",
-      "released": "2014-11-02"
+      "released": "2014-11-02",
+      "poster": "https://images.metahub.space/poster/small/tt2246565/img"
     },
     {
       "id": "tt17009710",
@@ -1700,7 +1798,8 @@
         "Arthur Harari"
       ],
       "awards": "Won 1 Oscar. 132 wins & 192 nominations total",
-      "released": "2024-03-22"
+      "released": "2024-03-22",
+      "poster": "https://images.metahub.space/poster/small/tt17009710/img"
     },
     {
       "id": "tt28607951",
@@ -1749,7 +1848,8 @@
         "Sean Baker"
       ],
       "awards": "Won 5 Oscars. 154 wins & 276 nominations total",
-      "released": "2024-11-08"
+      "released": "2024-11-08",
+      "poster": "https://images.metahub.space/poster/small/tt28607951/img"
     },
     {
       "id": "tt26047818",
@@ -1798,7 +1898,8 @@
         "Will Gluck"
       ],
       "awards": "1 win & 5 nominations total",
-      "released": "2023-12-22"
+      "released": "2023-12-22",
+      "poster": "https://images.metahub.space/poster/small/tt26047818/img"
     },
     {
       "id": "tt9663764",
@@ -1849,7 +1950,8 @@
         "Jason Momoa"
       ],
       "awards": "1 win & 6 nominations total",
-      "released": "2023-12-22"
+      "released": "2023-12-22",
+      "poster": "https://images.metahub.space/poster/small/tt9663764/img"
     },
     {
       "id": "tt30057084",
@@ -1898,7 +2000,8 @@
         "Halina Reijn"
       ],
       "awards": "11 wins & 25 nominations total",
-      "released": "2024-12-25"
+      "released": "2024-12-25",
+      "poster": "https://images.metahub.space/poster/small/tt30057084/img"
     },
     {
       "id": "tt26657236",
@@ -1948,7 +2051,8 @@
         "Kane Parsons"
       ],
       "awards": "16 nominations total",
-      "released": "2026-05-29"
+      "released": "2026-05-29",
+      "poster": "https://images.metahub.space/poster/small/tt26657236/img"
     },
     {
       "id": "tt0372784",
@@ -1997,7 +2101,8 @@
         "Christopher Nolan"
       ],
       "awards": "Nominated for 1 Oscar. 15 wins & 79 nominations total",
-      "released": "2005-06-15"
+      "released": "2005-06-15",
+      "poster": "https://images.metahub.space/poster/small/tt0372784/img"
     },
     {
       "id": "tt2209418",
@@ -2049,7 +2154,8 @@
         "Ethan Hawke"
       ],
       "awards": "Nominated for 1 Oscar. 20 wins & 65 nominations total",
-      "released": "2013-06-14"
+      "released": "2013-06-14",
+      "poster": "https://images.metahub.space/poster/small/tt2209418/img"
     },
     {
       "id": "tt0112471",
@@ -2101,7 +2207,8 @@
         "Kim Krizan"
       ],
       "awards": "2 wins & 7 nominations total",
-      "released": "1995-01-27"
+      "released": "1995-01-27",
+      "poster": "https://images.metahub.space/poster/small/tt0112471/img"
     },
     {
       "id": "tt0381681",
@@ -2153,7 +2260,8 @@
         "Ethan Hawke"
       ],
       "awards": "Nominated for 1 Oscar. 10 wins & 32 nominations total",
-      "released": "2004-07-30"
+      "released": "2004-07-30",
+      "poster": "https://images.metahub.space/poster/small/tt0381681/img"
     },
     {
       "id": "tt30988739",
@@ -2202,7 +2310,8 @@
         "David Koepp"
       ],
       "awards": "3 wins & 22 nominations total",
-      "released": "2025-03-14"
+      "released": "2025-03-14",
+      "poster": "https://images.metahub.space/poster/small/tt30988739/img"
     },
     {
       "id": "tt0947798",
@@ -2252,7 +2361,8 @@
         "John J. McLaughlin"
       ],
       "awards": "Won 1 Oscar. 98 wins & 279 nominations total",
-      "released": "2010-12-17"
+      "released": "2010-12-17",
+      "poster": "https://images.metahub.space/poster/small/tt0947798/img"
     },
     {
       "id": "tt32536315",
@@ -2303,7 +2413,8 @@
         "Elizabeth Weiland"
       ],
       "awards": "Nominated for 2 Oscars. 17 wins & 74 nominations total",
-      "released": "2025-10-24"
+      "released": "2025-10-24",
+      "poster": "https://images.metahub.space/poster/small/tt32536315/img"
     },
     {
       "id": "tt12300742",
@@ -2353,7 +2464,8 @@
         "Jang Joon-hwan"
       ],
       "awards": "Nominated for 4 Oscars. 12 wins & 150 nominations total",
-      "released": "2025-10-31"
+      "released": "2025-10-31",
+      "poster": "https://images.metahub.space/poster/small/tt12300742/img"
     },
     {
       "id": "tt0264464",
@@ -2404,7 +2516,8 @@
         "Jeff Nathanson"
       ],
       "awards": "Nominated for 2 Oscars. 16 wins & 46 nominations total",
-      "released": "2002-12-25"
+      "released": "2002-12-25",
+      "poster": "https://images.metahub.space/poster/small/tt0264464/img"
     },
     {
       "id": "tt0317248",
@@ -2454,7 +2567,8 @@
         "Paulo Lins"
       ],
       "awards": "Nominated for 4 Oscars. 76 wins & 50 nominations total",
-      "released": "2004-02-13"
+      "released": "2004-02-13",
+      "poster": "https://images.metahub.space/poster/small/tt0317248/img"
     },
     {
       "id": "tt17279496",
@@ -2503,7 +2617,8 @@
         "Alex Garland"
       ],
       "awards": "10 wins & 62 nominations total",
-      "released": "2024-04-12"
+      "released": "2024-04-12",
+      "poster": "https://images.metahub.space/poster/small/tt17279496/img"
     },
     {
       "id": "tt34890576",
@@ -2553,7 +2668,8 @@
         "Hossein Amini"
       ],
       "awards": "1 nomination total",
-      "released": "2026-10-23"
+      "released": "2026-10-23",
+      "poster": "https://images.metahub.space/poster/small/tt34890576/img"
     },
     {
       "id": "tt32430579",
@@ -2603,7 +2719,8 @@
         "Don Winslow"
       ],
       "awards": "1 win & 1 nomination total",
-      "released": "2026-02-13"
+      "released": "2026-02-13",
+      "poster": "https://images.metahub.space/poster/small/tt32430579/img"
     },
     {
       "id": "tt15181326",
@@ -2652,7 +2769,8 @@
         "Austin Kolodney"
       ],
       "awards": "3 wins & 3 nominations total",
-      "released": "2026-01-16"
+      "released": "2026-01-16",
+      "poster": "https://images.metahub.space/poster/small/tt15181326/img"
     },
     {
       "id": "tt6263850",
@@ -2703,7 +2821,8 @@
         "Paul Wernick"
       ],
       "awards": "31 wins & 71 nominations total",
-      "released": "2024-07-26"
+      "released": "2024-07-26",
+      "poster": "https://images.metahub.space/poster/small/tt6263850/img"
     },
     {
       "id": "tt9362736",
@@ -2753,7 +2872,8 @@
         "Alice Birch"
       ],
       "awards": "Nominated for 1 BAFTA Award. 7 wins & 50 nominations total",
-      "released": "2025-11-07"
+      "released": "2025-11-07",
+      "poster": "https://images.metahub.space/poster/small/tt9362736/img"
     },
     {
       "id": "tt15047880",
@@ -2803,7 +2923,8 @@
         "Steven Spielberg"
       ],
       "awards": "4 wins & 32 nominations total",
-      "released": "2026-06-12"
+      "released": "2026-06-12",
+      "poster": "https://images.metahub.space/poster/small/tt15047880/img"
     },
     {
       "id": "tt1853728",
@@ -2851,7 +2972,8 @@
         "Quentin Tarantino"
       ],
       "awards": "Won 2 Oscars. 58 wins & 158 nominations total",
-      "released": "2012-12-25"
+      "released": "2012-12-25",
+      "poster": "https://images.metahub.space/poster/small/tt1853728/img"
     },
     {
       "id": "tt11286314",
@@ -2901,7 +3023,8 @@
         "David Sirota"
       ],
       "awards": "Nominated for 4 Oscars. 25 wins & 100 nominations total",
-      "released": "2021-12-24"
+      "released": "2021-12-24",
+      "poster": "https://images.metahub.space/poster/small/tt11286314/img"
     },
     {
       "id": "tt0363163",
@@ -2954,7 +3077,8 @@
         "Traudl Junge"
       ],
       "awards": "Nominated for 1 Oscar. 22 wins & 34 nominations total",
-      "released": "2005-04-08"
+      "released": "2005-04-08",
+      "poster": "https://images.metahub.space/poster/small/tt0363163/img"
     },
     {
       "id": "tt31710990",
@@ -3000,7 +3124,8 @@
         "Rupert Friend"
       ],
       "writer": [],
-      "awards": "6 nominations total"
+      "awards": "6 nominations total",
+      "poster": "https://images.metahub.space/poster/small/tt31710990/img"
     },
     {
       "id": "tt15239678",
@@ -3051,7 +3176,8 @@
         "Frank Herbert"
       ],
       "awards": "Won 2 Oscars. 126 wins & 375 nominations total",
-      "released": "2024-03-01"
+      "released": "2024-03-01",
+      "poster": "https://images.metahub.space/poster/small/tt15239678/img"
     },
     {
       "id": "tt23149780",
@@ -3101,7 +3227,8 @@
         "Ron Howard"
       ],
       "awards": "1 nomination total",
-      "released": "2025-08-22"
+      "released": "2025-08-22",
+      "poster": "https://images.metahub.space/poster/small/tt23149780/img"
     },
     {
       "id": "tt0338013",
@@ -3152,7 +3279,8 @@
         "Pierre Bismuth"
       ],
       "awards": "Won 1 Oscar. 73 wins & 111 nominations total",
-      "released": "2004-03-19"
+      "released": "2004-03-19",
+      "poster": "https://images.metahub.space/poster/small/tt0338013/img"
     },
     {
       "id": "tt6710474",
@@ -3203,7 +3331,8 @@
         "Daniel Scheinert"
       ],
       "awards": "Won 7 Oscars. 408 wins & 382 nominations total",
-      "released": "2022-04-08"
+      "released": "2022-04-08",
+      "poster": "https://images.metahub.space/poster/small/tt6710474/img"
     },
     {
       "id": "tt0120663",
@@ -3254,7 +3383,8 @@
         "Arthur Schnitzler"
       ],
       "awards": "12 wins & 30 nominations total",
-      "released": "1999-07-16"
+      "released": "1999-07-16",
+      "poster": "https://images.metahub.space/poster/small/tt0120663/img"
     },
     {
       "id": "tt16311594",
@@ -3303,7 +3433,8 @@
         "Ehren Kruger"
       ],
       "awards": "Won 1 Oscar. 34 wins & 134 nominations total",
-      "released": "2025-06-27"
+      "released": "2025-06-27",
+      "poster": "https://images.metahub.space/poster/small/tt16311594/img"
     },
     {
       "id": "tt4465564",
@@ -3355,7 +3486,8 @@
         "E.L. James"
       ],
       "awards": "3 wins & 13 nominations total",
-      "released": "2017-02-10"
+      "released": "2017-02-10",
+      "poster": "https://images.metahub.space/poster/small/tt4465564/img"
     },
     {
       "id": "tt4477536",
@@ -3407,7 +3539,8 @@
         "E.L. James"
       ],
       "awards": "6 wins & 10 nominations total",
-      "released": "2018-02-09"
+      "released": "2018-02-09",
+      "poster": "https://images.metahub.space/poster/small/tt4477536/img"
     },
     {
       "id": "tt2322441",
@@ -3459,7 +3592,8 @@
         "E.L. James"
       ],
       "awards": "Nominated for 1 Oscar. 9 wins & 30 nominations total",
-      "released": "2015-02-13"
+      "released": "2015-02-13",
+      "poster": "https://images.metahub.space/poster/small/tt2322441/img"
     },
     {
       "id": "tt0137523",
@@ -3511,7 +3645,8 @@
         "Jim Uhls"
       ],
       "awards": "Nominated for 1 Oscar. 12 wins & 38 nominations total",
-      "released": "1999-10-15"
+      "released": "1999-10-15",
+      "poster": "https://images.metahub.space/poster/small/tt0137523/img"
     },
     {
       "id": "tt35410859",
@@ -3559,7 +3694,8 @@
         "Cristian Mungiu"
       ],
       "awards": "5 wins & 32 nominations total",
-      "released": "2026-10-23"
+      "released": "2026-10-23",
+      "poster": "https://images.metahub.space/poster/small/tt35410859/img"
     },
     {
       "id": "tt0109830",
@@ -3608,7 +3744,8 @@
         "Eric Roth"
       ],
       "awards": "Won 6 Oscars. 51 wins & 74 nominations total",
-      "released": "1994-07-06"
+      "released": "1994-07-06",
+      "poster": "https://images.metahub.space/poster/small/tt0109830/img"
     },
     {
       "id": "tt1312221",
@@ -3658,7 +3795,8 @@
         "Mary Shelley"
       ],
       "awards": "Won 3 Oscars. 93 wins & 285 nominations total",
-      "released": "2025-11-07"
+      "released": "2025-11-07",
+      "poster": "https://images.metahub.space/poster/small/tt1312221/img"
     },
     {
       "id": "tt12037194",
@@ -3708,7 +3846,8 @@
         "Nick Lathouris"
       ],
       "awards": "29 wins & 129 nominations total",
-      "released": "2024-05-24"
+      "released": "2024-05-24",
+      "poster": "https://images.metahub.space/poster/small/tt12037194/img"
     },
     {
       "id": "tt11564570",
@@ -3757,7 +3896,8 @@
         "Rian Johnson"
       ],
       "awards": "Nominated for 1 Oscar. 53 wins & 140 nominations total",
-      "released": "2022-12-23"
+      "released": "2022-12-23",
+      "poster": "https://images.metahub.space/poster/small/tt11564570/img"
     },
     {
       "id": "tt2267998",
@@ -3806,7 +3946,8 @@
         "Gillian Flynn"
       ],
       "awards": "Nominated for 1 Oscar. 65 wins & 192 nominations total",
-      "released": "2014-10-03"
+      "released": "2014-10-03",
+      "poster": "https://images.metahub.space/poster/small/tt2267998/img"
     },
     {
       "id": "tt1341338",
@@ -3855,7 +3996,8 @@
         "Matthew Robinson"
       ],
       "awards": "2 wins & 3 nominations total",
-      "released": "2026-02-13"
+      "released": "2026-02-13",
+      "poster": "https://images.metahub.space/poster/small/tt1341338/img"
     },
     {
       "id": "tt0119217",
@@ -3904,7 +4046,8 @@
         "Ben Affleck"
       ],
       "awards": "Won 2 Oscars. 25 wins & 61 nominations total",
-      "released": "1998-01-09"
+      "released": "1998-01-09",
+      "poster": "https://images.metahub.space/poster/small/tt0119217/img"
     },
     {
       "id": "tt0099685",
@@ -3956,7 +4099,8 @@
         "Martin Scorsese"
       ],
       "awards": "Won 1 Oscar. 44 wins & 38 nominations total",
-      "released": "1990-09-21"
+      "released": "1990-09-21",
+      "poster": "https://images.metahub.space/poster/small/tt0099685/img"
     },
     {
       "id": "tt0095327",
@@ -4006,7 +4150,8 @@
         "Isao Takahata"
       ],
       "awards": "3 wins & 1 nomination total",
-      "released": "1989-07-26"
+      "released": "1989-07-26",
+      "poster": "https://images.metahub.space/poster/small/tt0095327/img"
     },
     {
       "id": "tt14905854",
@@ -4056,7 +4201,8 @@
         "Maggie O&apos;Farrell"
       ],
       "awards": "Won 1 Oscar. 99 wins & 328 nominations total",
-      "released": "2025-12-05"
+      "released": "2025-12-05",
+      "poster": "https://images.metahub.space/poster/small/tt14905854/img"
     },
     {
       "id": "tt0295297",
@@ -4108,7 +4254,8 @@
         "Steve Kloves"
       ],
       "awards": "Won 1 BAFTA Award. 14 wins & 50 nominations total",
-      "released": "2002-11-15"
+      "released": "2002-11-15",
+      "poster": "https://images.metahub.space/poster/small/tt0295297/img"
     },
     {
       "id": "tt0926084",
@@ -4158,7 +4305,8 @@
         "J.K. Rowling"
       ],
       "awards": "Nominated for 2 Oscars. 16 wins & 55 nominations total",
-      "released": "2010-11-19"
+      "released": "2010-11-19",
+      "poster": "https://images.metahub.space/poster/small/tt0926084/img"
     },
     {
       "id": "tt1201607",
@@ -4208,7 +4356,8 @@
         "J.K. Rowling"
       ],
       "awards": "Nominated for 3 Oscars. 50 wins & 96 nominations total",
-      "released": "2011-07-15"
+      "released": "2011-07-15",
+      "poster": "https://images.metahub.space/poster/small/tt1201607/img"
     },
     {
       "id": "tt0330373",
@@ -4258,7 +4407,8 @@
         "J.K. Rowling"
       ],
       "awards": "Nominated for 1 Oscar. 13 wins & 48 nominations total",
-      "released": "2005-11-18"
+      "released": "2005-11-18",
+      "poster": "https://images.metahub.space/poster/small/tt0330373/img"
     },
     {
       "id": "tt0417741",
@@ -4308,7 +4458,8 @@
         "J.K. Rowling"
       ],
       "awards": "Nominated for 1 Oscar. 9 wins & 39 nominations total",
-      "released": "2009-07-15"
+      "released": "2009-07-15",
+      "poster": "https://images.metahub.space/poster/small/tt0417741/img"
     },
     {
       "id": "tt0373889",
@@ -4358,7 +4509,8 @@
         "J.K. Rowling"
       ],
       "awards": "Nominated for 2 BAFTA Awards. 17 wins & 50 nominations total",
-      "released": "2007-07-11"
+      "released": "2007-07-11",
+      "poster": "https://images.metahub.space/poster/small/tt0373889/img"
     },
     {
       "id": "tt0304141",
@@ -4410,7 +4562,8 @@
         "Steve Kloves"
       ],
       "awards": "Nominated for 2 Oscars. 17 wins & 56 nominations total",
-      "released": "2004-06-04"
+      "released": "2004-06-04",
+      "poster": "https://images.metahub.space/poster/small/tt0304141/img"
     },
     {
       "id": "tt0241527",
@@ -4462,7 +4615,8 @@
         "Steve Kloves"
       ],
       "awards": "Nominated for 3 Oscars. 20 wins & 75 nominations total",
-      "released": "2001-11-16"
+      "released": "2001-11-16",
+      "poster": "https://images.metahub.space/poster/small/tt0241527/img"
     },
     {
       "id": "tt7526136",
@@ -4511,7 +4665,8 @@
         "Cameron Alexander"
       ],
       "awards": "1 nomination total",
-      "released": "2026-09-25"
+      "released": "2026-09-25",
+      "poster": "https://images.metahub.space/poster/small/tt7526136/img"
     },
     {
       "id": "tt20215968",
@@ -4562,7 +4717,8 @@
         "Skip Hollandsworth"
       ],
       "awards": "6 wins & 19 nominations total",
-      "released": "2024-06-07"
+      "released": "2024-06-07",
+      "poster": "https://images.metahub.space/poster/small/tt20215968/img"
     },
     {
       "id": "tt26443616",
@@ -4613,7 +4769,8 @@
         "Jordan Harrison"
       ],
       "awards": "1 nomination total",
-      "released": "2026-03-06"
+      "released": "2026-03-06",
+      "poster": "https://images.metahub.space/poster/small/tt26443616/img"
     },
     {
       "id": "tt11995650",
@@ -4660,7 +4817,8 @@
       "writer": [
         "Peter Gamble"
       ],
-      "released": "2026-11-20"
+      "released": "2026-11-20",
+      "poster": "https://images.metahub.space/poster/small/tt11995650/img"
     },
     {
       "id": "tt31514146",
@@ -4708,7 +4866,8 @@
         "Kirk Jones"
       ],
       "awards": "Won 2 BAFTA Awards. 6 wins & 34 nominations total",
-      "released": "2026-04-24"
+      "released": "2026-04-24",
+      "poster": "https://images.metahub.space/poster/small/tt31514146/img"
     },
     {
       "id": "tt1333644",
@@ -4758,7 +4917,8 @@
         "Julian Schnabel",
         "Nick Tosches"
       ],
-      "released": "2025-12-11"
+      "released": "2025-12-11",
+      "poster": "https://images.metahub.space/poster/small/tt1333644/img"
     },
     {
       "id": "tt0107207",
@@ -4809,7 +4969,8 @@
         "Jim Sheridan"
       ],
       "awards": "Nominated for 7 Oscars. 7 wins & 41 nominations total",
-      "released": "1994-02-25"
+      "released": "1994-02-25",
+      "poster": "https://images.metahub.space/poster/small/tt0107207/img"
     },
     {
       "id": "tt1375666",
@@ -4858,7 +5019,8 @@
         "Christopher Nolan"
       ],
       "awards": "Won 4 Oscars. 160 wins & 220 nominations total",
-      "released": "2010-07-16"
+      "released": "2010-07-16",
+      "poster": "https://images.metahub.space/poster/small/tt1375666/img"
     },
     {
       "id": "tt0278504",
@@ -4909,7 +5071,8 @@
         "Erik Skjoldbjærg"
       ],
       "awards": "1 win & 11 nominations total",
-      "released": "2002-05-24"
+      "released": "2002-05-24",
+      "poster": "https://images.metahub.space/poster/small/tt0278504/img"
     },
     {
       "id": "tt0816692",
@@ -4960,7 +5123,8 @@
         "Christopher Nolan"
       ],
       "awards": "Won 1 Oscar. 45 wins & 148 nominations total",
-      "released": "2014-11-07"
+      "released": "2014-11-07",
+      "poster": "https://images.metahub.space/poster/small/tt0816692/img"
     },
     {
       "id": "tt6019206",
@@ -5010,7 +5174,8 @@
         "Uma Thurman"
       ],
       "awards": ". See the Top 250 movies as rated by IMDb users",
-      "released": "2025-12-05"
+      "released": "2025-12-05",
+      "poster": "https://images.metahub.space/poster/small/tt6019206/img"
     },
     {
       "id": "tt5537002",
@@ -5061,7 +5226,8 @@
         "David Grann"
       ],
       "awards": "Nominated for 10 Oscars. 142 wins & 427 nominations total",
-      "released": "2023-10-20"
+      "released": "2023-10-20",
+      "poster": "https://images.metahub.space/poster/small/tt5537002/img"
     },
     {
       "id": "tt8946378",
@@ -5110,7 +5276,8 @@
         "Rian Johnson"
       ],
       "awards": "Nominated for 1 Oscar. 52 wins & 114 nominations total",
-      "released": "2019-11-27"
+      "released": "2019-11-27",
+      "poster": "https://images.metahub.space/poster/small/tt8946378/img"
     },
     {
       "id": "tt35511966",
@@ -5162,7 +5329,8 @@
         "Alberto Conejero"
       ],
       "awards": "4 wins & 6 nominations total",
-      "released": "2026-12-02"
+      "released": "2026-12-02",
+      "poster": "https://images.metahub.space/poster/small/tt35511966/img"
     },
     {
       "id": "tt32204858",
@@ -5210,7 +5378,8 @@
         "Petra Biondina Volpe"
       ],
       "awards": "9 wins & 8 nominations total",
-      "released": "2025-02-27"
+      "released": "2025-02-27",
+      "poster": "https://images.metahub.space/poster/small/tt32204858/img"
     },
     {
       "id": "tt19653180",
@@ -5258,7 +5427,8 @@
         "Azad Jafarian"
       ],
       "awards": "4 wins & 5 nominations total",
-      "released": "2022-08-24"
+      "released": "2022-08-24",
+      "poster": "https://images.metahub.space/poster/small/tt19653180/img"
     },
     {
       "id": "tt0118799",
@@ -5308,7 +5478,8 @@
         "Roberto Benigni"
       ],
       "awards": "Won 3 Oscars. 72 wins & 52 nominations total",
-      "released": "1997-12-20"
+      "released": "1997-12-20",
+      "poster": "https://images.metahub.space/poster/small/tt0118799/img"
     },
     {
       "id": "tt0110413",
@@ -5360,7 +5531,8 @@
         "Luc Besson"
       ],
       "awards": "5 wins & 16 nominations total",
-      "released": "1994-11-18"
+      "released": "1994-11-18",
+      "poster": "https://images.metahub.space/poster/small/tt0110413/img"
     },
     {
       "id": "tt32916440",
@@ -5410,7 +5582,8 @@
         "Josh Safdie"
       ],
       "awards": "Nominated for 9 Oscars. 44 wins & 302 nominations total",
-      "released": "2025-12-25"
+      "released": "2025-12-25",
+      "poster": "https://images.metahub.space/poster/small/tt32916440/img"
     },
     {
       "id": "tt13651794",
@@ -5459,7 +5632,8 @@
         "Alex Mechanik"
       ],
       "awards": "Nominated for 1 Oscar. 44 wins & 185 nominations total",
-      "released": "2023-12-01"
+      "released": "2023-12-01",
+      "poster": "https://images.metahub.space/poster/small/tt13651794/img"
     },
     {
       "id": "tt28014327",
@@ -5509,7 +5683,8 @@
         "John Francis Daley",
         "Jonathan Goldstein"
       ],
-      "released": "2026-09-04"
+      "released": "2026-09-04",
+      "poster": "https://images.metahub.space/poster/small/tt28014327/img"
     },
     {
       "id": "tt11378946",
@@ -5558,7 +5733,8 @@
         "John Logan"
       ],
       "awards": "16 wins & 22 nominations total",
-      "released": "2026-04-24"
+      "released": "2026-04-24",
+      "poster": "https://images.metahub.space/poster/small/tt11378946/img"
     },
     {
       "id": "tt0405159",
@@ -5607,7 +5783,8 @@
         "F.X. Toole"
       ],
       "awards": "Won 4 Oscars. 68 wins & 86 nominations total",
-      "released": "2005-01-28"
+      "released": "2005-01-28",
+      "poster": "https://images.metahub.space/poster/small/tt0405159/img"
     },
     {
       "id": "tt9603208",
@@ -5660,7 +5837,8 @@
         "Bruce Geller"
       ],
       "awards": "40 wins & 44 nominations total",
-      "released": "2025-05-23"
+      "released": "2025-05-23",
+      "poster": "https://images.metahub.space/poster/small/tt9603208/img"
     },
     {
       "id": "tt0485947",
@@ -5711,7 +5889,8 @@
         "Jaco Van Dormael"
       ],
       "awards": "17 wins & 7 nominations total",
-      "released": "2013-09-26"
+      "released": "2013-09-26",
+      "poster": "https://images.metahub.space/poster/small/tt0485947/img"
     },
     {
       "id": "tt15671028",
@@ -5760,7 +5939,8 @@
         "John Phillips"
       ],
       "awards": "1 win & 10 nominations total",
-      "released": "2023-06-23"
+      "released": "2023-06-23",
+      "poster": "https://images.metahub.space/poster/small/tt15671028/img"
     },
     {
       "id": "tt1527793",
@@ -5811,7 +5991,8 @@
         "Lee Kyoung-mi"
       ],
       "awards": "23 wins & 109 nominations total",
-      "released": "2026-01-16"
+      "released": "2026-01-16",
+      "poster": "https://images.metahub.space/poster/small/tt1527793/img"
     },
     {
       "id": "tt29567915",
@@ -5861,7 +6042,8 @@
         "Jack El-Hai"
       ],
       "awards": "4 wins & 20 nominations total",
-      "released": "2025-11-07"
+      "released": "2025-11-07",
+      "poster": "https://images.metahub.space/poster/small/tt29567915/img"
     },
     {
       "id": "tt37287335",
@@ -5909,7 +6091,8 @@
         "Curry Barker"
       ],
       "awards": "10 wins & 13 nominations total",
-      "released": "2026-05-15"
+      "released": "2026-05-15",
+      "poster": "https://images.metahub.space/poster/small/tt37287335/img"
     },
     {
       "id": "tt30144839",
@@ -5958,7 +6141,8 @@
         "Thomas Pynchon"
       ],
       "awards": "Won 6 Oscars. 292 wins & 510 nominations total",
-      "released": "2025-09-26"
+      "released": "2025-09-26",
+      "poster": "https://images.metahub.space/poster/small/tt30144839/img"
     },
     {
       "id": "tt0073486",
@@ -6007,7 +6191,8 @@
         "Ken Kesey"
       ],
       "awards": "Won 5 Oscars. 38 wins & 15 nominations total",
-      "released": "1975-11-21"
+      "released": "1975-11-21",
+      "poster": "https://images.metahub.space/poster/small/tt0073486/img"
     },
     {
       "id": "tt15398776",
@@ -6058,7 +6243,8 @@
         "Martin Sherwin"
       ],
       "awards": "Won 7 Oscars. 370 wins & 378 nominations total",
-      "released": "2023-07-21"
+      "released": "2023-07-21",
+      "poster": "https://images.metahub.space/poster/small/tt15398776/img"
     },
     {
       "id": "tt36589928",
@@ -6108,7 +6294,8 @@
         "Oscar Boyson"
       ],
       "awards": "2 nominations total",
-      "released": "2026-06-01"
+      "released": "2026-06-01",
+      "poster": "https://images.metahub.space/poster/small/tt36589928/img"
     },
     {
       "id": "tt34385689",
@@ -6157,7 +6344,8 @@
         "James Gray"
       ],
       "awards": "1 win & 3 nominations total",
-      "released": "2026-11-20"
+      "released": "2026-11-20",
+      "poster": "https://images.metahub.space/poster/small/tt34385689/img"
     },
     {
       "id": "tt6751668",
@@ -6206,7 +6394,8 @@
         "Han Jin-won"
       ],
       "awards": "Won 4 Oscars. 309 wins & 261 nominations total",
-      "released": "2019-11-08"
+      "released": "2019-11-08",
+      "poster": "https://images.metahub.space/poster/small/tt6751668/img"
     },
     {
       "id": "tt15574124",
@@ -6255,7 +6444,8 @@
         "Steven Knight"
       ],
       "awards": "1 win & 5 nominations total",
-      "released": "2026-03-20"
+      "released": "2026-03-20",
+      "poster": "https://images.metahub.space/poster/small/tt15574124/img"
     },
     {
       "id": "tt14230458",
@@ -6305,7 +6495,8 @@
         "Alasdair Gray"
       ],
       "awards": "Won 4 Oscars. 121 wins & 427 nominations total",
-      "released": "2023-12-22"
+      "released": "2023-12-22",
+      "poster": "https://images.metahub.space/poster/small/tt14230458/img"
     },
     {
       "id": "tt37803364",
@@ -6354,7 +6545,8 @@
         "Jungmi Oh"
       ],
       "awards": "2 nominations total",
-      "released": "2026-11-06"
+      "released": "2026-11-06",
+      "poster": "https://images.metahub.space/poster/small/tt37803364/img"
     },
     {
       "id": "tt31227572",
@@ -6405,7 +6597,8 @@
         "Jim Thomas"
       ],
       "awards": "5 wins & 27 nominations total",
-      "released": "2025-11-07"
+      "released": "2025-11-07",
+      "poster": "https://images.metahub.space/poster/small/tt31227572/img"
     },
     {
       "id": "tt12042730",
@@ -6458,7 +6651,8 @@
         "Andy Weir"
       ],
       "awards": "26 wins & 141 nominations total",
-      "released": "2026-03-20"
+      "released": "2026-03-20",
+      "poster": "https://images.metahub.space/poster/small/tt12042730/img"
     },
     {
       "id": "tt0110912",
@@ -6510,7 +6704,8 @@
         "Roger Avary"
       ],
       "awards": "Won 1 Oscar. 69 wins & 73 nominations total",
-      "released": "1994-10-14"
+      "released": "1994-10-14",
+      "poster": "https://images.metahub.space/poster/small/tt0110912/img"
     },
     {
       "id": "tt0095953",
@@ -6560,7 +6755,8 @@
         "Ron Bass"
       ],
       "awards": "Won 4 Oscars. 27 wins & 27 nominations total",
-      "released": "1988-12-16"
+      "released": "1988-12-16",
+      "poster": "https://images.metahub.space/poster/small/tt0095953/img"
     },
     {
       "id": "tt35538033",
@@ -6609,7 +6805,8 @@
         "Zach Cregger",
         "Shay Hatten"
       ],
-      "released": "2026-09-18"
+      "released": "2026-09-18",
+      "poster": "https://images.metahub.space/poster/small/tt35538033/img"
     },
     {
       "id": "tt17351924",
@@ -6657,7 +6854,8 @@
         "Emerald Fennell"
       ],
       "awards": "Nominated for 5 BAFTA Awards. 18 wins & 110 nominations total",
-      "released": "2023-12-22"
+      "released": "2023-12-22",
+      "poster": "https://images.metahub.space/poster/small/tt17351924/img"
     },
     {
       "id": "tt0120815",
@@ -6705,7 +6903,8 @@
         "Robert Rodat"
       ],
       "awards": "Won 5 Oscars. 79 wins & 75 nominations total",
-      "released": "1998-07-24"
+      "released": "1998-07-24",
+      "poster": "https://images.metahub.space/poster/small/tt0120815/img"
     },
     {
       "id": "tt0086250",
@@ -6757,7 +6956,8 @@
         "Ben Hecht"
       ],
       "awards": "1 win & 9 nominations total",
-      "released": "1983-12-09"
+      "released": "1983-12-09",
+      "poster": "https://images.metahub.space/poster/small/tt0086250/img"
     },
     {
       "id": "tt0108052",
@@ -6807,7 +7007,8 @@
         "Steven Zaillian"
       ],
       "awards": "Won 7 Oscars. 91 wins & 49 nominations total",
-      "released": "1994-02-04"
+      "released": "1994-02-04",
+      "poster": "https://images.metahub.space/poster/small/tt0108052/img"
     },
     {
       "id": "tt8036976",
@@ -6857,7 +7058,8 @@
         "Mark Swift"
       ],
       "awards": "8 nominations total",
-      "released": "2026-01-30"
+      "released": "2026-01-30",
+      "poster": "https://images.metahub.space/poster/small/tt8036976/img"
     },
     {
       "id": "tt27714581",
@@ -6905,7 +7107,8 @@
         "Joachim Trier"
       ],
       "awards": "Won 1 Oscar. 84 wins & 314 nominations total",
-      "released": "2025-08-20"
+      "released": "2025-08-20",
+      "poster": "https://images.metahub.space/poster/small/tt27714581/img"
     },
     {
       "id": "tt0114369",
@@ -6954,7 +7157,8 @@
         "Andrew Kevin Walker"
       ],
       "awards": "Nominated for 1 Oscar. 29 wins & 44 nominations total",
-      "released": "1995-09-22"
+      "released": "1995-09-22",
+      "poster": "https://images.metahub.space/poster/small/tt0114369/img"
     },
     {
       "id": "tt1130884",
@@ -7005,7 +7209,8 @@
         "Dennis Lehane"
       ],
       "awards": "11 wins & 66 nominations total",
-      "released": "2010-02-19"
+      "released": "2010-02-19",
+      "poster": "https://images.metahub.space/poster/small/tt1130884/img"
     },
     {
       "id": "tt27196021",
@@ -7053,7 +7258,8 @@
         "Claire Keegan"
       ],
       "awards": "4 wins & 12 nominations total",
-      "released": "2024-11-08"
+      "released": "2024-11-08",
+      "poster": "https://images.metahub.space/poster/small/tt27196021/img"
     },
     {
       "id": "tt22084616",
@@ -7103,7 +7309,8 @@
         "Stan Lee"
       ],
       "awards": "1 nomination total",
-      "released": "2026-07-31"
+      "released": "2026-07-31",
+      "poster": "https://images.metahub.space/poster/small/tt22084616/img"
     },
     {
       "id": "tt10872600",
@@ -7154,7 +7361,8 @@
         "Stan Lee"
       ],
       "awards": "Nominated for 1 Oscar. 36 wins & 72 nominations total",
-      "released": "2021-12-17"
+      "released": "2021-12-17",
+      "poster": "https://images.metahub.space/poster/small/tt10872600/img"
     },
     {
       "id": "tt0245429",
@@ -7203,7 +7411,8 @@
         "Hayao Miyazaki"
       ],
       "awards": "Won 1 Oscar. 58 wins & 31 nominations total",
-      "released": "2003-03-28"
+      "released": "2003-03-28",
+      "poster": "https://images.metahub.space/poster/small/tt0245429/img"
     },
     {
       "id": "tt33247023",
@@ -7252,7 +7461,8 @@
         "Kyle Marvin"
       ],
       "awards": "1 win & 11 nominations total",
-      "released": "2025-09-05"
+      "released": "2025-09-05",
+      "poster": "https://images.metahub.space/poster/small/tt33247023/img"
     },
     {
       "id": "tt31723358",
@@ -7302,7 +7512,8 @@
         "Vivien Dakota",
         "Marina Martín Laguna"
       ],
-      "released": "2025-09-30"
+      "released": "2025-09-30",
+      "poster": "https://images.metahub.space/poster/small/tt31723358/img"
     },
     {
       "id": "tt35520315",
@@ -7349,7 +7560,8 @@
         "Dan Farah"
       ],
       "awards": "1 win total",
-      "released": "2025-11-21"
+      "released": "2025-11-21",
+      "poster": "https://images.metahub.space/poster/small/tt35520315/img"
     },
     {
       "id": "tt8999762",
@@ -7397,7 +7609,8 @@
         "Mona Fastvold"
       ],
       "awards": "Won 3 Oscars. 140 wins & 362 nominations total",
-      "released": "2025-01-24"
+      "released": "2025-01-24",
+      "poster": "https://images.metahub.space/poster/small/tt8999762/img"
     },
     {
       "id": "tt0468569",
@@ -7447,7 +7660,8 @@
         "David S. Goyer"
       ],
       "awards": "Won 2 Oscars. 164 wins & 165 nominations total",
-      "released": "2008-07-18"
+      "released": "2008-07-18",
+      "poster": "https://images.metahub.space/poster/small/tt0468569/img"
     },
     {
       "id": "tt1345836",
@@ -7497,7 +7711,8 @@
         "David S. Goyer"
       ],
       "awards": "Nominated for 1 BAFTA Award. 45 wins & 104 nominations total",
-      "released": "2012-07-20"
+      "released": "2012-07-20",
+      "poster": "https://images.metahub.space/poster/small/tt1345836/img"
     },
     {
       "id": "tt0407887",
@@ -7548,7 +7763,8 @@
         "Felix Chong"
       ],
       "awards": "Won 4 Oscars. 100 wins & 141 nominations total",
-      "released": "2006-10-06"
+      "released": "2006-10-06",
+      "poster": "https://images.metahub.space/poster/small/tt0407887/img"
     },
     {
       "id": "tt33071426",
@@ -7597,7 +7813,8 @@
         "Kristoffer Borgli"
       ],
       "awards": "8 nominations total",
-      "released": "2026-04-03"
+      "released": "2026-04-03",
+      "poster": "https://images.metahub.space/poster/small/tt33071426/img"
     },
     {
       "id": "tt27165187",
@@ -7645,7 +7862,8 @@
       "writer": [
         "David Robert Mitchell"
       ],
-      "released": "2026-08-14"
+      "released": "2026-08-14",
+      "poster": "https://images.metahub.space/poster/small/tt27165187/img"
     },
     {
       "id": "tt0070047",
@@ -7692,7 +7910,8 @@
         "William Peter Blatty"
       ],
       "awards": "Won 2 Oscars. 18 wins & 21 nominations total",
-      "released": "1973-12-26"
+      "released": "1973-12-26",
+      "poster": "https://images.metahub.space/poster/small/tt0070047/img"
     },
     {
       "id": "tt1684562",
@@ -7742,7 +7961,8 @@
         "Drew Pearce"
       ],
       "awards": "25 wins & 48 nominations total",
-      "released": "2024-05-03"
+      "released": "2024-05-03",
+      "poster": "https://images.metahub.space/poster/small/tt1684562/img"
     },
     {
       "id": "tt10272386",
@@ -7791,7 +8011,8 @@
         "Florian Zeller"
       ],
       "awards": "Won 2 Oscars. 39 wins & 171 nominations total",
-      "released": "2021-02-26"
+      "released": "2021-02-26",
+      "poster": "https://images.metahub.space/poster/small/tt10272386/img"
     },
     {
       "id": "tt0119174",
@@ -7841,7 +8062,8 @@
         "Michael Ferris"
       ],
       "awards": "1 nomination total",
-      "released": "1997-09-12"
+      "released": "1997-09-12",
+      "poster": "https://images.metahub.space/poster/small/tt0119174/img"
     },
     {
       "id": "tt0068646",
@@ -7892,7 +8114,8 @@
         "Francis Ford Coppola"
       ],
       "awards": "Won 3 Oscars. 31 wins & 31 nominations total",
-      "released": "1972-03-24"
+      "released": "1972-03-24",
+      "poster": "https://images.metahub.space/poster/small/tt0068646/img"
     },
     {
       "id": "tt0071562",
@@ -7943,7 +8166,8 @@
         "Mario Puzo"
       ],
       "awards": "Won 6 Oscars. 17 wins & 21 nominations total",
-      "released": "1974-12-18"
+      "released": "1974-12-18",
+      "poster": "https://images.metahub.space/poster/small/tt0071562/img"
     },
     {
       "id": "tt0060196",
@@ -7997,7 +8221,8 @@
         "Agenore Incrocci"
       ],
       "awards": "2 wins & 5 nominations total",
-      "released": "1967-12-29"
+      "released": "1967-12-29",
+      "poster": "https://images.metahub.space/poster/small/tt0060196/img"
     },
     {
       "id": "tt1343092",
@@ -8047,7 +8272,8 @@
         "F. Scott Fitzgerald"
       ],
       "awards": "Won 2 Oscars. 51 wins & 86 nominations total",
-      "released": "2013-05-10"
+      "released": "2013-05-10",
+      "poster": "https://images.metahub.space/poster/small/tt1343092/img"
     },
     {
       "id": "tt0120689",
@@ -8097,7 +8323,8 @@
         "Frank Darabont"
       ],
       "awards": "Nominated for 4 Oscars. 15 wins & 37 nominations total",
-      "released": "1999-12-10"
+      "released": "1999-12-10",
+      "poster": "https://images.metahub.space/poster/small/tt0120689/img"
     },
     {
       "id": "tt14849194",
@@ -8145,7 +8372,8 @@
         "David Hemingson"
       ],
       "awards": "Won 1 Oscar. 137 wins & 211 nominations total",
-      "released": "2023-11-10"
+      "released": "2023-11-10",
+      "poster": "https://images.metahub.space/poster/small/tt14849194/img"
     },
     {
       "id": "tt27543632",
@@ -8195,7 +8423,8 @@
         "Freida McFadden"
       ],
       "awards": "1 win & 11 nominations total",
-      "released": "2025-12-19"
+      "released": "2025-12-19",
+      "poster": "https://images.metahub.space/poster/small/tt27543632/img"
     },
     {
       "id": "tt14173636",
@@ -8248,7 +8477,8 @@
         "Rashida Jones"
       ],
       "awards": "2 wins & 8 nominations total",
-      "released": "2026-07-10"
+      "released": "2026-07-10",
+      "poster": "https://images.metahub.space/poster/small/tt14173636/img"
     },
     {
       "id": "tt10374610",
@@ -8297,7 +8527,8 @@
         "Stephen King"
       ],
       "awards": "5 wins & 20 nominations total",
-      "released": "2025-09-12"
+      "released": "2025-09-12",
+      "poster": "https://images.metahub.space/poster/small/tt10374610/img"
     },
     {
       "id": "tt0120737",
@@ -8350,7 +8581,8 @@
         "Philippa Boyens"
       ],
       "awards": "Won 4 Oscars. 126 wins & 127 nominations total",
-      "released": "2001-12-19"
+      "released": "2001-12-19",
+      "poster": "https://images.metahub.space/poster/small/tt0120737/img"
     },
     {
       "id": "tt0167260",
@@ -8403,7 +8635,8 @@
         "Philippa Boyens"
       ],
       "awards": "Won 11 Oscars. 215 wins & 124 nominations total",
-      "released": "2003-12-17"
+      "released": "2003-12-17",
+      "poster": "https://images.metahub.space/poster/small/tt0167260/img"
     },
     {
       "id": "tt0167261",
@@ -8456,7 +8689,8 @@
         "Philippa Boyens"
       ],
       "awards": "Won 2 Oscars. 132 wins & 139 nominations total",
-      "released": "2002-12-18"
+      "released": "2002-12-18",
+      "poster": "https://images.metahub.space/poster/small/tt0167261/img"
     },
     {
       "id": "tt0133093",
@@ -8508,7 +8742,8 @@
         "Lana Wachowski"
       ],
       "awards": "Won 4 Oscars. 42 wins & 52 nominations total",
-      "released": "1999-03-31"
+      "released": "1999-03-31",
+      "poster": "https://images.metahub.space/poster/small/tt0133093/img"
     },
     {
       "id": "tt9764362",
@@ -8558,7 +8793,8 @@
         "Will Tracy"
       ],
       "awards": "2 wins & 68 nominations total",
-      "released": "2022-11-18"
+      "released": "2022-11-18",
+      "poster": "https://images.metahub.space/poster/small/tt9764362/img"
     },
     {
       "id": "tt33764258",
@@ -8610,7 +8846,8 @@
         "Homer"
       ],
       "awards": "4 wins total",
-      "released": "2026-07-17"
+      "released": "2026-07-17",
+      "poster": "https://images.metahub.space/poster/small/tt33764258/img"
     },
     {
       "id": "tt36482679",
@@ -8656,7 +8893,8 @@
         "Steve Buscemi"
       ],
       "writer": [],
-      "released": "2026-01-27"
+      "released": "2026-01-27",
+      "poster": "https://images.metahub.space/poster/small/tt36482679/img"
     },
     {
       "id": "tt4364194",
@@ -8707,7 +8945,8 @@
         "Michael Schwartz"
       ],
       "awards": "21 wins & 16 nominations total",
-      "released": "2019-08-23"
+      "released": "2019-08-23",
+      "poster": "https://images.metahub.space/poster/small/tt4364194/img"
     },
     {
       "id": "tt0253474",
@@ -8759,7 +8998,8 @@
         "Wladyslaw Szpilman"
       ],
       "awards": "Won 3 Oscars. 57 wins & 74 nominations total",
-      "released": "2003-03-28"
+      "released": "2003-03-28",
+      "poster": "https://images.metahub.space/poster/small/tt0253474/img"
     },
     {
       "id": "tt0482571",
@@ -8810,7 +9050,8 @@
         "Christopher Priest"
       ],
       "awards": "Nominated for 2 Oscars. 6 wins & 44 nominations total",
-      "released": "2006-10-20"
+      "released": "2006-10-20",
+      "poster": "https://images.metahub.space/poster/small/tt0482571/img"
     },
     {
       "id": "tt27706593",
@@ -8859,7 +9100,8 @@
         "Andrew Patterson"
       ],
       "awards": "1 nomination total",
-      "released": "2026-08-21"
+      "released": "2026-08-21",
+      "poster": "https://images.metahub.space/poster/small/tt27706593/img"
     },
     {
       "id": "tt27847051",
@@ -8908,7 +9150,8 @@
         "Kleber Mendonça Filho"
       ],
       "awards": "Nominated for 4 Oscars. 108 wins & 173 nominations total",
-      "released": "2025-11-06"
+      "released": "2025-11-06",
+      "poster": "https://images.metahub.space/poster/small/tt27847051/img"
     },
     {
       "id": "tt0111161",
@@ -8958,7 +9201,8 @@
         "Frank Darabont"
       ],
       "awards": "Nominated for 7 Oscars. 21 wins & 43 nominations total",
-      "released": "1994-10-14"
+      "released": "1994-10-14",
+      "poster": "https://images.metahub.space/poster/small/tt0111161/img"
     },
     {
       "id": "tt32565993",
@@ -9008,7 +9252,8 @@
         "Leonie Swann"
       ],
       "awards": "1 win & 1 nomination total",
-      "released": "2026-05-08"
+      "released": "2026-05-08",
+      "poster": "https://images.metahub.space/poster/small/tt32565993/img"
     },
     {
       "id": "tt0102926",
@@ -9060,7 +9305,8 @@
         "Ted Tally"
       ],
       "awards": "Won 5 Oscars. 71 wins & 50 nominations total",
-      "released": "1991-02-14"
+      "released": "1991-02-14",
+      "poster": "https://images.metahub.space/poster/small/tt0102926/img"
     },
     {
       "id": "tt1285016",
@@ -9109,7 +9355,8 @@
         "Ben Mezrich"
       ],
       "awards": "Won 3 Oscars. 174 wins & 188 nominations total",
-      "released": "2010-10-01"
+      "released": "2010-10-01",
+      "poster": "https://images.metahub.space/poster/small/tt1285016/img"
     },
     {
       "id": "tt17526714",
@@ -9158,7 +9405,8 @@
         "Coralie Fargeat"
       ],
       "awards": "Won 1 Oscar. 149 wins & 290 nominations total",
-      "released": "2024-09-20"
+      "released": "2024-09-20",
+      "poster": "https://images.metahub.space/poster/small/tt17526714/img"
     },
     {
       "id": "tt0362227",
@@ -9209,7 +9457,8 @@
         "Jeff Nathanson"
       ],
       "awards": "7 wins & 8 nominations total",
-      "released": "2004-06-18"
+      "released": "2004-06-18",
+      "poster": "https://images.metahub.space/poster/small/tt0362227/img"
     },
     {
       "id": "tt0120382",
@@ -9257,7 +9506,8 @@
         "Andrew Niccol"
       ],
       "awards": "Nominated for 3 Oscars. 42 wins & 69 nominations total",
-      "released": "1998-06-05"
+      "released": "1998-06-05",
+      "poster": "https://images.metahub.space/poster/small/tt0120382/img"
     },
     {
       "id": "tt11235772",
@@ -9306,7 +9556,8 @@
         "Michael Mohan"
       ],
       "awards": "1 nomination total",
-      "released": "2021-09-10"
+      "released": "2021-09-10",
+      "poster": "https://images.metahub.space/poster/small/tt11235772/img"
     },
     {
       "id": "tt29623480",
@@ -9356,7 +9607,8 @@
         "Peter Brown"
       ],
       "awards": "Nominated for 3 Oscars. 96 wins & 108 nominations total",
-      "released": "2024-09-27"
+      "released": "2024-09-27",
+      "poster": "https://images.metahub.space/poster/small/tt29623480/img"
     },
     {
       "id": "tt7160372",
@@ -9406,7 +9658,8 @@
         "Martin Amis"
       ],
       "awards": "Won 2 Oscars. 73 wins & 187 nominations total",
-      "released": "2024-02-20"
+      "released": "2024-02-20",
+      "poster": "https://images.metahub.space/poster/small/tt7160372/img"
     },
     {
       "id": "tt33095251",
@@ -9456,7 +9709,8 @@
         "Lou Howe",
         "Matt Johnson"
       ],
-      "released": "2026-08-21"
+      "released": "2026-08-21",
+      "poster": "https://images.metahub.space/poster/small/tt33095251/img"
     },
     {
       "id": "tt1745960",
@@ -9506,7 +9760,8 @@
         "Christopher McQuarrie"
       ],
       "awards": "Won 1 Oscar. 114 wins & 237 nominations total",
-      "released": "2022-05-27"
+      "released": "2022-05-27",
+      "poster": "https://images.metahub.space/poster/small/tt1745960/img"
     },
     {
       "id": "tt29355505",
@@ -9557,7 +9812,8 @@
         "McKenna Harris"
       ],
       "awards": "4 nominations total",
-      "released": "2026-06-19"
+      "released": "2026-06-19",
+      "poster": "https://images.metahub.space/poster/small/tt29355505/img"
     },
     {
       "id": "tt0434409",
@@ -9608,7 +9864,8 @@
         "David Lloyd"
       ],
       "awards": "7 wins & 29 nominations total",
-      "released": "2006-03-17"
+      "released": "2006-03-17",
+      "poster": "https://images.metahub.space/poster/small/tt0434409/img"
     },
     {
       "id": "tt10375624",
@@ -9656,7 +9913,8 @@
       "writer": [
         "Leah McKendrick"
       ],
-      "released": "2026-06-19"
+      "released": "2026-06-19",
+      "poster": "https://images.metahub.space/poster/small/tt10375624/img"
     },
     {
       "id": "tt14364480",
@@ -9705,7 +9963,8 @@
         "Rian Johnson"
       ],
       "awards": "8 wins & 57 nominations total",
-      "released": "2025-12-12"
+      "released": "2025-12-12",
+      "poster": "https://images.metahub.space/poster/small/tt14364480/img"
     },
     {
       "id": "tt27131358",
@@ -9753,7 +10012,8 @@
         "Nick Payne"
       ],
       "awards": "1 win & 4 nominations total",
-      "released": "2024-10-18"
+      "released": "2024-10-18",
+      "poster": "https://images.metahub.space/poster/small/tt27131358/img"
     },
     {
       "id": "tt3011894",
@@ -9804,7 +10064,8 @@
         "Damián Szifron"
       ],
       "awards": "Nominated for 1 Oscar. 50 wins & 58 nominations total",
-      "released": "2014-08-21"
+      "released": "2014-08-21",
+      "poster": "https://images.metahub.space/poster/small/tt3011894/img"
     },
     {
       "id": "tt2056785",
@@ -9855,7 +10116,8 @@
         "Carson Ellis"
       ],
       "awards": "1 win total",
-      "released": "2026-10-23"
+      "released": "2026-10-23",
+      "poster": "https://images.metahub.space/poster/small/tt2056785/img"
     },
     {
       "id": "tt45368240",
@@ -9901,7 +10163,8 @@
         "Elizabeth Holmes"
       ],
       "writer": [],
-      "released": "2026-10-16"
+      "released": "2026-10-16",
+      "poster": "https://images.metahub.space/poster/small/tt45368240/img"
     },
     {
       "id": "tt35856037",
@@ -9949,7 +10212,8 @@
       "writer": [
         "Bassam Tariq"
       ],
-      "released": "2026-09-25"
+      "released": "2026-09-25",
+      "poster": "https://images.metahub.space/poster/small/tt35856037/img"
     },
     {
       "id": "tt5311514",
@@ -9998,7 +10262,8 @@
         "Makoto Shinkai"
       ],
       "awards": "17 wins & 28 nominations total",
-      "released": "2017-04-07"
+      "released": "2017-04-07",
+      "poster": "https://images.metahub.space/poster/small/tt5311514/img"
     },
     {
       "id": "tt26443597",
@@ -10048,7 +10313,8 @@
         "Jared Bush"
       ],
       "awards": "Nominated for 1 Oscar. 20 wins & 90 nominations total",
-      "released": "2025-11-26"
+      "released": "2025-11-26",
+      "poster": "https://images.metahub.space/poster/small/tt26443597/img"
     }
   ],
   "series": [
@@ -10127,7 +10393,8 @@
         2
       ],
       "missingEpisodeCount": 0,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt27497448/img"
     },
     {
       "id": "tt31806037",
@@ -10201,7 +10468,8 @@
       "officialEpisodeCount": 4,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt31806037/img"
     },
     {
       "id": "tt13649112",
@@ -10276,7 +10544,8 @@
       "officialEpisodeCount": 7,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt13649112/img"
     },
     {
       "id": "tt0185906",
@@ -10355,7 +10624,8 @@
       "officialEpisodeCount": 10,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt0185906/img"
     },
     {
       "id": "tt2017109",
@@ -10492,7 +10762,8 @@
       "officialEpisodeCount": 38,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt2017109/img"
     },
     {
       "id": "tt3032476",
@@ -10673,7 +10944,8 @@
       "officialEpisodeCount": 63,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt3032476/img"
     },
     {
       "id": "tt4301160",
@@ -10747,7 +11019,8 @@
       "officialEpisodeCount": 6,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt4301160/img"
     },
     {
       "id": "tt2085059",
@@ -10908,7 +11181,8 @@
       "officialEpisodeCount": 32,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt2085059/img"
     },
     {
       "id": "tt3398228",
@@ -11102,7 +11376,8 @@
       "officialEpisodeCount": 76,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt3398228/img"
     },
     {
       "id": "tt0903747",
@@ -11272,7 +11547,8 @@
       "officialEpisodeCount": 62,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt0903747/img"
     },
     {
       "id": "tt7366338",
@@ -11345,7 +11621,8 @@
       "officialEpisodeCount": 5,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt7366338/img"
     },
     {
       "id": "tt2395695",
@@ -11425,7 +11702,8 @@
         2
       ],
       "missingEpisodeCount": 0,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt2395695/img"
     },
     {
       "id": "tt5753856",
@@ -11540,7 +11818,8 @@
       "officialEpisodeCount": 26,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt5753856/img"
     },
     {
       "id": "tt19231492",
@@ -11638,7 +11917,8 @@
       "officialEpisodeCount": 19,
       "missingSeasons": [],
       "missingEpisodeCount": 8,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt19231492/img"
     },
     {
       "id": "tt0348914",
@@ -11764,7 +12044,8 @@
       "officialEpisodeCount": 36,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt0348914/img"
     },
     {
       "id": "tt21097264",
@@ -11834,7 +12115,8 @@
       "officialEpisodeCount": 7,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt21097264/img"
     },
     {
       "id": "tt8772296",
@@ -11949,7 +12231,8 @@
       "officialEpisodeCount": 24,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt8772296/img"
     },
     {
       "id": "tt12637874",
@@ -12044,7 +12327,8 @@
       "officialEpisodeCount": 16,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt12637874/img"
     },
     {
       "id": "tt0944947",
@@ -12255,7 +12539,8 @@
       "officialEpisodeCount": 73,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt0944947/img"
     },
     {
       "id": "tt13159924",
@@ -12351,7 +12636,8 @@
       "officialEpisodeCount": 16,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt13159924/img"
     },
     {
       "id": "tt13918446",
@@ -12427,7 +12713,8 @@
       "officialEpisodeCount": 8,
       "missingSeasons": [],
       "missingEpisodeCount": 6,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt13918446/img"
     },
     {
       "id": "tt11198330",
@@ -12543,7 +12830,8 @@
       "officialEpisodeCount": 26,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt11198330/img"
     },
     {
       "id": "tt14586350",
@@ -12686,7 +12974,8 @@
       "officialEpisodeCount": 7,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt14586350/img"
     },
     {
       "id": "tt31137273",
@@ -12761,7 +13050,8 @@
       "officialEpisodeCount": 8,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt31137273/img"
     },
     {
       "id": "tt5290382",
@@ -12860,7 +13150,8 @@
       "officialEpisodeCount": 19,
       "missingSeasons": [],
       "missingEpisodeCount": 4,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt5290382/img"
     },
     {
       "id": "tt6468322",
@@ -13014,7 +13305,8 @@
       "officialEpisodeCount": 48,
       "missingSeasons": [],
       "missingEpisodeCount": 1,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt6468322/img"
     },
     {
       "id": "tt2707408",
@@ -13134,7 +13426,8 @@
       "officialEpisodeCount": 30,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt2707408/img"
     },
     {
       "id": "tt26933824",
@@ -13235,7 +13528,8 @@
         3
       ],
       "missingEpisodeCount": 1,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt26933824/img"
     },
     {
       "id": "tt9059760",
@@ -13314,7 +13608,8 @@
       "officialEpisodeCount": 12,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt9059760/img"
     },
     {
       "id": "tt33546863",
@@ -13392,7 +13687,8 @@
         2
       ],
       "missingEpisodeCount": 0,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt33546863/img"
     },
     {
       "id": "tt9892936",
@@ -13475,7 +13771,8 @@
       "officialEpisodeCount": 16,
       "missingSeasons": [],
       "missingEpisodeCount": 8,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt9892936/img"
     },
     {
       "id": "tt3006802",
@@ -13715,7 +14012,8 @@
       "officialEpisodeCount": 101,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt3006802/img"
     },
     {
       "id": "tt18332852",
@@ -13814,7 +14112,8 @@
       "officialEpisodeCount": 20,
       "missingSeasons": [],
       "missingEpisodeCount": 9,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt18332852/img"
     },
     {
       "id": "tt2442560",
@@ -13968,7 +14267,8 @@
       "officialEpisodeCount": 36,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt2442560/img"
     },
     {
       "id": "tt22202452",
@@ -14045,7 +14345,8 @@
       "officialEpisodeCount": 9,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt22202452/img"
     },
     {
       "id": "tt33270420",
@@ -14122,7 +14423,8 @@
       "officialEpisodeCount": 8,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt33270420/img"
     },
     {
       "id": "tt37692332",
@@ -14201,7 +14503,8 @@
       "officialEpisodeCount": 10,
       "missingSeasons": [],
       "missingEpisodeCount": 5,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt37692332/img"
     },
     {
       "id": "tt2861424",
@@ -14441,7 +14744,8 @@
       "officialEpisodeCount": 91,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt2861424/img"
     },
     {
       "id": "tt0384766",
@@ -14543,7 +14847,8 @@
       "officialEpisodeCount": 22,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt0384766/img"
     },
     {
       "id": "tt11280740",
@@ -14640,7 +14945,8 @@
       "officialEpisodeCount": 19,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt11280740/img"
     },
     {
       "id": "tt1586680",
@@ -14948,7 +15254,8 @@
       "officialEpisodeCount": 134,
       "missingSeasons": [],
       "missingEpisodeCount": 1,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt1586680/img"
     },
     {
       "id": "tt1475582",
@@ -15076,7 +15383,8 @@
       "officialEpisodeCount": 12,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt1475582/img"
     },
     {
       "id": "tt2575988",
@@ -15247,7 +15555,8 @@
       "officialEpisodeCount": 53,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt2575988/img"
     },
     {
       "id": "tt14688458",
@@ -15368,7 +15677,8 @@
         4
       ],
       "missingEpisodeCount": 1,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt14688458/img"
     },
     {
       "id": "tt1442449",
@@ -15489,7 +15799,8 @@
       "officialEpisodeCount": 33,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt1442449/img"
     },
     {
       "id": "tt39020004",
@@ -15552,7 +15863,8 @@
       "officialEpisodeCount": 6,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTUyMGNkNjMtYzU1Mi00ODYzLTk0OWMtZDVjMDBjOGQ5YWU2XkEyXkFqcGc@._V1_UX300_.jpg"
     },
     {
       "id": "tt29921437",
@@ -15631,7 +15943,8 @@
         2
       ],
       "missingEpisodeCount": 0,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt29921437/img"
     },
     {
       "id": "tt30460310",
@@ -15707,7 +16020,8 @@
       "officialEpisodeCount": 8,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt30460310/img"
     },
     {
       "id": "tt10919420",
@@ -15817,7 +16131,8 @@
       "officialEpisodeCount": 22,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt10919420/img"
     },
     {
       "id": "tt7660850",
@@ -15953,7 +16268,8 @@
       "officialEpisodeCount": 39,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt7660850/img"
     },
     {
       "id": "tt10986410",
@@ -16097,7 +16413,8 @@
       "officialEpisodeCount": 44,
       "missingSeasons": [],
       "missingEpisodeCount": 2,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt10986410/img"
     },
     {
       "id": "tt1190634",
@@ -16231,7 +16548,8 @@
         1
       ],
       "missingEpisodeCount": 1,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt1190634/img"
     },
     {
       "id": "tt31987295",
@@ -16307,7 +16625,8 @@
       "officialEpisodeCount": 8,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt31987295/img"
     },
     {
       "id": "tt4998350",
@@ -16421,7 +16740,8 @@
       "officialEpisodeCount": 25,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt4998350/img"
     },
     {
       "id": "tt32493765",
@@ -16487,7 +16807,8 @@
       "officialEpisodeCount": 4,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt32493765/img"
     },
     {
       "id": "tt6257970",
@@ -16581,7 +16902,8 @@
       "officialEpisodeCount": 16,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt6257970/img"
     },
     {
       "id": "tt31038430",
@@ -16659,7 +16981,8 @@
         2
       ],
       "missingEpisodeCount": 0,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt31038430/img"
     },
     {
       "id": "tt3581920",
@@ -16754,7 +17077,8 @@
       "officialEpisodeCount": 16,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt3581920/img"
     },
     {
       "id": "tt2699128",
@@ -16871,7 +17195,8 @@
       "officialEpisodeCount": 28,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt2699128/img"
     },
     {
       "id": "tt15435876",
@@ -16946,7 +17271,8 @@
       "officialEpisodeCount": 8,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt15435876/img"
     },
     {
       "id": "tt31938062",
@@ -17054,7 +17380,8 @@
         3
       ],
       "missingEpisodeCount": 0,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt31938062/img"
     },
     {
       "id": "tt10048342",
@@ -17128,7 +17455,8 @@
       "officialEpisodeCount": 7,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt10048342/img"
     },
     {
       "id": "tt23649128",
@@ -17209,7 +17537,8 @@
         2
       ],
       "missingEpisodeCount": 0,
-      "isComplete": false
+      "isComplete": false,
+      "poster": "https://images.metahub.space/poster/small/tt23649128/img"
     },
     {
       "id": "tt13406094",
@@ -17318,7 +17647,8 @@
       "officialEpisodeCount": 21,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt13406094/img"
     },
     {
       "id": "tt2356777",
@@ -17447,7 +17777,8 @@
       "officialEpisodeCount": 30,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt2356777/img"
     },
     {
       "id": "tt33332385",
@@ -17525,7 +17856,8 @@
       "officialEpisodeCount": 10,
       "missingSeasons": [],
       "missingEpisodeCount": 0,
-      "isComplete": true
+      "isComplete": true,
+      "poster": "https://images.metahub.space/poster/small/tt33332385/img"
     }
   ]
 }</script>
@@ -17690,6 +18022,25 @@
         }
       }
 
+      function titleInitials(title) {
+        return String(title || "?")
+          .replace(/^(the|a|an)\s+/i, "")
+          .trim()
+          .split(/\s+/)
+          .slice(0, 2)
+          .map((w) => w[0] || "")
+          .join("")
+          .toUpperCase() || "?";
+      }
+
+      function posterMarkup(item, cls, fallbackCls) {
+        const init = esc(titleInitials(item.title));
+        if (!item.poster) {
+          return `<div class="${fallbackCls}" aria-hidden="true">${init}</div>`;
+        }
+        return `<img class="${cls}" src="${esc(item.poster)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fallback-cls="${fallbackCls}" data-initials="${init}">`;
+      }
+
       // Build table rows once
       const frag = document.createDocumentFragment();
       ITEMS.forEach((item) => {
@@ -17752,11 +18103,16 @@
 
         tr.innerHTML = `
           <th scope="row" class="col-title" data-value="${esc(item.title)}">
-            <div class="title-row">
-              <button type="button" class="status-dot-btn" data-cycle-status="${item._key}" data-status=""></button>
-              <button type="button" class="title-trigger" data-open="${item._key}">${esc(item.title)}</button>
+            <div class="title-cell-wrap">
+              ${posterMarkup(item, "poster-thumb", "poster-fallback")}
+              <div class="title-cell-content">
+                <div class="title-row">
+                  <button type="button" class="status-dot-btn" data-cycle-status="${item._key}" data-status=""></button>
+                  <button type="button" class="title-trigger" data-open="${item._key}">${esc(item.title)}</button>
+                </div>
+                <div class="title-sub">${typeBadge}<span class="status-tag-slot"></span>${dupBadge}${collectionBadge}${runtimeSpan}</div>
+              </div>
             </div>
-            <div class="title-sub">${typeBadge}<span class="status-tag-slot"></span>${dupBadge}${collectionBadge}${runtimeSpan}</div>
           </th>
           <td class="num year-cell" data-value="${yearVal}">${esc(yearDisp)}</td>
           <td class="num" data-value="${ratingVal}">${ratingHtml}</td>
@@ -17773,6 +18129,16 @@
       });
       tbody.appendChild(frag);
       updateHeaderStats();
+
+      document.addEventListener("error", (e) => {
+        const img = e.target;
+        if (img.tagName !== "IMG" || !img.dataset.fallbackCls) return;
+        const div = document.createElement("div");
+        div.className = img.dataset.fallbackCls;
+        div.setAttribute("aria-hidden", "true");
+        div.textContent = img.dataset.initials || "?";
+        img.replaceWith(div);
+      }, true);
 
       // Sorting (modern-web-guidance sortable-table pattern)
       function reorderRows(orderedRows) {
@@ -18090,14 +18456,19 @@
 
         dialogBody.innerHTML = `
           <div class="dialog-header">
-            <div>
+            <div style="min-width:0;flex:1">
               <h1 class="dialog-title" id="dialog-title">${esc(item.title)}</h1>
               <div class="dialog-meta">${metaParts.join(" ")}</div>
             </div>
             <button type="button" class="dialog-close" id="dialog-close-btn" aria-label="Close details" autofocus>×</button>
           </div>
-          ${ratingBlock}
-          ${statusBarHtml}
+          <div class="dialog-top-hero">
+            ${posterMarkup(item, "dialog-poster", "dialog-poster-fallback")}
+            <div class="dialog-hero-main">
+              ${ratingBlock}
+              ${statusBarHtml}
+            </div>
+          </div>
           ${plotHtml}
           ${genresHtml}
           ${crewHtml}

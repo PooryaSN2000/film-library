@@ -508,8 +508,97 @@ HTML_TEMPLATE = r"""<!doctype html>
     }
 
     .col-title {
-      min-width: 215px;
-      max-width: 270px;
+      min-width: 260px;
+      max-width: 310px;
+    }
+
+    .title-cell-wrap {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .poster-thumb {
+      flex-shrink: 0;
+      width: 36px;
+      height: 54px;
+      border-radius: 4px;
+      object-fit: cover;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .poster-fallback {
+      flex-shrink: 0;
+      width: 36px;
+      height: 54px;
+      border-radius: 4px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-faint);
+      font-size: 11px;
+      font-weight: 650;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .title-cell-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .dialog-top-hero {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }
+
+    .dialog-poster {
+      flex-shrink: 0;
+      width: 110px;
+      height: 165px;
+      border-radius: 8px;
+      object-fit: cover;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .dialog-poster-fallback {
+      flex-shrink: 0;
+      width: 110px;
+      height: 165px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-faint);
+      font-size: 22px;
+      font-weight: 650;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dialog-hero-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    @media (max-width: 520px) {
+      .dialog-top-hero {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .dialog-meta,
+      .status-bar {
+        justify-content: center;
+      }
     }
 
     .title-row {
@@ -1354,6 +1443,25 @@ HTML_TEMPLATE = r"""<!doctype html>
         }
       }
 
+      function titleInitials(title) {
+        return String(title || "?")
+          .replace(/^(the|a|an)\s+/i, "")
+          .trim()
+          .split(/\s+/)
+          .slice(0, 2)
+          .map((w) => w[0] || "")
+          .join("")
+          .toUpperCase() || "?";
+      }
+
+      function posterMarkup(item, cls, fallbackCls) {
+        const init = esc(titleInitials(item.title));
+        if (!item.poster) {
+          return `<div class="${fallbackCls}" aria-hidden="true">${init}</div>`;
+        }
+        return `<img class="${cls}" src="${esc(item.poster)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fallback-cls="${fallbackCls}" data-initials="${init}">`;
+      }
+
       // Build table rows once
       const frag = document.createDocumentFragment();
       ITEMS.forEach((item) => {
@@ -1416,11 +1524,16 @@ HTML_TEMPLATE = r"""<!doctype html>
 
         tr.innerHTML = `
           <th scope="row" class="col-title" data-value="${esc(item.title)}">
-            <div class="title-row">
-              <button type="button" class="status-dot-btn" data-cycle-status="${item._key}" data-status=""></button>
-              <button type="button" class="title-trigger" data-open="${item._key}">${esc(item.title)}</button>
+            <div class="title-cell-wrap">
+              ${posterMarkup(item, "poster-thumb", "poster-fallback")}
+              <div class="title-cell-content">
+                <div class="title-row">
+                  <button type="button" class="status-dot-btn" data-cycle-status="${item._key}" data-status=""></button>
+                  <button type="button" class="title-trigger" data-open="${item._key}">${esc(item.title)}</button>
+                </div>
+                <div class="title-sub">${typeBadge}<span class="status-tag-slot"></span>${dupBadge}${collectionBadge}${runtimeSpan}</div>
+              </div>
             </div>
-            <div class="title-sub">${typeBadge}<span class="status-tag-slot"></span>${dupBadge}${collectionBadge}${runtimeSpan}</div>
           </th>
           <td class="num year-cell" data-value="${yearVal}">${esc(yearDisp)}</td>
           <td class="num" data-value="${ratingVal}">${ratingHtml}</td>
@@ -1437,6 +1550,16 @@ HTML_TEMPLATE = r"""<!doctype html>
       });
       tbody.appendChild(frag);
       updateHeaderStats();
+
+      document.addEventListener("error", (e) => {
+        const img = e.target;
+        if (img.tagName !== "IMG" || !img.dataset.fallbackCls) return;
+        const div = document.createElement("div");
+        div.className = img.dataset.fallbackCls;
+        div.setAttribute("aria-hidden", "true");
+        div.textContent = img.dataset.initials || "?";
+        img.replaceWith(div);
+      }, true);
 
       // Sorting (modern-web-guidance sortable-table pattern)
       function reorderRows(orderedRows) {
@@ -1754,14 +1877,19 @@ HTML_TEMPLATE = r"""<!doctype html>
 
         dialogBody.innerHTML = `
           <div class="dialog-header">
-            <div>
+            <div style="min-width:0;flex:1">
               <h1 class="dialog-title" id="dialog-title">${esc(item.title)}</h1>
               <div class="dialog-meta">${metaParts.join(" ")}</div>
             </div>
             <button type="button" class="dialog-close" id="dialog-close-btn" aria-label="Close details" autofocus>×</button>
           </div>
-          ${ratingBlock}
-          ${statusBarHtml}
+          <div class="dialog-top-hero">
+            ${posterMarkup(item, "dialog-poster", "dialog-poster-fallback")}
+            <div class="dialog-hero-main">
+              ${ratingBlock}
+              ${statusBarHtml}
+            </div>
+          </div>
           ${plotHtml}
           ${genresHtml}
           ${crewHtml}
