@@ -1018,6 +1018,34 @@ HTML_TEMPLATE = r"""<!doctype html>
     .status-tag-watching { background: var(--watching-bg); color: var(--watching-fg); }
     .status-tag-towatch { background: var(--towatch-bg); color: var(--towatch-fg); }
 
+    .top250-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--star-bg);
+      color: var(--star);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+
+    .grid-top250-overlay {
+      position: absolute;
+      bottom: 7px;
+      left: 7px;
+      background: rgba(180, 83, 9, 0.92);
+      color: #fffbeb;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-variant-numeric: tabular-nums;
+      backdrop-filter: blur(4px);
+    }
+
     .dup-dot {
       display: inline-block;
       font-size: 10px;
@@ -1540,6 +1568,7 @@ HTML_TEMPLATE = r"""<!doctype html>
         <option value="complete">Complete Series</option>
         <option value="incomplete">Incomplete Series</option>
         <option value="awards">Oscar / Emmy Winners</option>
+        <option value="top250">IMDb Top 250</option>
         <option value="duplicates">Has duplicates</option>
       </select>
 
@@ -1845,6 +1874,9 @@ HTML_TEMPLATE = r"""<!doctype html>
         const runtimeSpan = item.runtime ? `<span>· ${esc(item.runtime)}</span>` : "";
         const hasDup = (item.duplicatePaths && item.duplicatePaths.length > 0) || item.duplicateFiles > 0;
         const dupBadge = hasDup ? `<span class="dup-dot" title="Duplicate files detected on drive">DUP</span>` : "";
+        const top250Badge = item.top250Rank
+          ? `<span class="top250-badge" title="IMDb Top 250 ${isSeries ? "TV Shows" : "Movies"} #${item.top250Rank}">Top #${item.top250Rank}</span>`
+          : "";
 
         const ratingHtml = item.rating != null
           ? `<span class="rating-pill">★ ${item.rating.toFixed(1)}</span>`
@@ -1901,7 +1933,7 @@ HTML_TEMPLATE = r"""<!doctype html>
                   <button type="button" class="status-dot-btn" data-cycle-status="${item._key}" data-status=""></button>
                   <button type="button" class="title-trigger" data-open="${item._key}">${esc(item.title)}</button>
                 </div>
-                <div class="title-sub">${typeBadge}<span class="status-tag-slot"></span>${dupBadge}${collectionBadge}${runtimeSpan}</div>
+                <div class="title-sub">${typeBadge}${top250Badge}<span class="status-tag-slot"></span>${dupBadge}${collectionBadge}${runtimeSpan}</div>
               </div>
             </div>
           </th>
@@ -1924,6 +1956,7 @@ HTML_TEMPLATE = r"""<!doctype html>
           <div class="grid-poster-wrap">
             ${posterMarkup(item, "grid-poster", "grid-poster-fallback")}
             ${item.rating != null ? `<span class="grid-rating-overlay">★ ${item.rating.toFixed(1)}</span>` : ""}
+            ${item.top250Rank ? `<span class="grid-top250-overlay" title="IMDb Top 250 ${isSeries ? "TV" : "Movies"} #${item.top250Rank}">Top #${item.top250Rank}</span>` : ""}
             <button type="button" class="status-dot-btn grid-status-overlay" data-cycle-status="${item._key}" data-status=""></button>
           </div>
           <div class="grid-body">
@@ -2057,6 +2090,7 @@ HTML_TEMPLATE = r"""<!doctype html>
         if (qf === "complete") return item.type === "series" && item.isComplete === true;
         if (qf === "incomplete") return item.type === "series" && item.isComplete === false;
         if (qf === "awards") return /won\s+\d+\s+(oscar|primetime emmy|emmy|golden globe)/i.test(item.awards || "");
+        if (qf === "top250") return item.top250Rank != null;
         if (qf === "duplicates") return (item.duplicatePaths && item.duplicatePaths.length > 0) || item.duplicateFiles > 0;
         return true;
       }
@@ -2180,7 +2214,7 @@ HTML_TEMPLATE = r"""<!doctype html>
           <div class="dialog-rating-row">
             <div>
               <div class="dialog-rating-big">${item.rating != null ? "★ " + item.rating.toFixed(1) + " / 10" : "No IMDb rating"}</div>
-              <div class="dialog-rating-sub">${esc(exactVotes(item.votes))}</div>
+              <div class="dialog-rating-sub">${esc(exactVotes(item.votes))}${item.top250Rank ? ` · <strong style="color:var(--star)">IMDb Top 250 ${isSeries ? "TV" : "Movies"} #${item.top250Rank}</strong>` : ""}</div>
             </div>
             ${item.imdbUrl ? `<a class="imdb-link" href="${esc(item.imdbUrl)}" target="_blank" rel="noopener noreferrer">Open on IMDb ↗</a>` : ""}
           </div>
@@ -2515,9 +2549,9 @@ HTML_TEMPLATE = r"""<!doctype html>
 
           <div class="stats-kpi-grid">
             <div class="stats-kpi"><div class="stats-kpi-val">${avgRating}</div><div class="stats-kpi-lbl">Avg IMDb</div></div>
+            <div class="stats-kpi"><div class="stats-kpi-val">${DATA.stats.top250MovieCount || 0}M · ${DATA.stats.top250SeriesCount || 0}S</div><div class="stats-kpi-lbl">IMDb Top 250</div></div>
             <div class="stats-kpi"><div class="stats-kpi-val">${esc(DATA.stats.totalSizeLabel)}</div><div class="stats-kpi-lbl">On Disk</div></div>
             <div class="stats-kpi"><div class="stats-kpi-val">${completeS}/${DATA.series.length}</div><div class="stats-kpi-lbl">Complete Series</div></div>
-            <div class="stats-kpi"><div class="stats-kpi-val">${colMap.size}</div><div class="stats-kpi-lbl">Collections</div></div>
           </div>
 
           <div class="dialog-section">
@@ -2651,7 +2685,7 @@ HTML_TEMPLATE = r"""<!doctype html>
 
       // CSV export
       document.getElementById("export-csv").addEventListener("click", () => {
-        const headers = ["Type", "Title", "Year", "IMDb Rating", "IMDb Votes", "Quality", "Codec", "Bit Depth", "Edition", "Group", "Genres", "Seasons Summary", "Watch Status", "Plot", "Size", "Path"];
+        const headers = ["Type", "Title", "Year", "IMDb Rating", "IMDb Votes", "Top 250 Rank", "Quality", "Codec", "Bit Depth", "Edition", "Group", "Genres", "Seasons Summary", "Watch Status", "Plot", "Size", "Path"];
         const csvEsc = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
         const lines = [headers.join(",")];
         for (const row of tbody.rows) {
@@ -2664,6 +2698,7 @@ HTML_TEMPLATE = r"""<!doctype html>
             it.year ?? "",
             it.rating ?? "",
             it.votes ?? "",
+            it.top250Rank ?? "",
             q.qualityLabel || "",
             q.codec || "",
             q.bitDepth || "",

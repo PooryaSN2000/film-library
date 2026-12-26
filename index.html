@@ -1004,6 +1004,34 @@
     .status-tag-watching { background: var(--watching-bg); color: var(--watching-fg); }
     .status-tag-towatch { background: var(--towatch-bg); color: var(--towatch-fg); }
 
+    .top250-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--star-bg);
+      color: var(--star);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+
+    .grid-top250-overlay {
+      position: absolute;
+      bottom: 7px;
+      left: 7px;
+      background: rgba(180, 83, 9, 0.92);
+      color: #fffbeb;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-variant-numeric: tabular-nums;
+      backdrop-filter: blur(4px);
+    }
+
     .dup-dot {
       display: inline-block;
       font-size: 10px;
@@ -1526,6 +1554,7 @@
         <option value="complete">Complete Series</option>
         <option value="incomplete">Incomplete Series</option>
         <option value="awards">Oscar / Emmy Winners</option>
+        <option value="top250">IMDb Top 250</option>
         <option value="duplicates">Has duplicates</option>
       </select>
 
@@ -1655,7 +1684,9 @@
       "Breaking Bad Universe": 2,
       "The Boys Universe": 2,
       "Outlander": 2
-    }
+    },
+    "top250MovieCount": 65,
+    "top250SeriesCount": 26
   },
   "movies": [
     {
@@ -1705,7 +1736,8 @@
       ],
       "awards": "Nominated for 3 Oscars. 16 wins & 12 nominations total",
       "released": "1957-04-10",
-      "poster": "https://images.metahub.space/poster/small/tt0050083/img"
+      "poster": "https://images.metahub.space/poster/small/tt0050083/img",
+      "top250Rank": 6
     },
     {
       "id": "tt0268978",
@@ -1756,7 +1788,8 @@
       ],
       "awards": "Won 4 Oscars. 37 wins & 69 nominations total",
       "released": "2002-01-04",
-      "poster": "https://images.metahub.space/poster/small/tt0268978/img"
+      "poster": "https://images.metahub.space/poster/small/tt0268978/img",
+      "top250Rank": 158
     },
     {
       "id": "tt32376165",
@@ -1805,7 +1838,8 @@
       ],
       "awards": "Nominated for 1 BAFTA Award. 4 wins & 20 nominations total",
       "released": "2025-10-24",
-      "poster": "https://images.metahub.space/poster/small/tt32376165/img"
+      "poster": "https://images.metahub.space/poster/small/tt32376165/img",
+      "top250Rank": null
     },
     {
       "id": "tt18412256",
@@ -1857,7 +1891,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 16 wins & 57 nominations total",
       "released": "2024-08-16",
-      "poster": "https://images.metahub.space/poster/small/tt18412256/img"
+      "poster": "https://images.metahub.space/poster/small/tt18412256/img",
+      "top250Rank": null
     },
     {
       "id": "tt1016150",
@@ -1909,7 +1944,8 @@
       ],
       "awards": "Won 4 Oscars. 59 wins & 89 nominations total",
       "released": "2022-10-28",
-      "poster": "https://images.metahub.space/poster/small/tt1016150/img"
+      "poster": "https://images.metahub.space/poster/small/tt1016150/img",
+      "top250Rank": null
     },
     {
       "id": "tt0169547",
@@ -1957,7 +1993,8 @@
       ],
       "awards": "Won 5 Oscars. 112 wins & 102 nominations total",
       "released": "1999-10-01",
-      "poster": "https://images.metahub.space/poster/small/tt0169547/img"
+      "poster": "https://images.metahub.space/poster/small/tt0169547/img",
+      "top250Rank": 87
     },
     {
       "id": "tt0144084",
@@ -2009,7 +2046,8 @@
       ],
       "awards": "7 wins & 11 nominations total",
       "released": "2000-04-14",
-      "poster": "https://images.metahub.space/poster/small/tt0144084/img"
+      "poster": "https://images.metahub.space/poster/small/tt0144084/img",
+      "top250Rank": null
     },
     {
       "id": "tt0211915",
@@ -2059,7 +2097,8 @@
       ],
       "awards": "Nominated for 5 Oscars. 60 wins & 74 nominations total",
       "released": "2002-02-08",
-      "poster": "https://images.metahub.space/poster/small/tt0211915/img"
+      "poster": "https://images.metahub.space/poster/small/tt0211915/img",
+      "top250Rank": 118
     },
     {
       "id": "tt2246565",
@@ -2112,7 +2151,8 @@
       ],
       "awards": "7 wins & 4 nominations total",
       "released": "2014-11-02",
-      "poster": "https://images.metahub.space/poster/small/tt2246565/img"
+      "poster": "https://images.metahub.space/poster/small/tt2246565/img",
+      "top250Rank": null
     },
     {
       "id": "tt17009710",
@@ -2163,7 +2203,8 @@
       ],
       "awards": "Won 1 Oscar. 132 wins & 192 nominations total",
       "released": "2024-03-22",
-      "poster": "https://images.metahub.space/poster/small/tt17009710/img"
+      "poster": "https://images.metahub.space/poster/small/tt17009710/img",
+      "top250Rank": null
     },
     {
       "id": "tt28607951",
@@ -2213,7 +2254,8 @@
       ],
       "awards": "Won 5 Oscars. 154 wins & 276 nominations total",
       "released": "2024-11-08",
-      "poster": "https://images.metahub.space/poster/small/tt28607951/img"
+      "poster": "https://images.metahub.space/poster/small/tt28607951/img",
+      "top250Rank": null
     },
     {
       "id": "tt26047818",
@@ -2263,7 +2305,8 @@
       ],
       "awards": "1 win & 5 nominations total",
       "released": "2023-12-22",
-      "poster": "https://images.metahub.space/poster/small/tt26047818/img"
+      "poster": "https://images.metahub.space/poster/small/tt26047818/img",
+      "top250Rank": null
     },
     {
       "id": "tt9663764",
@@ -2315,7 +2358,8 @@
       ],
       "awards": "1 win & 6 nominations total",
       "released": "2023-12-22",
-      "poster": "https://images.metahub.space/poster/small/tt9663764/img"
+      "poster": "https://images.metahub.space/poster/small/tt9663764/img",
+      "top250Rank": null
     },
     {
       "id": "tt30057084",
@@ -2365,7 +2409,8 @@
       ],
       "awards": "11 wins & 25 nominations total",
       "released": "2024-12-25",
-      "poster": "https://images.metahub.space/poster/small/tt30057084/img"
+      "poster": "https://images.metahub.space/poster/small/tt30057084/img",
+      "top250Rank": null
     },
     {
       "id": "tt26657236",
@@ -2416,7 +2461,8 @@
       ],
       "awards": "16 nominations total",
       "released": "2026-05-29",
-      "poster": "https://images.metahub.space/poster/small/tt26657236/img"
+      "poster": "https://images.metahub.space/poster/small/tt26657236/img",
+      "top250Rank": null
     },
     {
       "id": "tt0372784",
@@ -2466,7 +2512,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 15 wins & 79 nominations total",
       "released": "2005-06-15",
-      "poster": "https://images.metahub.space/poster/small/tt0372784/img"
+      "poster": "https://images.metahub.space/poster/small/tt0372784/img",
+      "top250Rank": 137
     },
     {
       "id": "tt2209418",
@@ -2519,7 +2566,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 20 wins & 65 nominations total",
       "released": "2013-06-14",
-      "poster": "https://images.metahub.space/poster/small/tt2209418/img"
+      "poster": "https://images.metahub.space/poster/small/tt2209418/img",
+      "top250Rank": null
     },
     {
       "id": "tt0112471",
@@ -2572,7 +2620,8 @@
       ],
       "awards": "2 wins & 7 nominations total",
       "released": "1995-01-27",
-      "poster": "https://images.metahub.space/poster/small/tt0112471/img"
+      "poster": "https://images.metahub.space/poster/small/tt0112471/img",
+      "top250Rank": 202
     },
     {
       "id": "tt0381681",
@@ -2625,7 +2674,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 10 wins & 32 nominations total",
       "released": "2004-07-30",
-      "poster": "https://images.metahub.space/poster/small/tt0381681/img"
+      "poster": "https://images.metahub.space/poster/small/tt0381681/img",
+      "top250Rank": 237
     },
     {
       "id": "tt30988739",
@@ -2675,7 +2725,8 @@
       ],
       "awards": "3 wins & 22 nominations total",
       "released": "2025-03-14",
-      "poster": "https://images.metahub.space/poster/small/tt30988739/img"
+      "poster": "https://images.metahub.space/poster/small/tt30988739/img",
+      "top250Rank": null
     },
     {
       "id": "tt0947798",
@@ -2726,7 +2777,8 @@
       ],
       "awards": "Won 1 Oscar. 98 wins & 279 nominations total",
       "released": "2010-12-17",
-      "poster": "https://images.metahub.space/poster/small/tt0947798/img"
+      "poster": "https://images.metahub.space/poster/small/tt0947798/img",
+      "top250Rank": null
     },
     {
       "id": "tt32536315",
@@ -2778,7 +2830,8 @@
       ],
       "awards": "Nominated for 2 Oscars. 17 wins & 74 nominations total",
       "released": "2025-10-24",
-      "poster": "https://images.metahub.space/poster/small/tt32536315/img"
+      "poster": "https://images.metahub.space/poster/small/tt32536315/img",
+      "top250Rank": null
     },
     {
       "id": "tt12300742",
@@ -2829,7 +2882,8 @@
       ],
       "awards": "Nominated for 4 Oscars. 12 wins & 150 nominations total",
       "released": "2025-10-31",
-      "poster": "https://images.metahub.space/poster/small/tt12300742/img"
+      "poster": "https://images.metahub.space/poster/small/tt12300742/img",
+      "top250Rank": null
     },
     {
       "id": "tt0264464",
@@ -2881,7 +2935,8 @@
       ],
       "awards": "Nominated for 2 Oscars. 16 wins & 46 nominations total",
       "released": "2002-12-25",
-      "poster": "https://images.metahub.space/poster/small/tt0264464/img"
+      "poster": "https://images.metahub.space/poster/small/tt0264464/img",
+      "top250Rank": 173
     },
     {
       "id": "tt0317248",
@@ -2932,7 +2987,8 @@
       ],
       "awards": "Nominated for 4 Oscars. 76 wins & 50 nominations total",
       "released": "2004-02-13",
-      "poster": "https://images.metahub.space/poster/small/tt0317248/img"
+      "poster": "https://images.metahub.space/poster/small/tt0317248/img",
+      "top250Rank": 26
     },
     {
       "id": "tt17279496",
@@ -2982,7 +3038,8 @@
       ],
       "awards": "10 wins & 62 nominations total",
       "released": "2024-04-12",
-      "poster": "https://images.metahub.space/poster/small/tt17279496/img"
+      "poster": "https://images.metahub.space/poster/small/tt17279496/img",
+      "top250Rank": null
     },
     {
       "id": "tt34890576",
@@ -3033,7 +3090,8 @@
       ],
       "awards": "1 nomination total",
       "released": "2026-10-23",
-      "poster": "https://images.metahub.space/poster/small/tt34890576/img"
+      "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+      "top250Rank": null
     },
     {
       "id": "tt32430579",
@@ -3084,7 +3142,8 @@
       ],
       "awards": "1 win & 1 nomination total",
       "released": "2026-02-13",
-      "poster": "https://images.metahub.space/poster/small/tt32430579/img"
+      "poster": "https://images.metahub.space/poster/small/tt32430579/img",
+      "top250Rank": null
     },
     {
       "id": "tt15181326",
@@ -3134,7 +3193,8 @@
       ],
       "awards": "3 wins & 3 nominations total",
       "released": "2026-01-16",
-      "poster": "https://images.metahub.space/poster/small/tt15181326/img"
+      "poster": "https://images.metahub.space/poster/small/tt15181326/img",
+      "top250Rank": null
     },
     {
       "id": "tt6263850",
@@ -3186,7 +3246,8 @@
       ],
       "awards": "31 wins & 71 nominations total",
       "released": "2024-07-26",
-      "poster": "https://images.metahub.space/poster/small/tt6263850/img"
+      "poster": "https://images.metahub.space/poster/small/tt6263850/img",
+      "top250Rank": null
     },
     {
       "id": "tt9362736",
@@ -3237,7 +3298,8 @@
       ],
       "awards": "Nominated for 1 BAFTA Award. 7 wins & 50 nominations total",
       "released": "2025-11-07",
-      "poster": "https://images.metahub.space/poster/small/tt9362736/img"
+      "poster": "https://images.metahub.space/poster/small/tt9362736/img",
+      "top250Rank": null
     },
     {
       "id": "tt15047880",
@@ -3288,7 +3350,8 @@
       ],
       "awards": "4 wins & 32 nominations total",
       "released": "2026-06-12",
-      "poster": "https://images.metahub.space/poster/small/tt15047880/img"
+      "poster": "https://images.metahub.space/poster/small/tt15047880/img",
+      "top250Rank": null
     },
     {
       "id": "tt1853728",
@@ -3337,7 +3400,8 @@
       ],
       "awards": "Won 2 Oscars. 58 wins & 158 nominations total",
       "released": "2012-12-25",
-      "poster": "https://images.metahub.space/poster/small/tt1853728/img"
+      "poster": "https://images.metahub.space/poster/small/tt1853728/img",
+      "top250Rank": 50
     },
     {
       "id": "tt11286314",
@@ -3388,7 +3452,8 @@
       ],
       "awards": "Nominated for 4 Oscars. 25 wins & 100 nominations total",
       "released": "2021-12-24",
-      "poster": "https://images.metahub.space/poster/small/tt11286314/img"
+      "poster": "https://images.metahub.space/poster/small/tt11286314/img",
+      "top250Rank": null
     },
     {
       "id": "tt0363163",
@@ -3442,7 +3507,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 22 wins & 34 nominations total",
       "released": "2005-04-08",
-      "poster": "https://images.metahub.space/poster/small/tt0363163/img"
+      "poster": "https://images.metahub.space/poster/small/tt0363163/img",
+      "top250Rank": 130
     },
     {
       "id": "tt31710990",
@@ -3489,7 +3555,8 @@
       ],
       "writer": [],
       "awards": "6 nominations total",
-      "poster": "https://images.metahub.space/poster/small/tt31710990/img"
+      "poster": "https://images.metahub.space/poster/small/tt31710990/img",
+      "top250Rank": null
     },
     {
       "id": "tt15239678",
@@ -3541,7 +3608,8 @@
       ],
       "awards": "Won 2 Oscars. 126 wins & 375 nominations total",
       "released": "2024-03-01",
-      "poster": "https://images.metahub.space/poster/small/tt15239678/img"
+      "poster": "https://images.metahub.space/poster/small/tt15239678/img",
+      "top250Rank": 60
     },
     {
       "id": "tt23149780",
@@ -3592,7 +3660,8 @@
       ],
       "awards": "1 nomination total",
       "released": "2025-08-22",
-      "poster": "https://images.metahub.space/poster/small/tt23149780/img"
+      "poster": "https://images.metahub.space/poster/small/tt23149780/img",
+      "top250Rank": null
     },
     {
       "id": "tt0338013",
@@ -3644,7 +3713,8 @@
       ],
       "awards": "Won 1 Oscar. 73 wins & 111 nominations total",
       "released": "2004-03-19",
-      "poster": "https://images.metahub.space/poster/small/tt0338013/img"
+      "poster": "https://images.metahub.space/poster/small/tt0338013/img",
+      "top250Rank": 100
     },
     {
       "id": "tt6710474",
@@ -3696,7 +3766,8 @@
       ],
       "awards": "Won 7 Oscars. 408 wins & 382 nominations total",
       "released": "2022-04-08",
-      "poster": "https://images.metahub.space/poster/small/tt6710474/img"
+      "poster": "https://images.metahub.space/poster/small/tt6710474/img",
+      "top250Rank": null
     },
     {
       "id": "tt0120663",
@@ -3748,7 +3819,8 @@
       ],
       "awards": "12 wins & 30 nominations total",
       "released": "1999-07-16",
-      "poster": "https://images.metahub.space/poster/small/tt0120663/img"
+      "poster": "https://images.metahub.space/poster/small/tt0120663/img",
+      "top250Rank": null
     },
     {
       "id": "tt16311594",
@@ -3798,7 +3870,8 @@
       ],
       "awards": "Won 1 Oscar. 34 wins & 134 nominations total",
       "released": "2025-06-27",
-      "poster": "https://images.metahub.space/poster/small/tt16311594/img"
+      "poster": "https://images.metahub.space/poster/small/tt16311594/img",
+      "top250Rank": null
     },
     {
       "id": "tt4465564",
@@ -3851,7 +3924,8 @@
       ],
       "awards": "3 wins & 13 nominations total",
       "released": "2017-02-10",
-      "poster": "https://images.metahub.space/poster/small/tt4465564/img"
+      "poster": "https://images.metahub.space/poster/small/tt4465564/img",
+      "top250Rank": null
     },
     {
       "id": "tt4477536",
@@ -3904,7 +3978,8 @@
       ],
       "awards": "6 wins & 10 nominations total",
       "released": "2018-02-09",
-      "poster": "https://images.metahub.space/poster/small/tt4477536/img"
+      "poster": "https://images.metahub.space/poster/small/tt4477536/img",
+      "top250Rank": null
     },
     {
       "id": "tt2322441",
@@ -3957,7 +4032,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 9 wins & 30 nominations total",
       "released": "2015-02-13",
-      "poster": "https://images.metahub.space/poster/small/tt2322441/img"
+      "poster": "https://images.metahub.space/poster/small/tt2322441/img",
+      "top250Rank": null
     },
     {
       "id": "tt0137523",
@@ -4010,7 +4086,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 12 wins & 38 nominations total",
       "released": "1999-10-15",
-      "poster": "https://images.metahub.space/poster/small/tt0137523/img"
+      "poster": "https://images.metahub.space/poster/small/tt0137523/img",
+      "top250Rank": 14
     },
     {
       "id": "tt35410859",
@@ -4059,7 +4136,8 @@
       ],
       "awards": "5 wins & 32 nominations total",
       "released": "2026-10-23",
-      "poster": "https://images.metahub.space/poster/small/tt35410859/img"
+      "poster": "https://images.metahub.space/poster/small/tt35410859/img",
+      "top250Rank": null
     },
     {
       "id": "tt0109830",
@@ -4109,7 +4187,8 @@
       ],
       "awards": "Won 6 Oscars. 51 wins & 74 nominations total",
       "released": "1994-07-06",
-      "poster": "https://images.metahub.space/poster/small/tt0109830/img"
+      "poster": "https://images.metahub.space/poster/small/tt0109830/img",
+      "top250Rank": 12
     },
     {
       "id": "tt1312221",
@@ -4160,7 +4239,8 @@
       ],
       "awards": "Won 3 Oscars. 93 wins & 285 nominations total",
       "released": "2025-11-07",
-      "poster": "https://images.metahub.space/poster/small/tt1312221/img"
+      "poster": "https://images.metahub.space/poster/small/tt1312221/img",
+      "top250Rank": null
     },
     {
       "id": "tt12037194",
@@ -4211,7 +4291,8 @@
       ],
       "awards": "29 wins & 129 nominations total",
       "released": "2024-05-24",
-      "poster": "https://images.metahub.space/poster/small/tt12037194/img"
+      "poster": "https://images.metahub.space/poster/small/tt12037194/img",
+      "top250Rank": null
     },
     {
       "id": "tt11564570",
@@ -4261,7 +4342,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 53 wins & 140 nominations total",
       "released": "2022-12-23",
-      "poster": "https://images.metahub.space/poster/small/tt11564570/img"
+      "poster": "https://images.metahub.space/poster/small/tt11564570/img",
+      "top250Rank": null
     },
     {
       "id": "tt2267998",
@@ -4311,7 +4393,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 65 wins & 192 nominations total",
       "released": "2014-10-03",
-      "poster": "https://images.metahub.space/poster/small/tt2267998/img"
+      "poster": "https://images.metahub.space/poster/small/tt2267998/img",
+      "top250Rank": 205
     },
     {
       "id": "tt1341338",
@@ -4361,7 +4444,8 @@
       ],
       "awards": "2 wins & 3 nominations total",
       "released": "2026-02-13",
-      "poster": "https://images.metahub.space/poster/small/tt1341338/img"
+      "poster": "https://images.metahub.space/poster/small/tt1341338/img",
+      "top250Rank": null
     },
     {
       "id": "tt0119217",
@@ -4411,7 +4495,8 @@
       ],
       "awards": "Won 2 Oscars. 25 wins & 61 nominations total",
       "released": "1998-01-09",
-      "poster": "https://images.metahub.space/poster/small/tt0119217/img"
+      "poster": "https://images.metahub.space/poster/small/tt0119217/img",
+      "top250Rank": 73
     },
     {
       "id": "tt0099685",
@@ -4464,7 +4549,8 @@
       ],
       "awards": "Won 1 Oscar. 44 wins & 38 nominations total",
       "released": "1990-09-21",
-      "poster": "https://images.metahub.space/poster/small/tt0099685/img"
+      "poster": "https://images.metahub.space/poster/small/tt0099685/img",
+      "top250Rank": 18
     },
     {
       "id": "tt0095327",
@@ -4515,7 +4601,8 @@
       ],
       "awards": "3 wins & 1 nomination total",
       "released": "1989-07-26",
-      "poster": "https://images.metahub.space/poster/small/tt0095327/img"
+      "poster": "https://images.metahub.space/poster/small/tt0095327/img",
+      "top250Rank": 36
     },
     {
       "id": "tt14905854",
@@ -4566,7 +4653,8 @@
       ],
       "awards": "Won 1 Oscar. 99 wins & 328 nominations total",
       "released": "2025-12-05",
-      "poster": "https://images.metahub.space/poster/small/tt14905854/img"
+      "poster": "https://images.metahub.space/poster/small/tt14905854/img",
+      "top250Rank": null
     },
     {
       "id": "tt0295297",
@@ -4619,7 +4707,8 @@
       ],
       "awards": "Won 1 BAFTA Award. 14 wins & 50 nominations total",
       "released": "2002-11-15",
-      "poster": "https://images.metahub.space/poster/small/tt0295297/img"
+      "poster": "https://images.metahub.space/poster/small/tt0295297/img",
+      "top250Rank": null
     },
     {
       "id": "tt0926084",
@@ -4670,7 +4759,8 @@
       ],
       "awards": "Nominated for 2 Oscars. 16 wins & 55 nominations total",
       "released": "2010-11-19",
-      "poster": "https://images.metahub.space/poster/small/tt0926084/img"
+      "poster": "https://images.metahub.space/poster/small/tt0926084/img",
+      "top250Rank": null
     },
     {
       "id": "tt1201607",
@@ -4721,7 +4811,8 @@
       ],
       "awards": "Nominated for 3 Oscars. 50 wins & 96 nominations total",
       "released": "2011-07-15",
-      "poster": "https://images.metahub.space/poster/small/tt1201607/img"
+      "poster": "https://images.metahub.space/poster/small/tt1201607/img",
+      "top250Rank": 177
     },
     {
       "id": "tt0330373",
@@ -4772,7 +4863,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 13 wins & 48 nominations total",
       "released": "2005-11-18",
-      "poster": "https://images.metahub.space/poster/small/tt0330373/img"
+      "poster": "https://images.metahub.space/poster/small/tt0330373/img",
+      "top250Rank": null
     },
     {
       "id": "tt0417741",
@@ -4823,7 +4915,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 9 wins & 39 nominations total",
       "released": "2009-07-15",
-      "poster": "https://images.metahub.space/poster/small/tt0417741/img"
+      "poster": "https://images.metahub.space/poster/small/tt0417741/img",
+      "top250Rank": null
     },
     {
       "id": "tt0373889",
@@ -4874,7 +4967,8 @@
       ],
       "awards": "Nominated for 2 BAFTA Awards. 17 wins & 50 nominations total",
       "released": "2007-07-11",
-      "poster": "https://images.metahub.space/poster/small/tt0373889/img"
+      "poster": "https://images.metahub.space/poster/small/tt0373889/img",
+      "top250Rank": null
     },
     {
       "id": "tt0304141",
@@ -4927,7 +5021,8 @@
       ],
       "awards": "Nominated for 2 Oscars. 17 wins & 56 nominations total",
       "released": "2004-06-04",
-      "poster": "https://images.metahub.space/poster/small/tt0304141/img"
+      "poster": "https://images.metahub.space/poster/small/tt0304141/img",
+      "top250Rank": null
     },
     {
       "id": "tt0241527",
@@ -4980,7 +5075,8 @@
       ],
       "awards": "Nominated for 3 Oscars. 20 wins & 75 nominations total",
       "released": "2001-11-16",
-      "poster": "https://images.metahub.space/poster/small/tt0241527/img"
+      "poster": "https://images.metahub.space/poster/small/tt0241527/img",
+      "top250Rank": null
     },
     {
       "id": "tt7526136",
@@ -5030,7 +5126,8 @@
       ],
       "awards": "1 nomination total",
       "released": "2026-09-25",
-      "poster": "https://images.metahub.space/poster/small/tt7526136/img"
+      "poster": "https://images.metahub.space/poster/small/tt7526136/img",
+      "top250Rank": null
     },
     {
       "id": "tt20215968",
@@ -5082,7 +5179,8 @@
       ],
       "awards": "6 wins & 19 nominations total",
       "released": "2024-06-07",
-      "poster": "https://images.metahub.space/poster/small/tt20215968/img"
+      "poster": "https://images.metahub.space/poster/small/tt20215968/img",
+      "top250Rank": null
     },
     {
       "id": "tt26443616",
@@ -5134,7 +5232,8 @@
       ],
       "awards": "1 nomination total",
       "released": "2026-03-06",
-      "poster": "https://images.metahub.space/poster/small/tt26443616/img"
+      "poster": "https://images.metahub.space/poster/small/tt26443616/img",
+      "top250Rank": null
     },
     {
       "id": "tt11995650",
@@ -5182,7 +5281,8 @@
         "Peter Gamble"
       ],
       "released": "2026-11-20",
-      "poster": "https://images.metahub.space/poster/small/tt11995650/img"
+      "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+      "top250Rank": null
     },
     {
       "id": "tt31514146",
@@ -5231,7 +5331,8 @@
       ],
       "awards": "Won 2 BAFTA Awards. 6 wins & 34 nominations total",
       "released": "2026-04-24",
-      "poster": "https://images.metahub.space/poster/small/tt31514146/img"
+      "poster": "https://images.metahub.space/poster/small/tt31514146/img",
+      "top250Rank": 114
     },
     {
       "id": "tt1333644",
@@ -5282,7 +5383,8 @@
         "Nick Tosches"
       ],
       "released": "2025-12-11",
-      "poster": "https://images.metahub.space/poster/small/tt1333644/img"
+      "poster": "https://images.metahub.space/poster/small/tt1333644/img",
+      "top250Rank": null
     },
     {
       "id": "tt0107207",
@@ -5334,7 +5436,8 @@
       ],
       "awards": "Nominated for 7 Oscars. 7 wins & 41 nominations total",
       "released": "1994-02-25",
-      "poster": "https://images.metahub.space/poster/small/tt0107207/img"
+      "poster": "https://images.metahub.space/poster/small/tt0107207/img",
+      "top250Rank": 208
     },
     {
       "id": "tt1375666",
@@ -5384,7 +5487,8 @@
       ],
       "awards": "Won 4 Oscars. 160 wins & 220 nominations total",
       "released": "2010-07-16",
-      "poster": "https://images.metahub.space/poster/small/tt1375666/img"
+      "poster": "https://images.metahub.space/poster/small/tt1375666/img",
+      "top250Rank": 13
     },
     {
       "id": "tt0278504",
@@ -5436,7 +5540,8 @@
       ],
       "awards": "1 win & 11 nominations total",
       "released": "2002-05-24",
-      "poster": "https://images.metahub.space/poster/small/tt0278504/img"
+      "poster": "https://images.metahub.space/poster/small/tt0278504/img",
+      "top250Rank": null
     },
     {
       "id": "tt0816692",
@@ -5488,7 +5593,8 @@
       ],
       "awards": "Won 1 Oscar. 45 wins & 148 nominations total",
       "released": "2014-11-07",
-      "poster": "https://images.metahub.space/poster/small/tt0816692/img"
+      "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+      "top250Rank": 17
     },
     {
       "id": "tt6019206",
@@ -5539,7 +5645,8 @@
       ],
       "awards": ". See the Top 250 movies as rated by IMDb users",
       "released": "2025-12-05",
-      "poster": "https://images.metahub.space/poster/small/tt6019206/img"
+      "poster": "https://images.metahub.space/poster/small/tt6019206/img",
+      "top250Rank": 34
     },
     {
       "id": "tt5537002",
@@ -5591,7 +5698,8 @@
       ],
       "awards": "Nominated for 10 Oscars. 142 wins & 427 nominations total",
       "released": "2023-10-20",
-      "poster": "https://images.metahub.space/poster/small/tt5537002/img"
+      "poster": "https://images.metahub.space/poster/small/tt5537002/img",
+      "top250Rank": null
     },
     {
       "id": "tt8946378",
@@ -5641,7 +5749,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 52 wins & 114 nominations total",
       "released": "2019-11-27",
-      "poster": "https://images.metahub.space/poster/small/tt8946378/img"
+      "poster": "https://images.metahub.space/poster/small/tt8946378/img",
+      "top250Rank": null
     },
     {
       "id": "tt35511966",
@@ -5694,7 +5803,8 @@
       ],
       "awards": "4 wins & 6 nominations total",
       "released": "2026-12-02",
-      "poster": "https://images.metahub.space/poster/small/tt35511966/img"
+      "poster": "https://images.metahub.space/poster/small/tt35511966/img",
+      "top250Rank": null
     },
     {
       "id": "tt32204858",
@@ -5743,7 +5853,8 @@
       ],
       "awards": "9 wins & 8 nominations total",
       "released": "2025-02-27",
-      "poster": "https://images.metahub.space/poster/small/tt32204858/img"
+      "poster": "https://images.metahub.space/poster/small/tt32204858/img",
+      "top250Rank": null
     },
     {
       "id": "tt19653180",
@@ -5792,7 +5903,8 @@
       ],
       "awards": "4 wins & 5 nominations total",
       "released": "2022-08-24",
-      "poster": "https://images.metahub.space/poster/small/tt19653180/img"
+      "poster": "https://images.metahub.space/poster/small/tt19653180/img",
+      "top250Rank": null
     },
     {
       "id": "tt0118799",
@@ -5843,7 +5955,8 @@
       ],
       "awards": "Won 3 Oscars. 72 wins & 52 nominations total",
       "released": "1997-12-20",
-      "poster": "https://images.metahub.space/poster/small/tt0118799/img"
+      "poster": "https://images.metahub.space/poster/small/tt0118799/img",
+      "top250Rank": 27
     },
     {
       "id": "tt0110413",
@@ -5896,7 +6009,8 @@
       ],
       "awards": "5 wins & 16 nominations total",
       "released": "1994-11-18",
-      "poster": "https://images.metahub.space/poster/small/tt0110413/img"
+      "poster": "https://images.metahub.space/poster/small/tt0110413/img",
+      "top250Rank": 46
     },
     {
       "id": "tt32916440",
@@ -5947,7 +6061,8 @@
       ],
       "awards": "Nominated for 9 Oscars. 44 wins & 302 nominations total",
       "released": "2025-12-25",
-      "poster": "https://images.metahub.space/poster/small/tt32916440/img"
+      "poster": "https://images.metahub.space/poster/small/tt32916440/img",
+      "top250Rank": null
     },
     {
       "id": "tt13651794",
@@ -5997,7 +6112,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 44 wins & 185 nominations total",
       "released": "2023-12-01",
-      "poster": "https://images.metahub.space/poster/small/tt13651794/img"
+      "poster": "https://images.metahub.space/poster/small/tt13651794/img",
+      "top250Rank": null
     },
     {
       "id": "tt28014327",
@@ -6048,7 +6164,8 @@
         "Jonathan Goldstein"
       ],
       "released": "2026-09-04",
-      "poster": "https://images.metahub.space/poster/small/tt28014327/img"
+      "poster": "https://images.metahub.space/poster/small/tt28014327/img",
+      "top250Rank": null
     },
     {
       "id": "tt11378946",
@@ -6098,7 +6215,8 @@
       ],
       "awards": "16 wins & 22 nominations total",
       "released": "2026-04-24",
-      "poster": "https://images.metahub.space/poster/small/tt11378946/img"
+      "poster": "https://images.metahub.space/poster/small/tt11378946/img",
+      "top250Rank": null
     },
     {
       "id": "tt0405159",
@@ -6148,7 +6266,8 @@
       ],
       "awards": "Won 4 Oscars. 68 wins & 86 nominations total",
       "released": "2005-01-28",
-      "poster": "https://images.metahub.space/poster/small/tt0405159/img"
+      "poster": "https://images.metahub.space/poster/small/tt0405159/img",
+      "top250Rank": 191
     },
     {
       "id": "tt9603208",
@@ -6202,7 +6321,8 @@
       ],
       "awards": "40 wins & 44 nominations total",
       "released": "2025-05-23",
-      "poster": "https://images.metahub.space/poster/small/tt9603208/img"
+      "poster": "https://images.metahub.space/poster/small/tt9603208/img",
+      "top250Rank": null
     },
     {
       "id": "tt0485947",
@@ -6254,7 +6374,8 @@
       ],
       "awards": "17 wins & 7 nominations total",
       "released": "2013-09-26",
-      "poster": "https://images.metahub.space/poster/small/tt0485947/img"
+      "poster": "https://images.metahub.space/poster/small/tt0485947/img",
+      "top250Rank": null
     },
     {
       "id": "tt15671028",
@@ -6304,7 +6425,8 @@
       ],
       "awards": "1 win & 10 nominations total",
       "released": "2023-06-23",
-      "poster": "https://images.metahub.space/poster/small/tt15671028/img"
+      "poster": "https://images.metahub.space/poster/small/tt15671028/img",
+      "top250Rank": null
     },
     {
       "id": "tt1527793",
@@ -6356,7 +6478,8 @@
       ],
       "awards": "23 wins & 109 nominations total",
       "released": "2026-01-16",
-      "poster": "https://images.metahub.space/poster/small/tt1527793/img"
+      "poster": "https://images.metahub.space/poster/small/tt1527793/img",
+      "top250Rank": null
     },
     {
       "id": "tt29567915",
@@ -6407,7 +6530,8 @@
       ],
       "awards": "4 wins & 20 nominations total",
       "released": "2025-11-07",
-      "poster": "https://images.metahub.space/poster/small/tt29567915/img"
+      "poster": "https://images.metahub.space/poster/small/tt29567915/img",
+      "top250Rank": null
     },
     {
       "id": "tt37287335",
@@ -6456,7 +6580,8 @@
       ],
       "awards": "10 wins & 13 nominations total",
       "released": "2026-05-15",
-      "poster": "https://images.metahub.space/poster/small/tt37287335/img"
+      "poster": "https://images.metahub.space/poster/small/tt37287335/img",
+      "top250Rank": null
     },
     {
       "id": "tt30144839",
@@ -6506,7 +6631,8 @@
       ],
       "awards": "Won 6 Oscars. 292 wins & 510 nominations total",
       "released": "2025-09-26",
-      "poster": "https://images.metahub.space/poster/small/tt30144839/img"
+      "poster": "https://images.metahub.space/poster/small/tt30144839/img",
+      "top250Rank": null
     },
     {
       "id": "tt0073486",
@@ -6556,7 +6682,8 @@
       ],
       "awards": "Won 5 Oscars. 38 wins & 15 nominations total",
       "released": "1975-11-21",
-      "poster": "https://images.metahub.space/poster/small/tt0073486/img"
+      "poster": "https://images.metahub.space/poster/small/tt0073486/img",
+      "top250Rank": 19
     },
     {
       "id": "tt15398776",
@@ -6608,7 +6735,8 @@
       ],
       "awards": "Won 7 Oscars. 370 wins & 378 nominations total",
       "released": "2023-07-21",
-      "poster": "https://images.metahub.space/poster/small/tt15398776/img"
+      "poster": "https://images.metahub.space/poster/small/tt15398776/img",
+      "top250Rank": 138
     },
     {
       "id": "tt36589928",
@@ -6659,7 +6787,8 @@
       ],
       "awards": "2 nominations total",
       "released": "2026-06-01",
-      "poster": "https://images.metahub.space/poster/small/tt36589928/img"
+      "poster": "https://images.metahub.space/poster/small/tt36589928/img",
+      "top250Rank": null
     },
     {
       "id": "tt34385689",
@@ -6709,7 +6838,8 @@
       ],
       "awards": "1 win & 3 nominations total",
       "released": "2026-11-20",
-      "poster": "https://images.metahub.space/poster/small/tt34385689/img"
+      "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+      "top250Rank": null
     },
     {
       "id": "tt6751668",
@@ -6759,7 +6889,8 @@
       ],
       "awards": "Won 4 Oscars. 309 wins & 261 nominations total",
       "released": "2019-11-08",
-      "poster": "https://images.metahub.space/poster/small/tt6751668/img"
+      "poster": "https://images.metahub.space/poster/small/tt6751668/img",
+      "top250Rank": 35
     },
     {
       "id": "tt15574124",
@@ -6809,7 +6940,8 @@
       ],
       "awards": "1 win & 5 nominations total",
       "released": "2026-03-20",
-      "poster": "https://images.metahub.space/poster/small/tt15574124/img"
+      "poster": "https://images.metahub.space/poster/small/tt15574124/img",
+      "top250Rank": null
     },
     {
       "id": "tt14230458",
@@ -6860,7 +6992,8 @@
       ],
       "awards": "Won 4 Oscars. 121 wins & 427 nominations total",
       "released": "2023-12-22",
-      "poster": "https://images.metahub.space/poster/small/tt14230458/img"
+      "poster": "https://images.metahub.space/poster/small/tt14230458/img",
+      "top250Rank": null
     },
     {
       "id": "tt37803364",
@@ -6910,7 +7043,8 @@
       ],
       "awards": "2 nominations total",
       "released": "2026-11-06",
-      "poster": "https://images.metahub.space/poster/small/tt37803364/img"
+      "poster": "https://images.metahub.space/poster/small/tt37803364/img",
+      "top250Rank": null
     },
     {
       "id": "tt31227572",
@@ -6962,7 +7096,8 @@
       ],
       "awards": "5 wins & 27 nominations total",
       "released": "2025-11-07",
-      "poster": "https://images.metahub.space/poster/small/tt31227572/img"
+      "poster": "https://images.metahub.space/poster/small/tt31227572/img",
+      "top250Rank": null
     },
     {
       "id": "tt12042730",
@@ -7016,7 +7151,8 @@
       ],
       "awards": "26 wins & 141 nominations total",
       "released": "2026-03-20",
-      "poster": "https://images.metahub.space/poster/small/tt12042730/img"
+      "poster": "https://images.metahub.space/poster/small/tt12042730/img",
+      "top250Rank": 163
     },
     {
       "id": "tt0110912",
@@ -7069,7 +7205,8 @@
       ],
       "awards": "Won 1 Oscar. 69 wins & 73 nominations total",
       "released": "1994-10-14",
-      "poster": "https://images.metahub.space/poster/small/tt0110912/img"
+      "poster": "https://images.metahub.space/poster/small/tt0110912/img",
+      "top250Rank": 9
     },
     {
       "id": "tt0095953",
@@ -7120,7 +7257,8 @@
       ],
       "awards": "Won 4 Oscars. 27 wins & 27 nominations total",
       "released": "1988-12-16",
-      "poster": "https://images.metahub.space/poster/small/tt0095953/img"
+      "poster": "https://images.metahub.space/poster/small/tt0095953/img",
+      "top250Rank": null
     },
     {
       "id": "tt35538033",
@@ -7170,7 +7308,8 @@
         "Shay Hatten"
       ],
       "released": "2026-09-18",
-      "poster": "https://images.metahub.space/poster/small/tt35538033/img"
+      "poster": "https://images.metahub.space/poster/small/tt35538033/img",
+      "top250Rank": null
     },
     {
       "id": "tt17351924",
@@ -7219,7 +7358,8 @@
       ],
       "awards": "Nominated for 5 BAFTA Awards. 18 wins & 110 nominations total",
       "released": "2023-12-22",
-      "poster": "https://images.metahub.space/poster/small/tt17351924/img"
+      "poster": "https://images.metahub.space/poster/small/tt17351924/img",
+      "top250Rank": null
     },
     {
       "id": "tt0120815",
@@ -7268,7 +7408,8 @@
       ],
       "awards": "Won 5 Oscars. 79 wins & 75 nominations total",
       "released": "1998-07-24",
-      "poster": "https://images.metahub.space/poster/small/tt0120815/img"
+      "poster": "https://images.metahub.space/poster/small/tt0120815/img",
+      "top250Rank": 23
     },
     {
       "id": "tt0086250",
@@ -7321,7 +7462,8 @@
       ],
       "awards": "1 win & 9 nominations total",
       "released": "1983-12-09",
-      "poster": "https://images.metahub.space/poster/small/tt0086250/img"
+      "poster": "https://images.metahub.space/poster/small/tt0086250/img",
+      "top250Rank": 104
     },
     {
       "id": "tt0108052",
@@ -7372,7 +7514,8 @@
       ],
       "awards": "Won 7 Oscars. 91 wins & 49 nominations total",
       "released": "1994-02-04",
-      "poster": "https://images.metahub.space/poster/small/tt0108052/img"
+      "poster": "https://images.metahub.space/poster/small/tt0108052/img",
+      "top250Rank": 7
     },
     {
       "id": "tt8036976",
@@ -7423,7 +7566,8 @@
       ],
       "awards": "8 nominations total",
       "released": "2026-01-30",
-      "poster": "https://images.metahub.space/poster/small/tt8036976/img"
+      "poster": "https://images.metahub.space/poster/small/tt8036976/img",
+      "top250Rank": null
     },
     {
       "id": "tt27714581",
@@ -7472,7 +7616,8 @@
       ],
       "awards": "Won 1 Oscar. 84 wins & 314 nominations total",
       "released": "2025-08-20",
-      "poster": "https://images.metahub.space/poster/small/tt27714581/img"
+      "poster": "https://images.metahub.space/poster/small/tt27714581/img",
+      "top250Rank": null
     },
     {
       "id": "tt0114369",
@@ -7522,7 +7667,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 29 wins & 44 nominations total",
       "released": "1995-09-22",
-      "poster": "https://images.metahub.space/poster/small/tt0114369/img"
+      "poster": "https://images.metahub.space/poster/small/tt0114369/img",
+      "top250Rank": 20
     },
     {
       "id": "tt1130884",
@@ -7574,7 +7720,8 @@
       ],
       "awards": "11 wins & 66 nominations total",
       "released": "2010-02-19",
-      "poster": "https://images.metahub.space/poster/small/tt1130884/img"
+      "poster": "https://images.metahub.space/poster/small/tt1130884/img",
+      "top250Rank": 125
     },
     {
       "id": "tt27196021",
@@ -7623,7 +7770,8 @@
       ],
       "awards": "4 wins & 12 nominations total",
       "released": "2024-11-08",
-      "poster": "https://images.metahub.space/poster/small/tt27196021/img"
+      "poster": "https://images.metahub.space/poster/small/tt27196021/img",
+      "top250Rank": null
     },
     {
       "id": "tt22084616",
@@ -7674,7 +7822,8 @@
       ],
       "awards": "1 nomination total",
       "released": "2026-07-31",
-      "poster": "https://images.metahub.space/poster/small/tt22084616/img"
+      "poster": "https://images.metahub.space/poster/small/tt22084616/img",
+      "top250Rank": null
     },
     {
       "id": "tt10872600",
@@ -7726,7 +7875,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 36 wins & 72 nominations total",
       "released": "2021-12-17",
-      "poster": "https://images.metahub.space/poster/small/tt10872600/img"
+      "poster": "https://images.metahub.space/poster/small/tt10872600/img",
+      "top250Rank": 209
     },
     {
       "id": "tt0245429",
@@ -7776,7 +7926,8 @@
       ],
       "awards": "Won 1 Oscar. 58 wins & 31 nominations total",
       "released": "2003-03-28",
-      "poster": "https://images.metahub.space/poster/small/tt0245429/img"
+      "poster": "https://images.metahub.space/poster/small/tt0245429/img",
+      "top250Rank": 32
     },
     {
       "id": "tt33247023",
@@ -7826,7 +7977,8 @@
       ],
       "awards": "1 win & 11 nominations total",
       "released": "2025-09-05",
-      "poster": "https://images.metahub.space/poster/small/tt33247023/img"
+      "poster": "https://images.metahub.space/poster/small/tt33247023/img",
+      "top250Rank": null
     },
     {
       "id": "tt31723358",
@@ -7877,7 +8029,8 @@
         "Marina Martín Laguna"
       ],
       "released": "2025-09-30",
-      "poster": "https://images.metahub.space/poster/small/tt31723358/img"
+      "poster": "https://images.metahub.space/poster/small/tt31723358/img",
+      "top250Rank": null
     },
     {
       "id": "tt35520315",
@@ -7925,7 +8078,8 @@
       ],
       "awards": "1 win total",
       "released": "2025-11-21",
-      "poster": "https://images.metahub.space/poster/small/tt35520315/img"
+      "poster": "https://images.metahub.space/poster/small/tt35520315/img",
+      "top250Rank": null
     },
     {
       "id": "tt8999762",
@@ -7974,7 +8128,8 @@
       ],
       "awards": "Won 3 Oscars. 140 wins & 362 nominations total",
       "released": "2025-01-24",
-      "poster": "https://images.metahub.space/poster/small/tt8999762/img"
+      "poster": "https://images.metahub.space/poster/small/tt8999762/img",
+      "top250Rank": null
     },
     {
       "id": "tt0468569",
@@ -8025,7 +8180,8 @@
       ],
       "awards": "Won 2 Oscars. 164 wins & 165 nominations total",
       "released": "2008-07-18",
-      "poster": "https://images.metahub.space/poster/small/tt0468569/img"
+      "poster": "https://images.metahub.space/poster/small/tt0468569/img",
+      "top250Rank": 3
     },
     {
       "id": "tt1345836",
@@ -8076,7 +8232,8 @@
       ],
       "awards": "Nominated for 1 BAFTA Award. 45 wins & 104 nominations total",
       "released": "2012-07-20",
-      "poster": "https://images.metahub.space/poster/small/tt1345836/img"
+      "poster": "https://images.metahub.space/poster/small/tt1345836/img",
+      "top250Rank": 77
     },
     {
       "id": "tt0407887",
@@ -8128,7 +8285,8 @@
       ],
       "awards": "Won 4 Oscars. 100 wins & 141 nominations total",
       "released": "2006-10-06",
-      "poster": "https://images.metahub.space/poster/small/tt0407887/img"
+      "poster": "https://images.metahub.space/poster/small/tt0407887/img",
+      "top250Rank": 40
     },
     {
       "id": "tt33071426",
@@ -8178,7 +8336,8 @@
       ],
       "awards": "8 nominations total",
       "released": "2026-04-03",
-      "poster": "https://images.metahub.space/poster/small/tt33071426/img"
+      "poster": "https://images.metahub.space/poster/small/tt33071426/img",
+      "top250Rank": null
     },
     {
       "id": "tt27165187",
@@ -8227,7 +8386,8 @@
         "David Robert Mitchell"
       ],
       "released": "2026-08-14",
-      "poster": "https://images.metahub.space/poster/small/tt27165187/img"
+      "poster": "https://images.metahub.space/poster/small/tt27165187/img",
+      "top250Rank": null
     },
     {
       "id": "tt0070047",
@@ -8275,7 +8435,8 @@
       ],
       "awards": "Won 2 Oscars. 18 wins & 21 nominations total",
       "released": "1973-12-26",
-      "poster": "https://images.metahub.space/poster/small/tt0070047/img"
+      "poster": "https://images.metahub.space/poster/small/tt0070047/img",
+      "top250Rank": 238
     },
     {
       "id": "tt1684562",
@@ -8326,7 +8487,8 @@
       ],
       "awards": "25 wins & 48 nominations total",
       "released": "2024-05-03",
-      "poster": "https://images.metahub.space/poster/small/tt1684562/img"
+      "poster": "https://images.metahub.space/poster/small/tt1684562/img",
+      "top250Rank": null
     },
     {
       "id": "tt10272386",
@@ -8376,7 +8538,8 @@
       ],
       "awards": "Won 2 Oscars. 39 wins & 171 nominations total",
       "released": "2021-02-26",
-      "poster": "https://images.metahub.space/poster/small/tt10272386/img"
+      "poster": "https://images.metahub.space/poster/small/tt10272386/img",
+      "top250Rank": 145
     },
     {
       "id": "tt0119174",
@@ -8427,7 +8590,8 @@
       ],
       "awards": "1 nomination total",
       "released": "1997-09-12",
-      "poster": "https://images.metahub.space/poster/small/tt0119174/img"
+      "poster": "https://images.metahub.space/poster/small/tt0119174/img",
+      "top250Rank": null
     },
     {
       "id": "tt0068646",
@@ -8479,7 +8643,8 @@
       ],
       "awards": "Won 3 Oscars. 31 wins & 31 nominations total",
       "released": "1972-03-24",
-      "poster": "https://images.metahub.space/poster/small/tt0068646/img"
+      "poster": "https://images.metahub.space/poster/small/tt0068646/img",
+      "top250Rank": 2
     },
     {
       "id": "tt0071562",
@@ -8531,7 +8696,8 @@
       ],
       "awards": "Won 6 Oscars. 17 wins & 21 nominations total",
       "released": "1974-12-18",
-      "poster": "https://images.metahub.space/poster/small/tt0071562/img"
+      "poster": "https://images.metahub.space/poster/small/tt0071562/img",
+      "top250Rank": 4
     },
     {
       "id": "tt0060196",
@@ -8586,7 +8752,8 @@
       ],
       "awards": "2 wins & 5 nominations total",
       "released": "1967-12-29",
-      "poster": "https://images.metahub.space/poster/small/tt0060196/img"
+      "poster": "https://images.metahub.space/poster/small/tt0060196/img",
+      "top250Rank": 11
     },
     {
       "id": "tt1343092",
@@ -8637,7 +8804,8 @@
       ],
       "awards": "Won 2 Oscars. 51 wins & 86 nominations total",
       "released": "2013-05-10",
-      "poster": "https://images.metahub.space/poster/small/tt1343092/img"
+      "poster": "https://images.metahub.space/poster/small/tt1343092/img",
+      "top250Rank": null
     },
     {
       "id": "tt0120689",
@@ -8688,7 +8856,8 @@
       ],
       "awards": "Nominated for 4 Oscars. 15 wins & 37 nominations total",
       "released": "1999-12-10",
-      "poster": "https://images.metahub.space/poster/small/tt0120689/img"
+      "poster": "https://images.metahub.space/poster/small/tt0120689/img",
+      "top250Rank": 25
     },
     {
       "id": "tt14849194",
@@ -8737,7 +8906,8 @@
       ],
       "awards": "Won 1 Oscar. 137 wins & 211 nominations total",
       "released": "2023-11-10",
-      "poster": "https://images.metahub.space/poster/small/tt14849194/img"
+      "poster": "https://images.metahub.space/poster/small/tt14849194/img",
+      "top250Rank": null
     },
     {
       "id": "tt27543632",
@@ -8788,7 +8958,8 @@
       ],
       "awards": "1 win & 11 nominations total",
       "released": "2025-12-19",
-      "poster": "https://images.metahub.space/poster/small/tt27543632/img"
+      "poster": "https://images.metahub.space/poster/small/tt27543632/img",
+      "top250Rank": null
     },
     {
       "id": "tt14173636",
@@ -8842,7 +9013,8 @@
       ],
       "awards": "2 wins & 8 nominations total",
       "released": "2026-07-10",
-      "poster": "https://images.metahub.space/poster/small/tt14173636/img"
+      "poster": "https://images.metahub.space/poster/small/tt14173636/img",
+      "top250Rank": null
     },
     {
       "id": "tt10374610",
@@ -8892,7 +9064,8 @@
       ],
       "awards": "5 wins & 20 nominations total",
       "released": "2025-09-12",
-      "poster": "https://images.metahub.space/poster/small/tt10374610/img"
+      "poster": "https://images.metahub.space/poster/small/tt10374610/img",
+      "top250Rank": null
     },
     {
       "id": "tt0120737",
@@ -8946,7 +9119,8 @@
       ],
       "awards": "Won 4 Oscars. 126 wins & 127 nominations total",
       "released": "2001-12-19",
-      "poster": "https://images.metahub.space/poster/small/tt0120737/img"
+      "poster": "https://images.metahub.space/poster/small/tt0120737/img",
+      "top250Rank": 8
     },
     {
       "id": "tt0167260",
@@ -9000,7 +9174,8 @@
       ],
       "awards": "Won 11 Oscars. 215 wins & 124 nominations total",
       "released": "2003-12-17",
-      "poster": "https://images.metahub.space/poster/small/tt0167260/img"
+      "poster": "https://images.metahub.space/poster/small/tt0167260/img",
+      "top250Rank": 5
     },
     {
       "id": "tt0167261",
@@ -9054,7 +9229,8 @@
       ],
       "awards": "Won 2 Oscars. 132 wins & 139 nominations total",
       "released": "2002-12-18",
-      "poster": "https://images.metahub.space/poster/small/tt0167261/img"
+      "poster": "https://images.metahub.space/poster/small/tt0167261/img",
+      "top250Rank": 10
     },
     {
       "id": "tt0133093",
@@ -9107,7 +9283,8 @@
       ],
       "awards": "Won 4 Oscars. 42 wins & 52 nominations total",
       "released": "1999-03-31",
-      "poster": "https://images.metahub.space/poster/small/tt0133093/img"
+      "poster": "https://images.metahub.space/poster/small/tt0133093/img",
+      "top250Rank": 16
     },
     {
       "id": "tt9764362",
@@ -9158,7 +9335,8 @@
       ],
       "awards": "2 wins & 68 nominations total",
       "released": "2022-11-18",
-      "poster": "https://images.metahub.space/poster/small/tt9764362/img"
+      "poster": "https://images.metahub.space/poster/small/tt9764362/img",
+      "top250Rank": null
     },
     {
       "id": "tt33764258",
@@ -9211,7 +9389,8 @@
       ],
       "awards": "4 wins total",
       "released": "2026-07-17",
-      "poster": "https://images.metahub.space/poster/small/tt33764258/img"
+      "poster": "https://images.metahub.space/poster/small/tt33764258/img",
+      "top250Rank": 92
     },
     {
       "id": "tt36482679",
@@ -9258,7 +9437,8 @@
       ],
       "writer": [],
       "released": "2026-01-27",
-      "poster": "https://images.metahub.space/poster/small/tt36482679/img"
+      "poster": "https://images.metahub.space/poster/small/tt36482679/img",
+      "top250Rank": null
     },
     {
       "id": "tt4364194",
@@ -9310,7 +9490,8 @@
       ],
       "awards": "21 wins & 16 nominations total",
       "released": "2019-08-23",
-      "poster": "https://images.metahub.space/poster/small/tt4364194/img"
+      "poster": "https://images.metahub.space/poster/small/tt4364194/img",
+      "top250Rank": null
     },
     {
       "id": "tt0253474",
@@ -9363,7 +9544,8 @@
       ],
       "awards": "Won 3 Oscars. 57 wins & 74 nominations total",
       "released": "2003-03-28",
-      "poster": "https://images.metahub.space/poster/small/tt0253474/img"
+      "poster": "https://images.metahub.space/poster/small/tt0253474/img",
+      "top250Rank": 33
     },
     {
       "id": "tt0482571",
@@ -9415,7 +9597,8 @@
       ],
       "awards": "Nominated for 2 Oscars. 6 wins & 44 nominations total",
       "released": "2006-10-20",
-      "poster": "https://images.metahub.space/poster/small/tt0482571/img"
+      "poster": "https://images.metahub.space/poster/small/tt0482571/img",
+      "top250Rank": 42
     },
     {
       "id": "tt27706593",
@@ -9465,7 +9648,8 @@
       ],
       "awards": "1 nomination total",
       "released": "2026-08-21",
-      "poster": "https://images.metahub.space/poster/small/tt27706593/img"
+      "poster": "https://images.metahub.space/poster/small/tt27706593/img",
+      "top250Rank": null
     },
     {
       "id": "tt27847051",
@@ -9515,7 +9699,8 @@
       ],
       "awards": "Nominated for 4 Oscars. 108 wins & 173 nominations total",
       "released": "2025-11-06",
-      "poster": "https://images.metahub.space/poster/small/tt27847051/img"
+      "poster": "https://images.metahub.space/poster/small/tt27847051/img",
+      "top250Rank": null
     },
     {
       "id": "tt0111161",
@@ -9566,7 +9751,8 @@
       ],
       "awards": "Nominated for 7 Oscars. 21 wins & 43 nominations total",
       "released": "1994-10-14",
-      "poster": "https://images.metahub.space/poster/small/tt0111161/img"
+      "poster": "https://images.metahub.space/poster/small/tt0111161/img",
+      "top250Rank": 1
     },
     {
       "id": "tt32565993",
@@ -9617,7 +9803,8 @@
       ],
       "awards": "1 win & 1 nomination total",
       "released": "2026-05-08",
-      "poster": "https://images.metahub.space/poster/small/tt32565993/img"
+      "poster": "https://images.metahub.space/poster/small/tt32565993/img",
+      "top250Rank": null
     },
     {
       "id": "tt0102926",
@@ -9670,7 +9857,8 @@
       ],
       "awards": "Won 5 Oscars. 71 wins & 50 nominations total",
       "released": "1991-02-14",
-      "poster": "https://images.metahub.space/poster/small/tt0102926/img"
+      "poster": "https://images.metahub.space/poster/small/tt0102926/img",
+      "top250Rank": 22
     },
     {
       "id": "tt1285016",
@@ -9720,7 +9908,8 @@
       ],
       "awards": "Won 3 Oscars. 174 wins & 188 nominations total",
       "released": "2010-10-01",
-      "poster": "https://images.metahub.space/poster/small/tt1285016/img"
+      "poster": "https://images.metahub.space/poster/small/tt1285016/img",
+      "top250Rank": null
     },
     {
       "id": "tt17526714",
@@ -9770,7 +9959,8 @@
       ],
       "awards": "Won 1 Oscar. 149 wins & 290 nominations total",
       "released": "2024-09-20",
-      "poster": "https://images.metahub.space/poster/small/tt17526714/img"
+      "poster": "https://images.metahub.space/poster/small/tt17526714/img",
+      "top250Rank": null
     },
     {
       "id": "tt0362227",
@@ -9822,7 +10012,8 @@
       ],
       "awards": "7 wins & 8 nominations total",
       "released": "2004-06-18",
-      "poster": "https://images.metahub.space/poster/small/tt0362227/img"
+      "poster": "https://images.metahub.space/poster/small/tt0362227/img",
+      "top250Rank": null
     },
     {
       "id": "tt0120382",
@@ -9871,7 +10062,8 @@
       ],
       "awards": "Nominated for 3 Oscars. 42 wins & 69 nominations total",
       "released": "1998-06-05",
-      "poster": "https://images.metahub.space/poster/small/tt0120382/img"
+      "poster": "https://images.metahub.space/poster/small/tt0120382/img",
+      "top250Rank": 123
     },
     {
       "id": "tt11235772",
@@ -9921,7 +10113,8 @@
       ],
       "awards": "1 nomination total",
       "released": "2021-09-10",
-      "poster": "https://images.metahub.space/poster/small/tt11235772/img"
+      "poster": "https://images.metahub.space/poster/small/tt11235772/img",
+      "top250Rank": null
     },
     {
       "id": "tt29623480",
@@ -9972,7 +10165,8 @@
       ],
       "awards": "Nominated for 3 Oscars. 96 wins & 108 nominations total",
       "released": "2024-09-27",
-      "poster": "https://images.metahub.space/poster/small/tt29623480/img"
+      "poster": "https://images.metahub.space/poster/small/tt29623480/img",
+      "top250Rank": 186
     },
     {
       "id": "tt7160372",
@@ -10023,7 +10217,8 @@
       ],
       "awards": "Won 2 Oscars. 73 wins & 187 nominations total",
       "released": "2024-02-20",
-      "poster": "https://images.metahub.space/poster/small/tt7160372/img"
+      "poster": "https://images.metahub.space/poster/small/tt7160372/img",
+      "top250Rank": null
     },
     {
       "id": "tt33095251",
@@ -10074,7 +10269,8 @@
         "Matt Johnson"
       ],
       "released": "2026-08-21",
-      "poster": "https://images.metahub.space/poster/small/tt33095251/img"
+      "poster": "https://images.metahub.space/poster/small/tt33095251/img",
+      "top250Rank": null
     },
     {
       "id": "tt1745960",
@@ -10125,7 +10321,8 @@
       ],
       "awards": "Won 1 Oscar. 114 wins & 237 nominations total",
       "released": "2022-05-27",
-      "poster": "https://images.metahub.space/poster/small/tt1745960/img"
+      "poster": "https://images.metahub.space/poster/small/tt1745960/img",
+      "top250Rank": 154
     },
     {
       "id": "tt29355505",
@@ -10177,7 +10374,8 @@
       ],
       "awards": "4 nominations total",
       "released": "2026-06-19",
-      "poster": "https://images.metahub.space/poster/small/tt29355505/img"
+      "poster": "https://images.metahub.space/poster/small/tt29355505/img",
+      "top250Rank": null
     },
     {
       "id": "tt0434409",
@@ -10229,7 +10427,8 @@
       ],
       "awards": "7 wins & 29 nominations total",
       "released": "2006-03-17",
-      "poster": "https://images.metahub.space/poster/small/tt0434409/img"
+      "poster": "https://images.metahub.space/poster/small/tt0434409/img",
+      "top250Rank": 175
     },
     {
       "id": "tt10375624",
@@ -10278,7 +10477,8 @@
         "Leah McKendrick"
       ],
       "released": "2026-06-19",
-      "poster": "https://images.metahub.space/poster/small/tt10375624/img"
+      "poster": "https://images.metahub.space/poster/small/tt10375624/img",
+      "top250Rank": null
     },
     {
       "id": "tt14364480",
@@ -10328,7 +10528,8 @@
       ],
       "awards": "8 wins & 57 nominations total",
       "released": "2025-12-12",
-      "poster": "https://images.metahub.space/poster/small/tt14364480/img"
+      "poster": "https://images.metahub.space/poster/small/tt14364480/img",
+      "top250Rank": null
     },
     {
       "id": "tt27131358",
@@ -10377,7 +10578,8 @@
       ],
       "awards": "1 win & 4 nominations total",
       "released": "2024-10-18",
-      "poster": "https://images.metahub.space/poster/small/tt27131358/img"
+      "poster": "https://images.metahub.space/poster/small/tt27131358/img",
+      "top250Rank": null
     },
     {
       "id": "tt3011894",
@@ -10429,7 +10631,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 50 wins & 58 nominations total",
       "released": "2014-08-21",
-      "poster": "https://images.metahub.space/poster/small/tt3011894/img"
+      "poster": "https://images.metahub.space/poster/small/tt3011894/img",
+      "top250Rank": 211
     },
     {
       "id": "tt2056785",
@@ -10481,7 +10684,8 @@
       ],
       "awards": "1 win total",
       "released": "2026-10-23",
-      "poster": "https://images.metahub.space/poster/small/tt2056785/img"
+      "poster": "https://images.metahub.space/poster/small/tt2056785/img",
+      "top250Rank": 122
     },
     {
       "id": "tt45368240",
@@ -10528,7 +10732,8 @@
       ],
       "writer": [],
       "released": "2026-10-16",
-      "poster": "https://images.metahub.space/poster/small/tt45368240/img"
+      "poster": "https://images.metahub.space/poster/small/tt45368240/img",
+      "top250Rank": null
     },
     {
       "id": "tt35856037",
@@ -10577,7 +10782,8 @@
         "Bassam Tariq"
       ],
       "released": "2026-09-25",
-      "poster": "https://images.metahub.space/poster/small/tt35856037/img"
+      "poster": "https://images.metahub.space/poster/small/tt35856037/img",
+      "top250Rank": null
     },
     {
       "id": "tt5311514",
@@ -10627,7 +10833,8 @@
       ],
       "awards": "17 wins & 28 nominations total",
       "released": "2017-04-07",
-      "poster": "https://images.metahub.space/poster/small/tt5311514/img"
+      "poster": "https://images.metahub.space/poster/small/tt5311514/img",
+      "top250Rank": 79
     },
     {
       "id": "tt26443597",
@@ -10678,7 +10885,8 @@
       ],
       "awards": "Nominated for 1 Oscar. 20 wins & 90 nominations total",
       "released": "2025-11-26",
-      "poster": "https://images.metahub.space/poster/small/tt26443597/img"
+      "poster": "https://images.metahub.space/poster/small/tt26443597/img",
+      "top250Rank": null
     }
   ],
   "series": [
@@ -10759,7 +10967,8 @@
       "missingEpisodeCount": 0,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt27497448/img",
-      "collection": "Game of Thrones Universe"
+      "collection": "Game of Thrones Universe",
+      "top250Rank": 157
     },
     {
       "id": "tt31806037",
@@ -10835,7 +11044,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt31806037/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt13649112",
@@ -10912,7 +11122,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt13649112/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt0185906",
@@ -10993,7 +11204,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt0185906/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 4
     },
     {
       "id": "tt2017109",
@@ -11132,7 +11344,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt2017109/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt3032476",
@@ -11315,7 +11528,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt3032476/img",
-      "collection": "Breaking Bad Universe"
+      "collection": "Breaking Bad Universe",
+      "top250Rank": 25
     },
     {
       "id": "tt4301160",
@@ -11391,7 +11605,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt4301160/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt2085059",
@@ -11554,7 +11769,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt2085059/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 92
     },
     {
       "id": "tt3398228",
@@ -11750,7 +11966,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt3398228/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 67
     },
     {
       "id": "tt0903747",
@@ -11922,7 +12139,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-      "collection": "Breaking Bad Universe"
+      "collection": "Breaking Bad Universe",
+      "top250Rank": 1
     },
     {
       "id": "tt7366338",
@@ -11997,7 +12215,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt7366338/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 5
     },
     {
       "id": "tt2395695",
@@ -12079,7 +12298,8 @@
       "missingEpisodeCount": 0,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt2395695/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 10
     },
     {
       "id": "tt5753856",
@@ -12196,7 +12416,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt5753856/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 96
     },
     {
       "id": "tt19231492",
@@ -12296,7 +12517,8 @@
       "missingEpisodeCount": 8,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt19231492/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt0348914",
@@ -12424,7 +12646,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt0348914/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 141
     },
     {
       "id": "tt21097264",
@@ -12496,7 +12719,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt21097264/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt8772296",
@@ -12613,7 +12837,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt8772296/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt12637874",
@@ -12710,7 +12935,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt12637874/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt0944947",
@@ -12923,7 +13149,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt0944947/img",
-      "collection": "Game of Thrones Universe"
+      "collection": "Game of Thrones Universe",
+      "top250Rank": 13
     },
     {
       "id": "tt13159924",
@@ -13021,7 +13248,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt13159924/img",
-      "collection": "The Boys Universe"
+      "collection": "The Boys Universe",
+      "top250Rank": null
     },
     {
       "id": "tt13918446",
@@ -13099,7 +13327,8 @@
       "missingEpisodeCount": 6,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt13918446/img",
-      "collection": "Harry Potter"
+      "collection": "Harry Potter",
+      "top250Rank": null
     },
     {
       "id": "tt11198330",
@@ -13217,7 +13446,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt11198330/img",
-      "collection": "Game of Thrones Universe"
+      "collection": "Game of Thrones Universe",
+      "top250Rank": null
     },
     {
       "id": "tt14586350",
@@ -13362,7 +13592,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt14586350/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt31137273",
@@ -13439,7 +13670,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt31137273/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt5290382",
@@ -13540,7 +13772,8 @@
       "missingEpisodeCount": 4,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt5290382/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 148
     },
     {
       "id": "tt6468322",
@@ -13696,7 +13929,8 @@
       "missingEpisodeCount": 1,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt6468322/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt2707408",
@@ -13818,7 +14052,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt2707408/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 83
     },
     {
       "id": "tt26933824",
@@ -13921,7 +14156,8 @@
       "missingEpisodeCount": 1,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt26933824/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt9059760",
@@ -14002,7 +14238,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt9059760/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt33546863",
@@ -14082,7 +14319,8 @@
       "missingEpisodeCount": 0,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt33546863/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt9892936",
@@ -14167,7 +14405,8 @@
       "missingEpisodeCount": 8,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt9892936/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt3006802",
@@ -14409,7 +14648,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt3006802/img",
-      "collection": "Outlander"
+      "collection": "Outlander",
+      "top250Rank": null
     },
     {
       "id": "tt18332852",
@@ -14510,7 +14750,8 @@
       "missingEpisodeCount": 9,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt18332852/img",
-      "collection": "Outlander"
+      "collection": "Outlander",
+      "top250Rank": null
     },
     {
       "id": "tt2442560",
@@ -14666,7 +14907,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt2442560/img",
-      "collection": "Peaky Blinders"
+      "collection": "Peaky Blinders",
+      "top250Rank": 93
     },
     {
       "id": "tt22202452",
@@ -14745,7 +14987,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt22202452/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt33270420",
@@ -14824,7 +15067,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt33270420/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt37692332",
@@ -14905,7 +15149,8 @@
       "missingEpisodeCount": 5,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt37692332/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt2861424",
@@ -15147,7 +15392,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt2861424/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 22
     },
     {
       "id": "tt0384766",
@@ -15251,7 +15497,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt0384766/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 97
     },
     {
       "id": "tt11280740",
@@ -15350,7 +15597,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt11280740/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 125
     },
     {
       "id": "tt1586680",
@@ -15660,7 +15908,8 @@
       "missingEpisodeCount": 1,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt1586680/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt1475582",
@@ -15790,7 +16039,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt1475582/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 23
     },
     {
       "id": "tt2575988",
@@ -15963,7 +16213,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt2575988/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 250
     },
     {
       "id": "tt14688458",
@@ -16086,7 +16337,8 @@
       "missingEpisodeCount": 1,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt14688458/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt1442449",
@@ -16209,7 +16461,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt1442449/img",
-      "collection": "Spartacus"
+      "collection": "Spartacus",
+      "top250Rank": null
     },
     {
       "id": "tt39020004",
@@ -16274,7 +16527,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://m.media-amazon.com/images/M/MV5BYTUyMGNkNjMtYzU1Mi00ODYzLTk0OWMtZDVjMDBjOGQ5YWU2XkEyXkFqcGc@._V1_UX300_.jpg",
-      "collection": "Spartacus"
+      "collection": "Spartacus",
+      "top250Rank": null
     },
     {
       "id": "tt29921437",
@@ -16355,7 +16609,8 @@
       "missingEpisodeCount": 0,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt29921437/img",
-      "collection": "Spartacus"
+      "collection": "Spartacus",
+      "top250Rank": null
     },
     {
       "id": "tt30460310",
@@ -16433,7 +16688,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt30460310/img",
-      "collection": "Spider-Man"
+      "collection": "Spider-Man",
+      "top250Rank": null
     },
     {
       "id": "tt10919420",
@@ -16545,7 +16801,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt10919420/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt7660850",
@@ -16683,7 +16940,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt7660850/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 65
     },
     {
       "id": "tt10986410",
@@ -16829,7 +17087,8 @@
       "missingEpisodeCount": 2,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt10986410/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 91
     },
     {
       "id": "tt1190634",
@@ -16965,7 +17224,8 @@
       "missingEpisodeCount": 1,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt1190634/img",
-      "collection": "The Boys Universe"
+      "collection": "The Boys Universe",
+      "top250Rank": 227
     },
     {
       "id": "tt31987295",
@@ -17043,7 +17303,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt31987295/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt4998350",
@@ -17159,7 +17420,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt4998350/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt32493765",
@@ -17227,7 +17489,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt32493765/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt6257970",
@@ -17323,7 +17586,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt6257970/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt31038430",
@@ -17403,7 +17667,8 @@
       "missingEpisodeCount": 0,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt31038430/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt3581920",
@@ -17500,7 +17765,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt3581920/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt2699128",
@@ -17619,7 +17885,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt2699128/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt15435876",
@@ -17696,7 +17963,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt15435876/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 171
     },
     {
       "id": "tt31938062",
@@ -17806,7 +18074,8 @@
       "missingEpisodeCount": 0,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt31938062/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 40
     },
     {
       "id": "tt10048342",
@@ -17882,7 +18151,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt10048342/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 212
     },
     {
       "id": "tt23649128",
@@ -17965,7 +18235,8 @@
       "missingEpisodeCount": 0,
       "isComplete": false,
       "poster": "https://images.metahub.space/poster/small/tt23649128/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt13406094",
@@ -18076,7 +18347,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt13406094/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     },
     {
       "id": "tt2356777",
@@ -18207,7 +18479,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt2356777/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": 49
     },
     {
       "id": "tt33332385",
@@ -18287,7 +18560,8 @@
       "missingEpisodeCount": 0,
       "isComplete": true,
       "poster": "https://images.metahub.space/poster/small/tt33332385/img",
-      "collection": null
+      "collection": null,
+      "top250Rank": null
     }
   ]
 }</script>
@@ -18506,6 +18780,9 @@
         const runtimeSpan = item.runtime ? `<span>· ${esc(item.runtime)}</span>` : "";
         const hasDup = (item.duplicatePaths && item.duplicatePaths.length > 0) || item.duplicateFiles > 0;
         const dupBadge = hasDup ? `<span class="dup-dot" title="Duplicate files detected on drive">DUP</span>` : "";
+        const top250Badge = item.top250Rank
+          ? `<span class="top250-badge" title="IMDb Top 250 ${isSeries ? "TV Shows" : "Movies"} #${item.top250Rank}">Top #${item.top250Rank}</span>`
+          : "";
 
         const ratingHtml = item.rating != null
           ? `<span class="rating-pill">★ ${item.rating.toFixed(1)}</span>`
@@ -18562,7 +18839,7 @@
                   <button type="button" class="status-dot-btn" data-cycle-status="${item._key}" data-status=""></button>
                   <button type="button" class="title-trigger" data-open="${item._key}">${esc(item.title)}</button>
                 </div>
-                <div class="title-sub">${typeBadge}<span class="status-tag-slot"></span>${dupBadge}${collectionBadge}${runtimeSpan}</div>
+                <div class="title-sub">${typeBadge}${top250Badge}<span class="status-tag-slot"></span>${dupBadge}${collectionBadge}${runtimeSpan}</div>
               </div>
             </div>
           </th>
@@ -18585,6 +18862,7 @@
           <div class="grid-poster-wrap">
             ${posterMarkup(item, "grid-poster", "grid-poster-fallback")}
             ${item.rating != null ? `<span class="grid-rating-overlay">★ ${item.rating.toFixed(1)}</span>` : ""}
+            ${item.top250Rank ? `<span class="grid-top250-overlay" title="IMDb Top 250 ${isSeries ? "TV" : "Movies"} #${item.top250Rank}">Top #${item.top250Rank}</span>` : ""}
             <button type="button" class="status-dot-btn grid-status-overlay" data-cycle-status="${item._key}" data-status=""></button>
           </div>
           <div class="grid-body">
@@ -18718,6 +18996,7 @@
         if (qf === "complete") return item.type === "series" && item.isComplete === true;
         if (qf === "incomplete") return item.type === "series" && item.isComplete === false;
         if (qf === "awards") return /won\s+\d+\s+(oscar|primetime emmy|emmy|golden globe)/i.test(item.awards || "");
+        if (qf === "top250") return item.top250Rank != null;
         if (qf === "duplicates") return (item.duplicatePaths && item.duplicatePaths.length > 0) || item.duplicateFiles > 0;
         return true;
       }
@@ -18841,7 +19120,7 @@
           <div class="dialog-rating-row">
             <div>
               <div class="dialog-rating-big">${item.rating != null ? "★ " + item.rating.toFixed(1) + " / 10" : "No IMDb rating"}</div>
-              <div class="dialog-rating-sub">${esc(exactVotes(item.votes))}</div>
+              <div class="dialog-rating-sub">${esc(exactVotes(item.votes))}${item.top250Rank ? ` · <strong style="color:var(--star)">IMDb Top 250 ${isSeries ? "TV" : "Movies"} #${item.top250Rank}</strong>` : ""}</div>
             </div>
             ${item.imdbUrl ? `<a class="imdb-link" href="${esc(item.imdbUrl)}" target="_blank" rel="noopener noreferrer">Open on IMDb ↗</a>` : ""}
           </div>
@@ -19176,9 +19455,9 @@
 
           <div class="stats-kpi-grid">
             <div class="stats-kpi"><div class="stats-kpi-val">${avgRating}</div><div class="stats-kpi-lbl">Avg IMDb</div></div>
+            <div class="stats-kpi"><div class="stats-kpi-val">${DATA.stats.top250MovieCount || 0}M · ${DATA.stats.top250SeriesCount || 0}S</div><div class="stats-kpi-lbl">IMDb Top 250</div></div>
             <div class="stats-kpi"><div class="stats-kpi-val">${esc(DATA.stats.totalSizeLabel)}</div><div class="stats-kpi-lbl">On Disk</div></div>
             <div class="stats-kpi"><div class="stats-kpi-val">${completeS}/${DATA.series.length}</div><div class="stats-kpi-lbl">Complete Series</div></div>
-            <div class="stats-kpi"><div class="stats-kpi-val">${colMap.size}</div><div class="stats-kpi-lbl">Collections</div></div>
           </div>
 
           <div class="dialog-section">
@@ -19312,7 +19591,7 @@
 
       // CSV export
       document.getElementById("export-csv").addEventListener("click", () => {
-        const headers = ["Type", "Title", "Year", "IMDb Rating", "IMDb Votes", "Quality", "Codec", "Bit Depth", "Edition", "Group", "Genres", "Seasons Summary", "Watch Status", "Plot", "Size", "Path"];
+        const headers = ["Type", "Title", "Year", "IMDb Rating", "IMDb Votes", "Top 250 Rank", "Quality", "Codec", "Bit Depth", "Edition", "Group", "Genres", "Seasons Summary", "Watch Status", "Plot", "Size", "Path"];
         const csvEsc = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
         const lines = [headers.join(",")];
         for (const row of tbody.rows) {
@@ -19325,6 +19604,7 @@
             it.year ?? "",
             it.rating ?? "",
             it.votes ?? "",
+            it.top250Rank ?? "",
             q.qualityLabel || "",
             q.codec || "",
             q.bitDepth || "",
