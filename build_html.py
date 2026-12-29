@@ -34,6 +34,16 @@ HTML_TEMPLATE = r"""<!doctype html>
       --accent-fg: #fafafa;
       --star: #b45309;
       --star-bg: #fef3c7;
+      --rt-fresh-bg: #fee2e2;
+      --rt-fresh-fg: #b91c1c;
+      --rt-rotten-bg: #f4f4f5;
+      --rt-rotten-fg: #52525b;
+      --mc-high-bg: #dcfce7;
+      --mc-high-fg: #15803d;
+      --mc-mid-bg: #fef9c3;
+      --mc-mid-fg: #a16207;
+      --mc-low-bg: #fee2e2;
+      --mc-low-fg: #b91c1c;
       --movie-bg: #eff6ff;
       --movie-fg: #1d4ed8;
       --series-bg: #f0fdf4;
@@ -70,6 +80,16 @@ HTML_TEMPLATE = r"""<!doctype html>
         --accent-fg: #18181b;
         --star: #fbbf24;
         --star-bg: rgba(251, 191, 36, 0.14);
+        --rt-fresh-bg: rgba(239, 68, 68, 0.16);
+        --rt-fresh-fg: #fca5a5;
+        --rt-rotten-bg: #27272a;
+        --rt-rotten-fg: #a1a1aa;
+        --mc-high-bg: rgba(34, 197, 94, 0.16);
+        --mc-high-fg: #86efac;
+        --mc-mid-bg: rgba(250, 204, 21, 0.16);
+        --mc-mid-fg: #fde047;
+        --mc-low-bg: rgba(239, 68, 68, 0.16);
+        --mc-low-fg: #fca5a5;
         --movie-bg: rgba(59, 130, 246, 0.16);
         --movie-fg: #93c5fd;
         --series-bg: rgba(34, 197, 94, 0.14);
@@ -102,6 +122,16 @@ HTML_TEMPLATE = r"""<!doctype html>
       --accent-fg: #18181b;
       --star: #fbbf24;
       --star-bg: rgba(251, 191, 36, 0.14);
+      --rt-fresh-bg: rgba(239, 68, 68, 0.16);
+      --rt-fresh-fg: #fca5a5;
+      --rt-rotten-bg: #27272a;
+      --rt-rotten-fg: #a1a1aa;
+      --mc-high-bg: rgba(34, 197, 94, 0.16);
+      --mc-high-fg: #86efac;
+      --mc-mid-bg: rgba(250, 204, 21, 0.16);
+      --mc-mid-fg: #fde047;
+      --mc-low-bg: rgba(239, 68, 68, 0.16);
+      --mc-low-fg: #fca5a5;
       --movie-bg: rgba(59, 130, 246, 0.16);
       --movie-fg: #93c5fd;
       --series-bg: rgba(34, 197, 94, 0.14);
@@ -417,10 +447,12 @@ HTML_TEMPLATE = r"""<!doctype html>
       --label-2: "Year";
       --label-3: "IMDb";
       --label-4: "Votes";
-      --label-5: "Quality";
-      --label-6: "Genres";
-      --label-7: "Plot / Seasons";
-      --label-8: "Size";
+      --label-5: "RT";
+      --label-6: "MC";
+      --label-7: "Quality";
+      --label-8: "Genres";
+      --label-9: "Plot / Seasons";
+      --label-10: "Size";
     }
 
     caption {
@@ -1070,6 +1102,52 @@ HTML_TEMPLATE = r"""<!doctype html>
       white-space: nowrap;
     }
 
+    .rt-pill,
+    .mc-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 650;
+      font-size: 12px;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .rt-fresh { background: var(--rt-fresh-bg); color: var(--rt-fresh-fg); }
+    .rt-rotten { background: var(--rt-rotten-bg); color: var(--rt-rotten-fg); }
+    .mc-high { background: var(--mc-high-bg); color: var(--mc-high-fg); }
+    .mc-mid { background: var(--mc-mid-bg); color: var(--mc-mid-fg); }
+    .mc-low { background: var(--mc-low-bg); color: var(--mc-low-fg); }
+
+    .score-mini-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .score-chip-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .score-chip-label {
+      font-size: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-faint);
+    }
+
+    .score-links {
+      margin-left: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
     .rating-empty {
       color: var(--text-faint);
       font-size: 12px;
@@ -1213,8 +1291,10 @@ HTML_TEMPLATE = r"""<!doctype html>
       td:nth-child(2)::before { content: var(--label-2) ": "; color: var(--text-faint); font-size: 11.5px; }
       td:nth-child(3)::before { content: var(--label-3) ": "; color: var(--text-faint); font-size: 11.5px; }
       td:nth-child(4)::before { content: var(--label-4) ": "; color: var(--text-faint); font-size: 11.5px; }
-      td:nth-child(8)::before { content: var(--label-8) ": "; color: var(--text-faint); font-size: 11.5px; }
-      td:nth-child(5), td:nth-child(6), td:nth-child(7) { margin-top: 6px; }
+      td:nth-child(5)::before { content: var(--label-5) ": "; color: var(--text-faint); font-size: 11.5px; }
+      td:nth-child(6)::before { content: var(--label-6) ": "; color: var(--text-faint); font-size: 11.5px; }
+      td:nth-child(10)::before { content: var(--label-10) ": "; color: var(--text-faint); font-size: 11.5px; }
+      td:nth-child(7), td:nth-child(8), td:nth-child(9) { margin-top: 6px; }
       .genre-list { max-width: none; }
     }
 
@@ -1619,6 +1699,16 @@ HTML_TEMPLATE = r"""<!doctype html>
                 Votes <span class="sort-icon" aria-hidden="true"></span>
               </button>
             </th>
+            <th scope="col" class="num" data-type="number" title="Rotten Tomatoes Tomatometer">
+              <button type="button" commandfor="catalog-table" command="--sort" aria-description="Sortable">
+                RT <span class="sort-icon" aria-hidden="true"></span>
+              </button>
+            </th>
+            <th scope="col" class="num" data-type="number" title="Metacritic Metascore">
+              <button type="button" commandfor="catalog-table" command="--sort" aria-description="Sortable">
+                MC <span class="sort-icon" aria-hidden="true"></span>
+              </button>
+            </th>
             <th scope="col" data-type="text">
               <button type="button" commandfor="catalog-table" command="--sort" aria-description="Sortable">
                 Quality <span class="sort-icon" aria-hidden="true"></span>
@@ -1882,6 +1972,15 @@ HTML_TEMPLATE = r"""<!doctype html>
           ? `<span class="rating-pill">★ ${item.rating.toFixed(1)}</span>`
           : `<span class="rating-empty">—</span>`;
 
+        const rtHtml = item.rtScore != null
+          ? `<span class="rt-pill ${item.rtScore >= 60 ? "rt-fresh" : "rt-rotten"}" title="Rotten Tomatoes Tomatometer: ${item.rtScore}%">${item.rtScore}%</span>`
+          : `<span class="rating-empty">—</span>`;
+
+        const mcCls = item.mcScore >= 61 ? "mc-high" : item.mcScore >= 40 ? "mc-mid" : "mc-low";
+        const mcHtml = item.mcScore != null
+          ? `<span class="mc-pill ${mcCls}" title="Metacritic Metascore: ${item.mcScore}/100">${item.mcScore}</span>`
+          : `<span class="rating-empty">—</span>`;
+
         const q = item.quality || {};
         const qChips = [];
         if (q.editions && q.editions.length) {
@@ -1940,6 +2039,8 @@ HTML_TEMPLATE = r"""<!doctype html>
           <td class="num year-cell" data-value="${yearVal}">${esc(yearDisp)}</td>
           <td class="num" data-value="${ratingVal}">${ratingHtml}</td>
           <td class="num votes-cell" data-value="${votesVal}" title="${esc(exactVotes(item.votes))}">${formatVotes(item.votes)}</td>
+          <td class="num" data-value="${item.rtScore ?? -1}">${rtHtml}</td>
+          <td class="num" data-value="${item.mcScore ?? -1}">${mcHtml}</td>
           <td class="quality-cell" data-value="${esc(q.qualityLabel || "")}">${qualityHtml}</td>
           <td data-value="${esc(genres.join(", "))}">${genresHtml}</td>
           <td class="plot-col">${plotColHtml}</td>
@@ -1963,7 +2064,7 @@ HTML_TEMPLATE = r"""<!doctype html>
             <div class="grid-title">${esc(item.title)}</div>
             <div class="grid-meta">
               <span>${esc(item.year ?? "—")} · ${isSeries ? `${item.seasonCount}S` : "Movie"}</span>
-              <span>${esc(q.resolution || "")}</span>
+              <span>${item.rtScore != null ? `${item.rtScore}%` : ""}${item.rtScore != null && item.mcScore != null ? " · " : ""}${item.mcScore != null ? `MC ${item.mcScore}` : ""}</span>
             </div>
           </div>
         `;
@@ -2210,13 +2311,33 @@ HTML_TEMPLATE = r"""<!doctype html>
         if (item.country) metaParts.push(`<span>· ${esc(item.country)}</span>`);
         if (item.status) metaParts.push(`<span>· ${esc(item.status)}</span>`);
 
+        const mcModalCls = item.mcScore >= 61 ? "mc-high" : item.mcScore >= 40 ? "mc-mid" : "mc-low";
         const ratingBlock = `
           <div class="dialog-rating-row">
-            <div>
-              <div class="dialog-rating-big">${item.rating != null ? "★ " + item.rating.toFixed(1) + " / 10" : "No IMDb rating"}</div>
-              <div class="dialog-rating-sub">${esc(exactVotes(item.votes))}${item.top250Rank ? ` · <strong style="color:var(--star)">IMDb Top 250 ${isSeries ? "TV" : "Movies"} #${item.top250Rank}</strong>` : ""}</div>
+            <div class="score-mini-group">
+              <div class="score-chip-block">
+                <span class="score-chip-label">IMDb</span>
+                <div class="dialog-rating-big">${item.rating != null ? "★ " + item.rating.toFixed(1) : "—"}</div>
+                <div class="dialog-rating-sub">${esc(exactVotes(item.votes))}${item.top250Rank ? ` · <strong style="color:var(--star)">Top #${item.top250Rank}</strong>` : ""}</div>
+              </div>
+              ${item.rtScore != null ? `
+                <div class="score-chip-block">
+                  <span class="score-chip-label">Rotten Tomatoes</span>
+                  <span class="rt-pill ${item.rtScore >= 60 ? "rt-fresh" : "rt-rotten"}" style="font-size:15px;padding:4px 9px">${item.rtScore}%</span>
+                </div>
+              ` : ""}
+              ${item.mcScore != null ? `
+                <div class="score-chip-block">
+                  <span class="score-chip-label">Metacritic</span>
+                  <span class="mc-pill ${mcModalCls}" style="font-size:15px;padding:4px 9px">${item.mcScore}</span>
+                </div>
+              ` : ""}
             </div>
-            ${item.imdbUrl ? `<a class="imdb-link" href="${esc(item.imdbUrl)}" target="_blank" rel="noopener noreferrer">Open on IMDb ↗</a>` : ""}
+            <div class="score-links">
+              ${item.imdbUrl ? `<a class="imdb-link" href="${esc(item.imdbUrl)}" target="_blank" rel="noopener noreferrer">IMDb ↗</a>` : ""}
+              ${item.rtUrl ? `<a class="imdb-link" href="${esc(item.rtUrl)}" target="_blank" rel="noopener noreferrer">RT ↗</a>` : ""}
+              ${item.mcUrl ? `<a class="imdb-link" href="${esc(item.mcUrl)}" target="_blank" rel="noopener noreferrer">MC ↗</a>` : ""}
+            </div>
           </div>
         `;
 
@@ -2490,6 +2611,14 @@ HTML_TEMPLATE = r"""<!doctype html>
         const avgRating = rated.length
           ? (rated.reduce((sum, x) => sum + x.rating, 0) / rated.length).toFixed(2)
           : "—";
+        const rtRated = ITEMS.filter((x) => x.rtScore != null);
+        const avgRt = rtRated.length
+          ? Math.round(rtRated.reduce((sum, x) => sum + x.rtScore, 0) / rtRated.length) + "%"
+          : "—";
+        const mcRated = ITEMS.filter((x) => x.mcScore != null);
+        const avgMc = mcRated.length
+          ? Math.round(mcRated.reduce((sum, x) => sum + x.mcScore, 0) / mcRated.length)
+          : "—";
 
         const watched = ITEMS.filter((x) => getStatus(x) === "watched").length;
         const watching = ITEMS.filter((x) => getStatus(x) === "watching").length;
@@ -2549,8 +2678,9 @@ HTML_TEMPLATE = r"""<!doctype html>
 
           <div class="stats-kpi-grid">
             <div class="stats-kpi"><div class="stats-kpi-val">${avgRating}</div><div class="stats-kpi-lbl">Avg IMDb</div></div>
+            <div class="stats-kpi"><div class="stats-kpi-val">${avgRt}</div><div class="stats-kpi-lbl">Avg RT</div></div>
+            <div class="stats-kpi"><div class="stats-kpi-val">${avgMc}</div><div class="stats-kpi-lbl">Avg Metacritic</div></div>
             <div class="stats-kpi"><div class="stats-kpi-val">${DATA.stats.top250MovieCount || 0}M · ${DATA.stats.top250SeriesCount || 0}S</div><div class="stats-kpi-lbl">IMDb Top 250</div></div>
-            <div class="stats-kpi"><div class="stats-kpi-val">${esc(DATA.stats.totalSizeLabel)}</div><div class="stats-kpi-lbl">On Disk</div></div>
             <div class="stats-kpi"><div class="stats-kpi-val">${completeS}/${DATA.series.length}</div><div class="stats-kpi-lbl">Complete Series</div></div>
           </div>
 
@@ -2685,7 +2815,7 @@ HTML_TEMPLATE = r"""<!doctype html>
 
       // CSV export
       document.getElementById("export-csv").addEventListener("click", () => {
-        const headers = ["Type", "Title", "Year", "IMDb Rating", "IMDb Votes", "Top 250 Rank", "Quality", "Codec", "Bit Depth", "Edition", "Group", "Genres", "Seasons Summary", "Watch Status", "Plot", "Size", "Path"];
+        const headers = ["Type", "Title", "Year", "IMDb Rating", "IMDb Votes", "Rotten Tomatoes %", "Metacritic", "Top 250 Rank", "Quality", "Codec", "Bit Depth", "Edition", "Group", "Genres", "Seasons Summary", "Watch Status", "Plot", "Size", "Path"];
         const csvEsc = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
         const lines = [headers.join(",")];
         for (const row of tbody.rows) {
@@ -2698,6 +2828,8 @@ HTML_TEMPLATE = r"""<!doctype html>
             it.year ?? "",
             it.rating ?? "",
             it.votes ?? "",
+            it.rtScore ?? "",
+            it.mcScore ?? "",
             it.top250Rank ?? "",
             q.qualityLabel || "",
             q.codec || "",

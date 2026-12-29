@@ -40,7 +40,9 @@
       "Outlander": 2
     },
     "top250MovieCount": 65,
-    "top250SeriesCount": 26
+    "top250SeriesCount": 26,
+    "rtCount": 240,
+    "mcCount": 238
   },
   "movies": [
     {
@@ -91,7 +93,11 @@
       "awards": "Nominated for 3 Oscars. 16 wins & 12 nominations total",
       "released": "1957-04-10",
       "poster": "posters/tt0050083.webp",
-      "top250Rank": 6
+      "top250Rank": 6,
+      "rtScore": 100,
+      "rtUrl": "https://www.rottentomatoes.com/m/1000013_12_angry_men",
+      "mcScore": 97,
+      "mcUrl": "https://www.metacritic.com/movie/12-angry-men/"
     },
     {
       "id": "tt0268978",
@@ -143,7 +149,11 @@
       "awards": "Won 4 Oscars. 37 wins & 69 nominations total",
       "released": "2002-01-04",
       "poster": "posters/tt0268978.jpg",
-      "top250Rank": 158
+      "top250Rank": 158,
+      "rtScore": 74,
+      "rtUrl": "https://www.rottentomatoes.com/m/beautiful_mind",
+      "mcScore": 72,
+      "mcUrl": "https://www.metacritic.com/movie/a-beautiful-mind/"
     },
     {
       "id": "tt32376165",
@@ -193,7 +203,11 @@
       "awards": "Nominated for 1 BAFTA Award. 4 wins & 20 nominations total",
       "released": "2025-10-24",
       "poster": "posters/tt32376165.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 75,
+      "rtUrl": "https://www.rottentomatoes.com/m/a_house_of_dynamite",
+      "mcScore": 75,
+      "mcUrl": "https://www.metacritic.com/movie/a-house-of-dynamite/"
     },
     {
       "id": "tt18412256",
@@ -246,7 +260,11 @@
       "awards": "Nominated for 1 Oscar. 16 wins & 57 nominations total",
       "released": "2024-08-16",
       "poster": "posters/tt18412256.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 80,
+      "rtUrl": "https://www.rottentomatoes.com/m/alien_romulus",
+      "mcScore": 64,
+      "mcUrl": "https://www.metacritic.com/movie/alien-romulus/"
     },
     {
       "id": "tt1016150",
@@ -299,7 +317,11 @@
       "awards": "Won 4 Oscars. 59 wins & 89 nominations total",
       "released": "2022-10-28",
       "poster": "posters/tt1016150.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/m/all_quiet_on_the_western_front_2022",
+      "mcScore": 76,
+      "mcUrl": "https://www.metacritic.com/movie/all-quiet-on-the-western-front-2022/"
     },
     {
       "id": "tt0169547",
@@ -348,7 +370,11 @@
       "awards": "Won 5 Oscars. 112 wins & 102 nominations total",
       "released": "1999-10-01",
       "poster": "posters/tt0169547.webp",
-      "top250Rank": 87
+      "top250Rank": 87,
+      "rtScore": 87,
+      "rtUrl": "https://www.rottentomatoes.com/m/american_beauty",
+      "mcScore": 84,
+      "mcUrl": "https://www.metacritic.com/movie/american-beauty/"
     },
     {
       "id": "tt0144084",
@@ -401,7 +427,11 @@
       "awards": "7 wins & 11 nominations total",
       "released": "2000-04-14",
       "poster": "posters/tt0144084.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 69,
+      "rtUrl": "https://www.rottentomatoes.com/m/american_psycho",
+      "mcScore": 64,
+      "mcUrl": "https://www.metacritic.com/movie/american-psycho/"
     },
     {
       "id": "tt0211915",
@@ -452,7 +482,11 @@
       "awards": "Nominated for 5 Oscars. 60 wins & 74 nominations total",
       "released": "2002-02-08",
       "poster": "posters/tt0211915.webp",
-      "top250Rank": 118
+      "top250Rank": 118,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/m/amelie",
+      "mcScore": 70,
+      "mcUrl": "https://www.metacritic.com/movie/amelie/"
     },
     {
       "id": "tt2246565",
@@ -506,7 +540,11 @@
       "awards": "7 wins & 4 nominations total",
       "released": "2014-11-02",
       "poster": "posters/tt2246565.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 98,
+      "rtUrl": "https://www.rottentomatoes.com/m/an_honest_liar",
+      "mcScore": 76,
+      "mcUrl": "https://www.metacritic.com/movie/an-honest-liar/"
     },
     {
       "id": "tt17009710",
@@ -558,7 +596,11 @@
       "awards": "Won 1 Oscar. 132 wins & 192 nominations total",
       "released": "2024-03-22",
       "poster": "posters/tt17009710.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/m/anatomy_of_a_fall",
+      "mcScore": 86,
+      "mcUrl": "https://www.metacritic.com/movie/anatomy-of-a-fall/"
     },
     {
       "id": "tt28607951",
@@ -609,7 +651,11 @@
       "awards": "Won 5 Oscars. 154 wins & 276 nominations total",
       "released": "2024-11-08",
       "poster": "posters/tt28607951.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/anora",
+      "mcScore": 91,
+      "mcUrl": "https://www.metacritic.com/movie/anora/"
     },
     {
       "id": "tt26047818",
@@ -660,7 +706,11 @@
       "awards": "1 win & 5 nominations total",
       "released": "2023-12-22",
       "poster": "posters/tt26047818.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 53,
+      "rtUrl": "https://www.rottentomatoes.com/m/anyone_but_you_2023",
+      "mcScore": 52,
+      "mcUrl": "https://www.metacritic.com/movie/anyone-but-you/"
     },
     {
       "id": "tt9663764",
@@ -713,7 +763,11 @@
       "awards": "1 win & 6 nominations total",
       "released": "2023-12-22",
       "poster": "posters/tt9663764.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 33,
+      "rtUrl": "https://www.rottentomatoes.com/m/aquaman_and_the_lost_kingdom",
+      "mcScore": 42,
+      "mcUrl": "https://www.metacritic.com/movie/aquaman-and-the-lost-kingdom/"
     },
     {
       "id": "tt30057084",
@@ -764,7 +818,11 @@
       "awards": "11 wins & 25 nominations total",
       "released": "2024-12-25",
       "poster": "posters/tt30057084.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 76,
+      "rtUrl": "https://www.rottentomatoes.com/m/babygirl_2024",
+      "mcScore": 79,
+      "mcUrl": "https://www.metacritic.com/movie/babygirl-2024/"
     },
     {
       "id": "tt26657236",
@@ -816,7 +874,11 @@
       "awards": "16 nominations total",
       "released": "2026-05-29",
       "poster": "posters/tt26657236.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 85,
+      "rtUrl": "https://www.rottentomatoes.com/m/backrooms",
+      "mcScore": 76,
+      "mcUrl": "https://www.metacritic.com/movie/backrooms/"
     },
     {
       "id": "tt0372784",
@@ -867,7 +929,11 @@
       "awards": "Nominated for 1 Oscar. 15 wins & 79 nominations total",
       "released": "2005-06-15",
       "poster": "posters/tt0372784.jpg",
-      "top250Rank": 137
+      "top250Rank": 137,
+      "rtScore": 85,
+      "rtUrl": "https://www.rottentomatoes.com/m/batman_begins",
+      "mcScore": 70,
+      "mcUrl": "https://www.metacritic.com/movie/batman-begins/"
     },
     {
       "id": "tt2209418",
@@ -921,7 +987,11 @@
       "awards": "Nominated for 1 Oscar. 20 wins & 65 nominations total",
       "released": "2013-06-14",
       "poster": "posters/tt2209418.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 98,
+      "rtUrl": "https://www.rottentomatoes.com/m/before_midnight_2013",
+      "mcScore": 94,
+      "mcUrl": "https://www.metacritic.com/movie/before-midnight/"
     },
     {
       "id": "tt0112471",
@@ -975,7 +1045,11 @@
       "awards": "2 wins & 7 nominations total",
       "released": "1995-01-27",
       "poster": "posters/tt0112471.webp",
-      "top250Rank": 202
+      "top250Rank": 202,
+      "rtScore": 100,
+      "rtUrl": "https://www.rottentomatoes.com/m/before_sunrise",
+      "mcScore": 79,
+      "mcUrl": "https://www.metacritic.com/movie/before-sunrise/"
     },
     {
       "id": "tt0381681",
@@ -1029,7 +1103,11 @@
       "awards": "Nominated for 1 Oscar. 10 wins & 32 nominations total",
       "released": "2004-07-30",
       "poster": "posters/tt0381681.jpg",
-      "top250Rank": 237
+      "top250Rank": 237,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/before_sunset",
+      "mcScore": 91,
+      "mcUrl": "https://www.metacritic.com/movie/before-sunset/"
     },
     {
       "id": "tt30988739",
@@ -1080,7 +1158,11 @@
       "awards": "3 wins & 22 nominations total",
       "released": "2025-03-14",
       "poster": "posters/tt30988739.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/m/black_bag",
+      "mcScore": 85,
+      "mcUrl": "https://www.metacritic.com/movie/black-bag/"
     },
     {
       "id": "tt0947798",
@@ -1132,7 +1214,11 @@
       "awards": "Won 1 Oscar. 98 wins & 279 nominations total",
       "released": "2010-12-17",
       "poster": "posters/tt0947798.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 85,
+      "rtUrl": "https://www.rottentomatoes.com/m/black_swan_2010",
+      "mcScore": 79,
+      "mcUrl": "https://www.metacritic.com/movie/black-swan/"
     },
     {
       "id": "tt32536315",
@@ -1185,7 +1271,11 @@
       "awards": "Nominated for 2 Oscars. 17 wins & 74 nominations total",
       "released": "2025-10-24",
       "poster": "posters/tt32536315.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/m/blue_moon_2025",
+      "mcScore": 78,
+      "mcUrl": "https://www.metacritic.com/movie/blue-moon-2025/"
     },
     {
       "id": "tt12300742",
@@ -1237,7 +1327,11 @@
       "awards": "Nominated for 4 Oscars. 12 wins & 150 nominations total",
       "released": "2025-10-31",
       "poster": "posters/tt12300742.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 87,
+      "rtUrl": "https://www.rottentomatoes.com/m/bugonia",
+      "mcScore": 72,
+      "mcUrl": "https://www.metacritic.com/movie/bugonia/"
     },
     {
       "id": "tt0264464",
@@ -1290,7 +1384,11 @@
       "awards": "Nominated for 2 Oscars. 16 wins & 46 nominations total",
       "released": "2002-12-25",
       "poster": "posters/tt0264464.webp",
-      "top250Rank": 173
+      "top250Rank": 173,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/m/catch_me_if_you_can",
+      "mcScore": 75,
+      "mcUrl": "https://www.metacritic.com/movie/catch-me-if-you-can/"
     },
     {
       "id": "tt0317248",
@@ -1342,7 +1440,11 @@
       "awards": "Nominated for 4 Oscars. 76 wins & 50 nominations total",
       "released": "2004-02-13",
       "poster": "posters/tt0317248.webp",
-      "top250Rank": 26
+      "top250Rank": 26,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/m/city_of_god",
+      "mcScore": 79,
+      "mcUrl": "https://www.metacritic.com/movie/city-of-god/"
     },
     {
       "id": "tt17279496",
@@ -1393,7 +1495,11 @@
       "awards": "10 wins & 62 nominations total",
       "released": "2024-04-12",
       "poster": "posters/tt17279496.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 81,
+      "rtUrl": "https://www.rottentomatoes.com/m/civil_war_2024",
+      "mcScore": 75,
+      "mcUrl": "https://www.metacritic.com/movie/civil-war/"
     },
     {
       "id": "tt34890576",
@@ -1445,7 +1551,11 @@
       "awards": "1 nomination total",
       "released": "2026-10-23",
       "poster": "posters/tt34890576.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 77,
+      "rtUrl": "https://www.rottentomatoes.com/m/clayface",
+      "mcScore": 59,
+      "mcUrl": "https://www.metacritic.com/movie/clayface/"
     },
     {
       "id": "tt32430579",
@@ -1497,7 +1607,11 @@
       "awards": "1 win & 1 nomination total",
       "released": "2026-02-13",
       "poster": "posters/tt32430579.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 88,
+      "rtUrl": "https://www.rottentomatoes.com/m/crime_101_2026",
+      "mcScore": 68,
+      "mcUrl": "https://www.metacritic.com/movie/crime-101/"
     },
     {
       "id": "tt15181326",
@@ -1548,7 +1662,11 @@
       "awards": "3 wins & 3 nominations total",
       "released": "2026-01-16",
       "poster": "posters/tt15181326.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/m/dead_mans_wire",
+      "mcScore": 67,
+      "mcUrl": "https://www.metacritic.com/movie/dead-mans-wire/"
     },
     {
       "id": "tt6263850",
@@ -1601,7 +1719,11 @@
       "awards": "31 wins & 71 nominations total",
       "released": "2024-07-26",
       "poster": "posters/tt6263850.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 77,
+      "rtUrl": "https://www.rottentomatoes.com/m/deadpool_and_wolverine",
+      "mcScore": 56,
+      "mcUrl": "https://www.metacritic.com/movie/deadpool-wolverine/"
     },
     {
       "id": "tt9362736",
@@ -1653,7 +1775,11 @@
       "awards": "Nominated for 1 BAFTA Award. 7 wins & 50 nominations total",
       "released": "2025-11-07",
       "poster": "posters/tt9362736.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 74,
+      "rtUrl": "https://www.rottentomatoes.com/m/die_my_love_2025",
+      "mcScore": 72,
+      "mcUrl": "https://www.metacritic.com/movie/die-my-love/"
     },
     {
       "id": "tt15047880",
@@ -1705,7 +1831,11 @@
       "awards": "4 wins & 32 nominations total",
       "released": "2026-06-12",
       "poster": "posters/tt15047880.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 79,
+      "rtUrl": "https://www.rottentomatoes.com/m/disclosure_day",
+      "mcScore": 74,
+      "mcUrl": "https://www.metacritic.com/movie/disclosure-day/"
     },
     {
       "id": "tt1853728",
@@ -1755,7 +1885,11 @@
       "awards": "Won 2 Oscars. 58 wins & 158 nominations total",
       "released": "2012-12-25",
       "poster": "posters/tt1853728.webp",
-      "top250Rank": 50
+      "top250Rank": 50,
+      "rtScore": 87,
+      "rtUrl": "https://www.rottentomatoes.com/m/django_unchained_2012",
+      "mcScore": 81,
+      "mcUrl": "https://www.metacritic.com/movie/django-unchained/"
     },
     {
       "id": "tt11286314",
@@ -1807,7 +1941,11 @@
       "awards": "Nominated for 4 Oscars. 25 wins & 100 nominations total",
       "released": "2021-12-24",
       "poster": "posters/tt11286314.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 56,
+      "rtUrl": "https://www.rottentomatoes.com/m/dont_look_up_2021",
+      "mcScore": 49,
+      "mcUrl": "https://www.metacritic.com/movie/dont-look-up/"
     },
     {
       "id": "tt0363163",
@@ -1862,7 +2000,11 @@
       "awards": "Nominated for 1 Oscar. 22 wins & 34 nominations total",
       "released": "2005-04-08",
       "poster": "posters/tt0363163.webp",
-      "top250Rank": 130
+      "top250Rank": 130,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/m/downfall",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/downfall/"
     },
     {
       "id": "tt31710990",
@@ -1910,7 +2052,11 @@
       "writer": [],
       "awards": "6 nominations total",
       "poster": "posters/tt31710990.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 52,
+      "rtUrl": "https://www.rottentomatoes.com/m/dreams_2025",
+      "mcScore": 61,
+      "mcUrl": "https://www.metacritic.com/movie/dreams/"
     },
     {
       "id": "tt15239678",
@@ -1963,7 +2109,11 @@
       "awards": "Won 2 Oscars. 126 wins & 375 nominations total",
       "released": "2024-03-01",
       "poster": "posters/tt15239678.webp",
-      "top250Rank": 60
+      "top250Rank": 60,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/m/dune_part_two",
+      "mcScore": 79,
+      "mcUrl": "https://www.metacritic.com/movie/dune-part-two/"
     },
     {
       "id": "tt23149780",
@@ -2015,7 +2165,11 @@
       "awards": "1 nomination total",
       "released": "2025-08-22",
       "poster": "posters/tt23149780.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 58,
+      "rtUrl": "https://www.rottentomatoes.com/m/eden_2024_2",
+      "mcScore": 58,
+      "mcUrl": "https://www.metacritic.com/movie/eden-2024/"
     },
     {
       "id": "tt0338013",
@@ -2068,7 +2222,11 @@
       "awards": "Won 1 Oscar. 73 wins & 111 nominations total",
       "released": "2004-03-19",
       "poster": "posters/tt0338013.webp",
-      "top250Rank": 100
+      "top250Rank": 100,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/eternal_sunshine_of_the_spotless_mind",
+      "mcScore": 89,
+      "mcUrl": "https://www.metacritic.com/movie/eternal-sunshine-of-the-spotless-mind/"
     },
     {
       "id": "tt6710474",
@@ -2121,7 +2279,11 @@
       "awards": "Won 7 Oscars. 408 wins & 382 nominations total",
       "released": "2022-04-08",
       "poster": "posters/tt6710474.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/everything_everywhere_all_at_once",
+      "mcScore": 81,
+      "mcUrl": "https://www.metacritic.com/movie/everything-everywhere-all-at-once/"
     },
     {
       "id": "tt0120663",
@@ -2174,7 +2336,11 @@
       "awards": "12 wins & 30 nominations total",
       "released": "1999-07-16",
       "poster": "posters/tt0120663.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 79,
+      "rtUrl": "https://www.rottentomatoes.com/m/eyes_wide_shut",
+      "mcScore": 69,
+      "mcUrl": "https://www.metacritic.com/movie/eyes-wide-shut/"
     },
     {
       "id": "tt16311594",
@@ -2225,7 +2391,11 @@
       "awards": "Won 1 Oscar. 34 wins & 134 nominations total",
       "released": "2025-06-27",
       "poster": "posters/tt16311594.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 82,
+      "rtUrl": "https://www.rottentomatoes.com/m/f1_the_movie",
+      "mcScore": 68,
+      "mcUrl": "https://www.metacritic.com/movie/f1-the-movie/"
     },
     {
       "id": "tt4465564",
@@ -2279,7 +2449,11 @@
       "awards": "3 wins & 13 nominations total",
       "released": "2017-02-10",
       "poster": "posters/tt4465564.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 11,
+      "rtUrl": "https://www.rottentomatoes.com/m/fifty_shades_darker",
+      "mcScore": 33,
+      "mcUrl": "https://www.metacritic.com/movie/fifty-shades-darker/"
     },
     {
       "id": "tt4477536",
@@ -2333,7 +2507,11 @@
       "awards": "6 wins & 10 nominations total",
       "released": "2018-02-09",
       "poster": "posters/tt4477536.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 11,
+      "rtUrl": "https://www.rottentomatoes.com/m/fifty_shades_freed",
+      "mcScore": 31,
+      "mcUrl": "https://www.metacritic.com/movie/fifty-shades-freed/"
     },
     {
       "id": "tt2322441",
@@ -2387,7 +2565,11 @@
       "awards": "Nominated for 1 Oscar. 9 wins & 30 nominations total",
       "released": "2015-02-13",
       "poster": "posters/tt2322441.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 25,
+      "rtUrl": "https://www.rottentomatoes.com/m/fifty_shades_of_grey",
+      "mcScore": 46,
+      "mcUrl": "https://www.metacritic.com/movie/fifty-shades-of-grey/"
     },
     {
       "id": "tt0137523",
@@ -2441,7 +2623,11 @@
       "awards": "Nominated for 1 Oscar. 12 wins & 38 nominations total",
       "released": "1999-10-15",
       "poster": "posters/tt0137523.jpg",
-      "top250Rank": 14
+      "top250Rank": 14,
+      "rtScore": 81,
+      "rtUrl": "https://www.rottentomatoes.com/m/fight_club",
+      "mcScore": 67,
+      "mcUrl": "https://www.metacritic.com/movie/fight-club/"
     },
     {
       "id": "tt35410859",
@@ -2491,7 +2677,11 @@
       "awards": "5 wins & 32 nominations total",
       "released": "2026-10-23",
       "poster": "posters/tt35410859.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/m/fjord",
+      "mcScore": 78,
+      "mcUrl": "https://www.metacritic.com/movie/fjord/"
     },
     {
       "id": "tt0109830",
@@ -2542,7 +2732,11 @@
       "awards": "Won 6 Oscars. 51 wins & 74 nominations total",
       "released": "1994-07-06",
       "poster": "posters/tt0109830.webp",
-      "top250Rank": 12
+      "top250Rank": 12,
+      "rtScore": 75,
+      "rtUrl": "https://www.rottentomatoes.com/m/forrest_gump",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/forrest-gump/"
     },
     {
       "id": "tt1312221",
@@ -2594,7 +2788,11 @@
       "awards": "Won 3 Oscars. 93 wins & 285 nominations total",
       "released": "2025-11-07",
       "poster": "posters/tt1312221.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 85,
+      "rtUrl": "https://www.rottentomatoes.com/m/frankenstein_2025",
+      "mcScore": 78,
+      "mcUrl": "https://www.metacritic.com/movie/frankenstein-2025/"
     },
     {
       "id": "tt12037194",
@@ -2646,7 +2844,11 @@
       "awards": "29 wins & 129 nominations total",
       "released": "2024-05-24",
       "poster": "posters/tt12037194.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/m/furiosa_a_mad_max_saga",
+      "mcScore": 79,
+      "mcUrl": "https://www.metacritic.com/movie/furiosa-a-mad-max-saga/"
     },
     {
       "id": "tt11564570",
@@ -2697,7 +2899,11 @@
       "awards": "Nominated for 1 Oscar. 53 wins & 140 nominations total",
       "released": "2022-12-23",
       "poster": "posters/tt11564570.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/m/glass_onion_a_knives_out_mystery",
+      "mcScore": 81,
+      "mcUrl": "https://www.metacritic.com/movie/glass-onion-a-knives-out-mystery/"
     },
     {
       "id": "tt2267998",
@@ -2748,7 +2954,11 @@
       "awards": "Nominated for 1 Oscar. 65 wins & 192 nominations total",
       "released": "2014-10-03",
       "poster": "posters/tt2267998.webp",
-      "top250Rank": 205
+      "top250Rank": 205,
+      "rtScore": 88,
+      "rtUrl": "https://www.rottentomatoes.com/m/gone_girl",
+      "mcScore": 79,
+      "mcUrl": "https://www.metacritic.com/movie/gone-girl/"
     },
     {
       "id": "tt1341338",
@@ -2799,7 +3009,11 @@
       "awards": "2 wins & 3 nominations total",
       "released": "2026-02-13",
       "poster": "posters/tt1341338.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 82,
+      "rtUrl": "https://www.rottentomatoes.com/m/good_luck_have_fun_dont_die",
+      "mcScore": 66,
+      "mcUrl": "https://www.metacritic.com/movie/good-luck-have-fun-dont-die/"
     },
     {
       "id": "tt0119217",
@@ -2850,7 +3064,11 @@
       "awards": "Won 2 Oscars. 25 wins & 61 nominations total",
       "released": "1998-01-09",
       "poster": "posters/tt0119217.jpg",
-      "top250Rank": 73
+      "top250Rank": 73,
+      "rtScore": 97,
+      "rtUrl": "https://www.rottentomatoes.com/m/good_will_hunting",
+      "mcScore": 71,
+      "mcUrl": "https://www.metacritic.com/movie/good-will-hunting/"
     },
     {
       "id": "tt0099685",
@@ -2904,7 +3122,11 @@
       "awards": "Won 1 Oscar. 44 wins & 38 nominations total",
       "released": "1990-09-21",
       "poster": "posters/tt0099685.webp",
-      "top250Rank": 18
+      "top250Rank": 18,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/1032176-goodfellas",
+      "mcScore": 92,
+      "mcUrl": "https://www.metacritic.com/movie/goodfellas/"
     },
     {
       "id": "tt0095327",
@@ -2956,7 +3178,11 @@
       "awards": "3 wins & 1 nomination total",
       "released": "1989-07-26",
       "poster": "posters/tt0095327.jpg",
-      "top250Rank": 36
+      "top250Rank": 36,
+      "rtScore": 100,
+      "rtUrl": "https://www.rottentomatoes.com/m/grave_of_the_fireflies",
+      "mcScore": 94,
+      "mcUrl": "https://www.metacritic.com/movie/grave-of-the-fireflies/"
     },
     {
       "id": "tt14905854",
@@ -3008,7 +3234,11 @@
       "awards": "Won 1 Oscar. 99 wins & 328 nominations total",
       "released": "2025-12-05",
       "poster": "posters/tt14905854.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 86,
+      "rtUrl": "https://www.rottentomatoes.com/m/hamnet",
+      "mcScore": 84,
+      "mcUrl": "https://www.metacritic.com/movie/hamnet/"
     },
     {
       "id": "tt0295297",
@@ -3062,7 +3292,11 @@
       "awards": "Won 1 BAFTA Award. 14 wins & 50 nominations total",
       "released": "2002-11-15",
       "poster": "posters/tt0295297.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 82,
+      "rtUrl": "https://www.rottentomatoes.com/m/harry_potter_and_the_chamber_of_secrets",
+      "mcScore": 63,
+      "mcUrl": "https://www.metacritic.com/movie/harry-potter-and-the-chamber-of-secrets/"
     },
     {
       "id": "tt0926084",
@@ -3114,7 +3348,11 @@
       "awards": "Nominated for 2 Oscars. 16 wins & 55 nominations total",
       "released": "2010-11-19",
       "poster": "posters/tt0926084.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 77,
+      "rtUrl": "https://www.rottentomatoes.com/m/harry_potter_and_the_deathly_hallows_part_1",
+      "mcScore": 65,
+      "mcUrl": "https://www.metacritic.com/movie/harry-potter-and-the-deathly-hallows-part-i/"
     },
     {
       "id": "tt1201607",
@@ -3166,7 +3404,11 @@
       "awards": "Nominated for 3 Oscars. 50 wins & 96 nominations total",
       "released": "2011-07-15",
       "poster": "posters/tt1201607.webp",
-      "top250Rank": 177
+      "top250Rank": 177,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/m/harry_potter_and_the_deathly_hallows_part_2",
+      "mcScore": 85,
+      "mcUrl": "https://www.metacritic.com/movie/harry-potter-and-the-deathly-hallows-part-2/"
     },
     {
       "id": "tt0330373",
@@ -3218,7 +3460,11 @@
       "awards": "Nominated for 1 Oscar. 13 wins & 48 nominations total",
       "released": "2005-11-18",
       "poster": "posters/tt0330373.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 88,
+      "rtUrl": "https://www.rottentomatoes.com/m/harry_potter_and_the_goblet_of_fire",
+      "mcScore": 81,
+      "mcUrl": "https://www.metacritic.com/movie/harry-potter-and-the-goblet-of-fire/"
     },
     {
       "id": "tt0417741",
@@ -3270,7 +3516,11 @@
       "awards": "Nominated for 1 Oscar. 9 wins & 39 nominations total",
       "released": "2009-07-15",
       "poster": "posters/tt0417741.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 83,
+      "rtUrl": "https://www.rottentomatoes.com/m/harry_potter_and_the_half_blood_prince",
+      "mcScore": 78,
+      "mcUrl": "https://www.metacritic.com/movie/harry-potter-and-the-half-blood-prince/"
     },
     {
       "id": "tt0373889",
@@ -3322,7 +3572,11 @@
       "awards": "Nominated for 2 BAFTA Awards. 17 wins & 50 nominations total",
       "released": "2007-07-11",
       "poster": "posters/tt0373889.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 78,
+      "rtUrl": "https://www.rottentomatoes.com/m/harry_potter_and_the_order_of_the_phoenix",
+      "mcScore": 71,
+      "mcUrl": "https://www.metacritic.com/movie/harry-potter-and-the-order-of-the-phoenix/"
     },
     {
       "id": "tt0304141",
@@ -3376,7 +3630,11 @@
       "awards": "Nominated for 2 Oscars. 17 wins & 56 nominations total",
       "released": "2004-06-04",
       "poster": "posters/tt0304141.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/m/harry_potter_and_the_prisoner_of_azkaban",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/harry-potter-and-the-prisoner-of-azkaban/"
     },
     {
       "id": "tt0241527",
@@ -3430,7 +3688,11 @@
       "awards": "Nominated for 3 Oscars. 20 wins & 75 nominations total",
       "released": "2001-11-16",
       "poster": "posters/tt0241527.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 80,
+      "rtUrl": "https://www.rottentomatoes.com/m/harry_potter_and_the_sorcerers_stone",
+      "mcScore": 65,
+      "mcUrl": "https://www.metacritic.com/movie/harry-potter-and-the-sorcerers-stone/"
     },
     {
       "id": "tt7526136",
@@ -3481,7 +3743,11 @@
       "awards": "1 nomination total",
       "released": "2026-09-25",
       "poster": "posters/tt7526136.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 84,
+      "rtUrl": "https://www.rottentomatoes.com/m/heart_of_the_beast",
+      "mcScore": 66,
+      "mcUrl": "https://www.metacritic.com/movie/heart-of-the-beast/"
     },
     {
       "id": "tt20215968",
@@ -3534,7 +3800,11 @@
       "awards": "6 wins & 19 nominations total",
       "released": "2024-06-07",
       "poster": "posters/tt20215968.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/hit_man_2023",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/hit-man/"
     },
     {
       "id": "tt26443616",
@@ -3587,7 +3857,11 @@
       "awards": "1 nomination total",
       "released": "2026-03-06",
       "poster": "posters/tt26443616.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/hoppers",
+      "mcScore": 73,
+      "mcUrl": "https://www.metacritic.com/movie/hoppers/"
     },
     {
       "id": "tt11995650",
@@ -3636,7 +3910,11 @@
       ],
       "released": "2026-11-20",
       "poster": "posters/tt11995650.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 87,
+      "rtUrl": "https://www.rottentomatoes.com/m/i_play_rocky",
+      "mcScore": 68,
+      "mcUrl": "https://www.metacritic.com/movie/i-play-rocky/"
     },
     {
       "id": "tt31514146",
@@ -3686,7 +3964,11 @@
       "awards": "Won 2 BAFTA Awards. 6 wins & 34 nominations total",
       "released": "2026-04-24",
       "poster": "posters/tt31514146.jpg",
-      "top250Rank": 114
+      "top250Rank": 114,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/m/i_swear_2025",
+      "mcScore": 70,
+      "mcUrl": "https://www.metacritic.com/movie/i-swear/"
     },
     {
       "id": "tt1333644",
@@ -3738,7 +4020,11 @@
       ],
       "released": "2025-12-11",
       "poster": "posters/tt1333644.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 28,
+      "rtUrl": "https://www.rottentomatoes.com/m/in_the_hand_of_dante",
+      "mcScore": 32,
+      "mcUrl": "https://www.metacritic.com/movie/in-the-hand-of-dante/"
     },
     {
       "id": "tt0107207",
@@ -3791,7 +4077,11 @@
       "awards": "Nominated for 7 Oscars. 7 wins & 41 nominations total",
       "released": "1994-02-25",
       "poster": "posters/tt0107207.jpg",
-      "top250Rank": 208
+      "top250Rank": 208,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/m/in_the_name_of_the_father",
+      "mcScore": 84,
+      "mcUrl": "https://www.metacritic.com/movie/in-the-name-of-the-father/"
     },
     {
       "id": "tt1375666",
@@ -3842,7 +4132,11 @@
       "awards": "Won 4 Oscars. 160 wins & 220 nominations total",
       "released": "2010-07-16",
       "poster": "posters/tt1375666.jpg",
-      "top250Rank": 13
+      "top250Rank": 13,
+      "rtScore": 86,
+      "rtUrl": "https://www.rottentomatoes.com/m/inception",
+      "mcScore": 74,
+      "mcUrl": "https://www.metacritic.com/movie/inception/"
     },
     {
       "id": "tt0278504",
@@ -3895,7 +4189,11 @@
       "awards": "1 win & 11 nominations total",
       "released": "2002-05-24",
       "poster": "posters/tt0278504.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/m/1114154-insomnia",
+      "mcScore": 78,
+      "mcUrl": "https://www.metacritic.com/movie/insomnia/"
     },
     {
       "id": "tt0816692",
@@ -3948,7 +4246,11 @@
       "awards": "Won 1 Oscar. 45 wins & 148 nominations total",
       "released": "2014-11-07",
       "poster": "posters/tt0816692.jpg",
-      "top250Rank": 17
+      "top250Rank": 17,
+      "rtScore": 73,
+      "rtUrl": "https://www.rottentomatoes.com/m/interstellar_2014",
+      "mcScore": 74,
+      "mcUrl": "https://www.metacritic.com/movie/interstellar/"
     },
     {
       "id": "tt6019206",
@@ -4000,7 +4302,11 @@
       "awards": ". See the Top 250 movies as rated by IMDb users",
       "released": "2025-12-05",
       "poster": "posters/tt6019206.webp",
-      "top250Rank": 34
+      "top250Rank": 34,
+      "rtScore": 100,
+      "rtUrl": "https://www.rottentomatoes.com/m/kill_bill_the_whole_bloody_affair",
+      "mcScore": 95,
+      "mcUrl": "https://www.metacritic.com/movie/kill-bill-the-whole-bloody-affair/"
     },
     {
       "id": "tt5537002",
@@ -4053,7 +4359,11 @@
       "awards": "Nominated for 10 Oscars. 142 wins & 427 nominations total",
       "released": "2023-10-20",
       "poster": "posters/tt5537002.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/killers_of_the_flower_moon",
+      "mcScore": 89,
+      "mcUrl": "https://www.metacritic.com/movie/killers-of-the-flower-moon/"
     },
     {
       "id": "tt8946378",
@@ -4104,7 +4414,11 @@
       "awards": "Nominated for 1 Oscar. 52 wins & 114 nominations total",
       "released": "2019-11-27",
       "poster": "posters/tt8946378.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 97,
+      "rtUrl": "https://www.rottentomatoes.com/m/knives_out",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/knives-out/"
     },
     {
       "id": "tt35511966",
@@ -4158,7 +4472,11 @@
       "awards": "4 wins & 6 nominations total",
       "released": "2026-12-02",
       "poster": "posters/tt35511966.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 87,
+      "rtUrl": "https://www.rottentomatoes.com/m/la_bola_negra",
+      "mcScore": 77,
+      "mcUrl": "https://www.metacritic.com/movie/la-bola-negra/"
     },
     {
       "id": "tt32204858",
@@ -4208,7 +4526,11 @@
       "awards": "9 wins & 8 nominations total",
       "released": "2025-02-27",
       "poster": "posters/tt32204858.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 97,
+      "rtUrl": "https://www.rottentomatoes.com/m/late_shift_2025",
+      "mcScore": 69,
+      "mcUrl": "https://www.metacritic.com/movie/late-shift/"
     },
     {
       "id": "tt19653180",
@@ -4258,7 +4580,11 @@
       "awards": "4 wins & 5 nominations total",
       "released": "2022-08-24",
       "poster": "posters/tt19653180.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": null,
+      "rtUrl": null,
+      "mcScore": null,
+      "mcUrl": null
     },
     {
       "id": "tt0118799",
@@ -4310,7 +4636,11 @@
       "awards": "Won 3 Oscars. 72 wins & 52 nominations total",
       "released": "1997-12-20",
       "poster": "posters/tt0118799.webp",
-      "top250Rank": 27
+      "top250Rank": 27,
+      "rtScore": 82,
+      "rtUrl": "https://www.rottentomatoes.com/m/1084398-life_is_beautiful",
+      "mcScore": 58,
+      "mcUrl": "https://www.metacritic.com/movie/life-is-beautiful/"
     },
     {
       "id": "tt0110413",
@@ -4364,7 +4694,11 @@
       "awards": "5 wins & 16 nominations total",
       "released": "1994-11-18",
       "poster": "posters/tt0110413.webp",
-      "top250Rank": 46
+      "top250Rank": 46,
+      "rtScore": 75,
+      "rtUrl": "https://www.rottentomatoes.com/m/leon_the_professional",
+      "mcScore": 64,
+      "mcUrl": "https://www.metacritic.com/movie/the-professional/"
     },
     {
       "id": "tt32916440",
@@ -4416,7 +4750,11 @@
       "awards": "Nominated for 9 Oscars. 44 wins & 302 nominations total",
       "released": "2025-12-25",
       "poster": "posters/tt32916440.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/marty_supreme",
+      "mcScore": 89,
+      "mcUrl": "https://www.metacritic.com/movie/marty-supreme/"
     },
     {
       "id": "tt13651794",
@@ -4467,7 +4805,11 @@
       "awards": "Nominated for 1 Oscar. 44 wins & 185 nominations total",
       "released": "2023-12-01",
       "poster": "posters/tt13651794.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/m/may_december",
+      "mcScore": 86,
+      "mcUrl": "https://www.metacritic.com/movie/may-december/"
     },
     {
       "id": "tt28014327",
@@ -4519,7 +4861,11 @@
       ],
       "released": "2026-09-04",
       "poster": "posters/tt28014327.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 82,
+      "rtUrl": "https://www.rottentomatoes.com/m/mayday_2026",
+      "mcScore": 60,
+      "mcUrl": "https://www.metacritic.com/movie/mayday-2026/"
     },
     {
       "id": "tt11378946",
@@ -4570,7 +4916,11 @@
       "awards": "16 wins & 22 nominations total",
       "released": "2026-04-24",
       "poster": "posters/tt11378946.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 37,
+      "rtUrl": "https://www.rottentomatoes.com/m/michael",
+      "mcScore": 39,
+      "mcUrl": "https://www.metacritic.com/movie/michael-2026/"
     },
     {
       "id": "tt0405159",
@@ -4621,7 +4971,11 @@
       "awards": "Won 4 Oscars. 68 wins & 86 nominations total",
       "released": "2005-01-28",
       "poster": "posters/tt0405159.webp",
-      "top250Rank": 191
+      "top250Rank": 191,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/m/million_dollar_baby",
+      "mcScore": 86,
+      "mcUrl": "https://www.metacritic.com/movie/million-dollar-baby/"
     },
     {
       "id": "tt9603208",
@@ -4676,7 +5030,11 @@
       "awards": "40 wins & 44 nominations total",
       "released": "2025-05-23",
       "poster": "posters/tt9603208.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 80,
+      "rtUrl": "https://www.rottentomatoes.com/m/mission_impossible_the_final_reckoning",
+      "mcScore": 67,
+      "mcUrl": "https://www.metacritic.com/movie/mission-impossible-the-final-reckoning/"
     },
     {
       "id": "tt0485947",
@@ -4729,7 +5087,11 @@
       "awards": "17 wins & 7 nominations total",
       "released": "2013-09-26",
       "poster": "posters/tt0485947.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 65,
+      "rtUrl": "https://www.rottentomatoes.com/m/mr_nobody",
+      "mcScore": 63,
+      "mcUrl": "https://www.metacritic.com/movie/mr-nobody/"
     },
     {
       "id": "tt15671028",
@@ -4780,7 +5142,11 @@
       "awards": "1 win & 10 nominations total",
       "released": "2023-06-23",
       "poster": "posters/tt15671028.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 71,
+      "rtUrl": "https://www.rottentomatoes.com/m/no_hard_feelings_2023",
+      "mcScore": 59,
+      "mcUrl": "https://www.metacritic.com/movie/no-hard-feelings/"
     },
     {
       "id": "tt1527793",
@@ -4833,7 +5199,11 @@
       "awards": "23 wins & 109 nominations total",
       "released": "2026-01-16",
       "poster": "posters/tt1527793.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 97,
+      "rtUrl": "https://www.rottentomatoes.com/m/no_other_choice",
+      "mcScore": 86,
+      "mcUrl": "https://www.metacritic.com/movie/no-other-choice/"
     },
     {
       "id": "tt29567915",
@@ -4885,7 +5255,11 @@
       "awards": "4 wins & 20 nominations total",
       "released": "2025-11-07",
       "poster": "posters/tt29567915.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 72,
+      "rtUrl": "https://www.rottentomatoes.com/m/nuremberg_2025",
+      "mcScore": 61,
+      "mcUrl": "https://www.metacritic.com/movie/nuremberg/"
     },
     {
       "id": "tt37287335",
@@ -4935,7 +5309,11 @@
       "awards": "10 wins & 13 nominations total",
       "released": "2026-05-15",
       "poster": "posters/tt37287335.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/obsession_2025",
+      "mcScore": 77,
+      "mcUrl": "https://www.metacritic.com/movie/obsession-2025/"
     },
     {
       "id": "tt30144839",
@@ -4986,7 +5364,11 @@
       "awards": "Won 6 Oscars. 292 wins & 510 nominations total",
       "released": "2025-09-26",
       "poster": "posters/tt30144839.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/one_battle_after_another",
+      "mcScore": 95,
+      "mcUrl": "https://www.metacritic.com/movie/one-battle-after-another/"
     },
     {
       "id": "tt0073486",
@@ -5037,7 +5419,11 @@
       "awards": "Won 5 Oscars. 38 wins & 15 nominations total",
       "released": "1975-11-21",
       "poster": "posters/tt0073486.webp",
-      "top250Rank": 19
+      "top250Rank": 19,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/m/one_flew_over_the_cuckoos_nest",
+      "mcScore": 84,
+      "mcUrl": "https://www.metacritic.com/movie/one-flew-over-the-cuckoos-nest/"
     },
     {
       "id": "tt15398776",
@@ -5090,7 +5476,11 @@
       "awards": "Won 7 Oscars. 370 wins & 378 nominations total",
       "released": "2023-07-21",
       "poster": "posters/tt15398776.webp",
-      "top250Rank": 138
+      "top250Rank": 138,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/oppenheimer_2023",
+      "mcScore": 90,
+      "mcUrl": "https://www.metacritic.com/movie/oppenheimer/"
     },
     {
       "id": "tt36589928",
@@ -5142,7 +5532,11 @@
       "awards": "2 nominations total",
       "released": "2026-06-01",
       "poster": "posters/tt36589928.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/our_hero_balthazar",
+      "mcScore": null,
+      "mcUrl": null
     },
     {
       "id": "tt34385689",
@@ -5193,7 +5587,11 @@
       "awards": "1 win & 3 nominations total",
       "released": "2026-11-20",
       "poster": "posters/tt34385689.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 87,
+      "rtUrl": "https://www.rottentomatoes.com/m/paper_tiger",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/paper-tiger-2026/"
     },
     {
       "id": "tt6751668",
@@ -5244,7 +5642,11 @@
       "awards": "Won 4 Oscars. 309 wins & 261 nominations total",
       "released": "2019-11-08",
       "poster": "posters/tt6751668.jpg",
-      "top250Rank": 35
+      "top250Rank": 35,
+      "rtScore": 99,
+      "rtUrl": "https://www.rottentomatoes.com/m/parasite_2019",
+      "mcScore": 97,
+      "mcUrl": "https://www.metacritic.com/movie/parasite/"
     },
     {
       "id": "tt15574124",
@@ -5295,7 +5697,11 @@
       "awards": "1 win & 5 nominations total",
       "released": "2026-03-20",
       "poster": "posters/tt15574124.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/m/peaky_blinders_the_immortal_man",
+      "mcScore": 59,
+      "mcUrl": "https://www.metacritic.com/movie/peaky-blinders-the-immortal-man/"
     },
     {
       "id": "tt14230458",
@@ -5347,7 +5753,11 @@
       "awards": "Won 4 Oscars. 121 wins & 427 nominations total",
       "released": "2023-12-22",
       "poster": "posters/tt14230458.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/m/poor_things",
+      "mcScore": 88,
+      "mcUrl": "https://www.metacritic.com/movie/poor-things/"
     },
     {
       "id": "tt37803364",
@@ -5398,7 +5808,11 @@
       "awards": "2 nominations total",
       "released": "2026-11-06",
       "poster": "posters/tt37803364.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/possible_love",
+      "mcScore": 95,
+      "mcUrl": "https://www.metacritic.com/movie/possible-love/"
     },
     {
       "id": "tt31227572",
@@ -5451,7 +5865,11 @@
       "awards": "5 wins & 27 nominations total",
       "released": "2025-11-07",
       "poster": "posters/tt31227572.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 86,
+      "rtUrl": "https://www.rottentomatoes.com/m/predator_badlands",
+      "mcScore": 71,
+      "mcUrl": "https://www.metacritic.com/movie/predator-badlands/"
     },
     {
       "id": "tt12042730",
@@ -5506,7 +5924,11 @@
       "awards": "26 wins & 141 nominations total",
       "released": "2026-03-20",
       "poster": "posters/tt12042730.jpg",
-      "top250Rank": 163
+      "top250Rank": 163,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/project_hail_mary",
+      "mcScore": 77,
+      "mcUrl": "https://www.metacritic.com/movie/project-hail-mary/"
     },
     {
       "id": "tt0110912",
@@ -5560,7 +5982,11 @@
       "awards": "Won 1 Oscar. 69 wins & 73 nominations total",
       "released": "1994-10-14",
       "poster": "posters/tt0110912.webp",
-      "top250Rank": 9
+      "top250Rank": 9,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/m/pulp_fiction",
+      "mcScore": 95,
+      "mcUrl": "https://www.metacritic.com/movie/pulp-fiction/"
     },
     {
       "id": "tt0095953",
@@ -5612,7 +6038,11 @@
       "awards": "Won 4 Oscars. 27 wins & 27 nominations total",
       "released": "1988-12-16",
       "poster": "posters/tt0095953.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 88,
+      "rtUrl": "https://www.rottentomatoes.com/m/rain_man",
+      "mcScore": 65,
+      "mcUrl": "https://www.metacritic.com/movie/rain-man/"
     },
     {
       "id": "tt35538033",
@@ -5663,7 +6093,11 @@
       ],
       "released": "2026-09-18",
       "poster": "posters/tt35538033.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/m/resident_evil_2026",
+      "mcScore": 79,
+      "mcUrl": "https://www.metacritic.com/movie/resident-evil-2026/"
     },
     {
       "id": "tt17351924",
@@ -5713,7 +6147,11 @@
       "awards": "Nominated for 5 BAFTA Awards. 18 wins & 110 nominations total",
       "released": "2023-12-22",
       "poster": "posters/tt17351924.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 72,
+      "rtUrl": "https://www.rottentomatoes.com/m/saltburn",
+      "mcScore": 61,
+      "mcUrl": "https://www.metacritic.com/movie/saltburn/"
     },
     {
       "id": "tt0120815",
@@ -5763,7 +6201,11 @@
       "awards": "Won 5 Oscars. 79 wins & 75 nominations total",
       "released": "1998-07-24",
       "poster": "posters/tt0120815.webp",
-      "top250Rank": 23
+      "top250Rank": 23,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/saving_private_ryan",
+      "mcScore": 91,
+      "mcUrl": "https://www.metacritic.com/movie/saving-private-ryan/"
     },
     {
       "id": "tt0086250",
@@ -5817,7 +6259,11 @@
       "awards": "1 win & 9 nominations total",
       "released": "1983-12-09",
       "poster": "posters/tt0086250.webp",
-      "top250Rank": 104
+      "top250Rank": 104,
+      "rtScore": 78,
+      "rtUrl": "https://www.rottentomatoes.com/m/scarface",
+      "mcScore": 65,
+      "mcUrl": "https://www.metacritic.com/movie/scarface/"
     },
     {
       "id": "tt0108052",
@@ -5869,7 +6315,11 @@
       "awards": "Won 7 Oscars. 91 wins & 49 nominations total",
       "released": "1994-02-04",
       "poster": "posters/tt0108052.webp",
-      "top250Rank": 7
+      "top250Rank": 7,
+      "rtScore": 98,
+      "rtUrl": "https://www.rottentomatoes.com/m/schindlers_list",
+      "mcScore": 95,
+      "mcUrl": "https://www.metacritic.com/movie/schindlers-list/"
     },
     {
       "id": "tt8036976",
@@ -5921,7 +6371,11 @@
       "awards": "8 nominations total",
       "released": "2026-01-30",
       "poster": "posters/tt8036976.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/m/send_help",
+      "mcScore": 75,
+      "mcUrl": "https://www.metacritic.com/movie/send-help/"
     },
     {
       "id": "tt27714581",
@@ -5971,7 +6425,11 @@
       "awards": "Won 1 Oscar. 84 wins & 314 nominations total",
       "released": "2025-08-20",
       "poster": "posters/tt27714581.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/sentimental_value",
+      "mcScore": 86,
+      "mcUrl": "https://www.metacritic.com/movie/sentimental-value/"
     },
     {
       "id": "tt0114369",
@@ -6022,7 +6480,11 @@
       "awards": "Nominated for 1 Oscar. 29 wins & 44 nominations total",
       "released": "1995-09-22",
       "poster": "posters/tt0114369.webp",
-      "top250Rank": 20
+      "top250Rank": 20,
+      "rtScore": 84,
+      "rtUrl": "https://www.rottentomatoes.com/m/seven",
+      "mcScore": 65,
+      "mcUrl": "https://www.metacritic.com/movie/seven/"
     },
     {
       "id": "tt1130884",
@@ -6075,7 +6537,11 @@
       "awards": "11 wins & 66 nominations total",
       "released": "2010-02-19",
       "poster": "posters/tt1130884.webp",
-      "top250Rank": 125
+      "top250Rank": 125,
+      "rtScore": 69,
+      "rtUrl": "https://www.rottentomatoes.com/m/1198124-shutter_island",
+      "mcScore": 63,
+      "mcUrl": "https://www.metacritic.com/movie/shutter-island/"
     },
     {
       "id": "tt27196021",
@@ -6125,7 +6591,11 @@
       "awards": "4 wins & 12 nominations total",
       "released": "2024-11-08",
       "poster": "posters/tt27196021.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/small_things_like_these",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/small-things-like-these/"
     },
     {
       "id": "tt22084616",
@@ -6177,7 +6647,11 @@
       "awards": "1 nomination total",
       "released": "2026-07-31",
       "poster": "posters/tt22084616.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/m/spider_man_brand_new_day",
+      "mcScore": 66,
+      "mcUrl": "https://www.metacritic.com/movie/spider-man-brand-new-day/"
     },
     {
       "id": "tt10872600",
@@ -6230,7 +6704,11 @@
       "awards": "Nominated for 1 Oscar. 36 wins & 72 nominations total",
       "released": "2021-12-17",
       "poster": "posters/tt10872600.jpg",
-      "top250Rank": 209
+      "top250Rank": 209,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/spider_man_no_way_home",
+      "mcScore": 71,
+      "mcUrl": "https://www.metacritic.com/movie/spider-man-no-way-home/"
     },
     {
       "id": "tt0245429",
@@ -6281,7 +6759,11 @@
       "awards": "Won 1 Oscar. 58 wins & 31 nominations total",
       "released": "2003-03-28",
       "poster": "posters/tt0245429.webp",
-      "top250Rank": 32
+      "top250Rank": 32,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/m/spirited_away",
+      "mcScore": 96,
+      "mcUrl": "https://www.metacritic.com/movie/spirited-away/"
     },
     {
       "id": "tt33247023",
@@ -6332,7 +6814,11 @@
       "awards": "1 win & 11 nominations total",
       "released": "2025-09-05",
       "poster": "posters/tt33247023.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 84,
+      "rtUrl": "https://www.rottentomatoes.com/m/splitsville_2025",
+      "mcScore": 73,
+      "mcUrl": "https://www.metacritic.com/movie/splitsville/"
     },
     {
       "id": "tt31723358",
@@ -6384,7 +6870,11 @@
       ],
       "released": "2025-09-30",
       "poster": "posters/tt31723358.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": null,
+      "rtUrl": null,
+      "mcScore": null,
+      "mcUrl": null
     },
     {
       "id": "tt35520315",
@@ -6433,7 +6923,11 @@
       "awards": "1 win total",
       "released": "2025-11-21",
       "poster": "posters/tt35520315.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 27,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_age_of_disclosure",
+      "mcScore": null,
+      "mcUrl": null
     },
     {
       "id": "tt8999762",
@@ -6483,7 +6977,11 @@
       "awards": "Won 3 Oscars. 140 wins & 362 nominations total",
       "released": "2025-01-24",
       "poster": "posters/tt8999762.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_brutalist",
+      "mcScore": 91,
+      "mcUrl": "https://www.metacritic.com/movie/the-brutalist/"
     },
     {
       "id": "tt0468569",
@@ -6535,7 +7033,11 @@
       "awards": "Won 2 Oscars. 164 wins & 165 nominations total",
       "released": "2008-07-18",
       "poster": "posters/tt0468569.webp",
-      "top250Rank": 3
+      "top250Rank": 3,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_dark_knight",
+      "mcScore": 85,
+      "mcUrl": "https://www.metacritic.com/movie/the-dark-knight/"
     },
     {
       "id": "tt1345836",
@@ -6587,7 +7089,11 @@
       "awards": "Nominated for 1 BAFTA Award. 45 wins & 104 nominations total",
       "released": "2012-07-20",
       "poster": "posters/tt1345836.webp",
-      "top250Rank": 77
+      "top250Rank": 77,
+      "rtScore": 87,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_dark_knight_rises",
+      "mcScore": 78,
+      "mcUrl": "https://www.metacritic.com/movie/the-dark-knight-rises/"
     },
     {
       "id": "tt0407887",
@@ -6640,7 +7146,11 @@
       "awards": "Won 4 Oscars. 100 wins & 141 nominations total",
       "released": "2006-10-06",
       "poster": "posters/tt0407887.jpg",
-      "top250Rank": 40
+      "top250Rank": 40,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/m/departed",
+      "mcScore": 85,
+      "mcUrl": "https://www.metacritic.com/movie/the-departed/"
     },
     {
       "id": "tt33071426",
@@ -6691,7 +7201,11 @@
       "awards": "8 nominations total",
       "released": "2026-04-03",
       "poster": "posters/tt33071426.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 76,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_drama",
+      "mcScore": 59,
+      "mcUrl": "https://www.metacritic.com/movie/the-drama/"
     },
     {
       "id": "tt27165187",
@@ -6741,7 +7255,11 @@
       ],
       "released": "2026-08-14",
       "poster": "posters/tt27165187.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 86,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_end_of_oak_street",
+      "mcScore": 69,
+      "mcUrl": "https://www.metacritic.com/movie/the-end-of-oak-street/"
     },
     {
       "id": "tt0070047",
@@ -6790,7 +7308,11 @@
       "awards": "Won 2 Oscars. 18 wins & 21 nominations total",
       "released": "1973-12-26",
       "poster": "posters/tt0070047.jpg",
-      "top250Rank": 238
+      "top250Rank": 238,
+      "rtScore": 78,
+      "rtUrl": "https://www.rottentomatoes.com/m/exorcist",
+      "mcScore": 83,
+      "mcUrl": "https://www.metacritic.com/movie/the-exorcist-1973/"
     },
     {
       "id": "tt1684562",
@@ -6842,7 +7364,11 @@
       "awards": "25 wins & 48 nominations total",
       "released": "2024-05-03",
       "poster": "posters/tt1684562.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 81,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_fall_guy_2024",
+      "mcScore": 73,
+      "mcUrl": "https://www.metacritic.com/movie/the-fall-guy/"
     },
     {
       "id": "tt10272386",
@@ -6893,7 +7419,11 @@
       "awards": "Won 2 Oscars. 39 wins & 171 nominations total",
       "released": "2021-02-26",
       "poster": "posters/tt10272386.webp",
-      "top250Rank": 145
+      "top250Rank": 145,
+      "rtScore": 98,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_father_2021",
+      "mcScore": 88,
+      "mcUrl": "https://www.metacritic.com/movie/the-father/"
     },
     {
       "id": "tt0119174",
@@ -6945,7 +7475,11 @@
       "awards": "1 nomination total",
       "released": "1997-09-12",
       "poster": "posters/tt0119174.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 78,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_game",
+      "mcScore": 63,
+      "mcUrl": "https://www.metacritic.com/movie/the-game/"
     },
     {
       "id": "tt0068646",
@@ -6998,7 +7532,11 @@
       "awards": "Won 3 Oscars. 31 wins & 31 nominations total",
       "released": "1972-03-24",
       "poster": "posters/tt0068646.webp",
-      "top250Rank": 2
+      "top250Rank": 2,
+      "rtScore": 97,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_godfather",
+      "mcScore": 100,
+      "mcUrl": "https://www.metacritic.com/movie/the-godfather/"
     },
     {
       "id": "tt0071562",
@@ -7051,7 +7589,11 @@
       "awards": "Won 6 Oscars. 17 wins & 21 nominations total",
       "released": "1974-12-18",
       "poster": "posters/tt0071562.jpg",
-      "top250Rank": 4
+      "top250Rank": 4,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/m/godfather_part_ii",
+      "mcScore": 90,
+      "mcUrl": "https://www.metacritic.com/movie/the-godfather-part-ii/"
     },
     {
       "id": "tt0060196",
@@ -7107,7 +7649,11 @@
       "awards": "2 wins & 5 nominations total",
       "released": "1967-12-29",
       "poster": "posters/tt0060196.jpg",
-      "top250Rank": 11
+      "top250Rank": 11,
+      "rtScore": 99,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_good_the_bad_and_the_ugly",
+      "mcScore": 90,
+      "mcUrl": "https://www.metacritic.com/movie/the-good-the-bad-and-the-ugly/"
     },
     {
       "id": "tt1343092",
@@ -7159,7 +7705,11 @@
       "awards": "Won 2 Oscars. 51 wins & 86 nominations total",
       "released": "2013-05-10",
       "poster": "posters/tt1343092.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 48,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_great_gatsby_2013",
+      "mcScore": 55,
+      "mcUrl": "https://www.metacritic.com/movie/the-great-gatsby/"
     },
     {
       "id": "tt0120689",
@@ -7211,7 +7761,11 @@
       "awards": "Nominated for 4 Oscars. 15 wins & 37 nominations total",
       "released": "1999-12-10",
       "poster": "posters/tt0120689.jpg",
-      "top250Rank": 25
+      "top250Rank": 25,
+      "rtScore": 78,
+      "rtUrl": "https://www.rottentomatoes.com/m/green_mile",
+      "mcScore": 61,
+      "mcUrl": "https://www.metacritic.com/movie/the-green-mile/"
     },
     {
       "id": "tt14849194",
@@ -7261,7 +7815,11 @@
       "awards": "Won 1 Oscar. 137 wins & 211 nominations total",
       "released": "2023-11-10",
       "poster": "posters/tt14849194.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 97,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_holdovers",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/the-holdovers/"
     },
     {
       "id": "tt27543632",
@@ -7313,7 +7871,11 @@
       "awards": "1 win & 11 nominations total",
       "released": "2025-12-19",
       "poster": "posters/tt27543632.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 74,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_housemaid_2025",
+      "mcScore": 65,
+      "mcUrl": "https://www.metacritic.com/movie/the-housemaid-2025/"
     },
     {
       "id": "tt14173636",
@@ -7368,7 +7930,11 @@
       "awards": "2 wins & 8 nominations total",
       "released": "2026-07-10",
       "poster": "posters/tt14173636.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_invite",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/the-invite/"
     },
     {
       "id": "tt10374610",
@@ -7419,7 +7985,11 @@
       "awards": "5 wins & 20 nominations total",
       "released": "2025-09-12",
       "poster": "posters/tt10374610.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 88,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_long_walk_2025",
+      "mcScore": 71,
+      "mcUrl": "https://www.metacritic.com/movie/the-long-walk-2025/"
     },
     {
       "id": "tt0120737",
@@ -7474,7 +8044,11 @@
       "awards": "Won 4 Oscars. 126 wins & 127 nominations total",
       "released": "2001-12-19",
       "poster": "posters/tt0120737.jpg",
-      "top250Rank": 8
+      "top250Rank": 8,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_fellowship_of_the_ring",
+      "mcScore": 92,
+      "mcUrl": "https://www.metacritic.com/movie/the-lord-of-the-rings-the-fellowship-of-the-ring/"
     },
     {
       "id": "tt0167260",
@@ -7529,7 +8103,11 @@
       "awards": "Won 11 Oscars. 215 wins & 124 nominations total",
       "released": "2003-12-17",
       "poster": "posters/tt0167260.webp",
-      "top250Rank": 5
+      "top250Rank": 5,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_return_of_the_king",
+      "mcScore": 94,
+      "mcUrl": "https://www.metacritic.com/movie/the-lord-of-the-rings-the-return-of-the-king/"
     },
     {
       "id": "tt0167261",
@@ -7584,7 +8162,11 @@
       "awards": "Won 2 Oscars. 132 wins & 139 nominations total",
       "released": "2002-12-18",
       "poster": "posters/tt0167261.webp",
-      "top250Rank": 10
+      "top250Rank": 10,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_two_towers",
+      "mcScore": 87,
+      "mcUrl": "https://www.metacritic.com/movie/the-lord-of-the-rings-the-two-towers/"
     },
     {
       "id": "tt0133093",
@@ -7638,7 +8220,11 @@
       "awards": "Won 4 Oscars. 42 wins & 52 nominations total",
       "released": "1999-03-31",
       "poster": "posters/tt0133093.webp",
-      "top250Rank": 16
+      "top250Rank": 16,
+      "rtScore": 83,
+      "rtUrl": "https://www.rottentomatoes.com/m/matrix",
+      "mcScore": 73,
+      "mcUrl": "https://www.metacritic.com/movie/the-matrix/"
     },
     {
       "id": "tt9764362",
@@ -7690,7 +8276,11 @@
       "awards": "2 wins & 68 nominations total",
       "released": "2022-11-18",
       "poster": "posters/tt9764362.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 88,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_menu",
+      "mcScore": 71,
+      "mcUrl": "https://www.metacritic.com/movie/the-menu/"
     },
     {
       "id": "tt33764258",
@@ -7744,7 +8334,11 @@
       "awards": "4 wins total",
       "released": "2026-07-17",
       "poster": "posters/tt33764258.jpg",
-      "top250Rank": 92
+      "top250Rank": 92,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_odyssey_2026",
+      "mcScore": 88,
+      "mcUrl": "https://www.metacritic.com/movie/the-odyssey-2026/"
     },
     {
       "id": "tt36482679",
@@ -7792,7 +8386,11 @@
       "writer": [],
       "released": "2026-01-27",
       "poster": "posters/tt36482679.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 97,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_only_living_pickpocket_in_new_york",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/the-only-living-pickpocket-in-new-york/"
     },
     {
       "id": "tt4364194",
@@ -7845,7 +8443,11 @@
       "awards": "21 wins & 16 nominations total",
       "released": "2019-08-23",
       "poster": "posters/tt4364194.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_peanut_butter_falcon",
+      "mcScore": 70,
+      "mcUrl": "https://www.metacritic.com/movie/the-peanut-butter-falcon/"
     },
     {
       "id": "tt0253474",
@@ -7899,7 +8501,11 @@
       "awards": "Won 3 Oscars. 57 wins & 74 nominations total",
       "released": "2003-03-28",
       "poster": "posters/tt0253474.webp",
-      "top250Rank": 33
+      "top250Rank": 33,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/pianist",
+      "mcScore": 85,
+      "mcUrl": "https://www.metacritic.com/movie/the-pianist/"
     },
     {
       "id": "tt0482571",
@@ -7952,7 +8558,11 @@
       "awards": "Nominated for 2 Oscars. 6 wins & 44 nominations total",
       "released": "2006-10-20",
       "poster": "posters/tt0482571.webp",
-      "top250Rank": 42
+      "top250Rank": 42,
+      "rtScore": 77,
+      "rtUrl": "https://www.rottentomatoes.com/m/prestige",
+      "mcScore": 66,
+      "mcUrl": "https://www.metacritic.com/movie/the-prestige/"
     },
     {
       "id": "tt27706593",
@@ -8003,7 +8613,11 @@
       "awards": "1 nomination total",
       "released": "2026-08-21",
       "poster": "posters/tt27706593.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 88,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_rivals_of_amziah_king",
+      "mcScore": 74,
+      "mcUrl": "https://www.metacritic.com/movie/the-rivals-of-amziah-king/"
     },
     {
       "id": "tt27847051",
@@ -8054,7 +8668,11 @@
       "awards": "Nominated for 4 Oscars. 108 wins & 173 nominations total",
       "released": "2025-11-06",
       "poster": "posters/tt27847051.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 98,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_secret_agent_2025",
+      "mcScore": 91,
+      "mcUrl": "https://www.metacritic.com/movie/the-secret-agent-2025/"
     },
     {
       "id": "tt0111161",
@@ -8106,7 +8724,11 @@
       "awards": "Nominated for 7 Oscars. 21 wins & 43 nominations total",
       "released": "1994-10-14",
       "poster": "posters/tt0111161.webp",
-      "top250Rank": 1
+      "top250Rank": 1,
+      "rtScore": 89,
+      "rtUrl": "https://www.rottentomatoes.com/m/shawshank_redemption",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/the-shawshank-redemption/"
     },
     {
       "id": "tt32565993",
@@ -8158,7 +8780,11 @@
       "awards": "1 win & 1 nomination total",
       "released": "2026-05-08",
       "poster": "posters/tt32565993.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_sheep_detectives",
+      "mcScore": 72,
+      "mcUrl": "https://www.metacritic.com/movie/the-sheep-detectives/"
     },
     {
       "id": "tt0102926",
@@ -8212,7 +8838,11 @@
       "awards": "Won 5 Oscars. 71 wins & 50 nominations total",
       "released": "1991-02-14",
       "poster": "posters/tt0102926.webp",
-      "top250Rank": 22
+      "top250Rank": 22,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/silence_of_the_lambs",
+      "mcScore": 86,
+      "mcUrl": "https://www.metacritic.com/movie/the-silence-of-the-lambs/"
     },
     {
       "id": "tt1285016",
@@ -8263,7 +8893,11 @@
       "awards": "Won 3 Oscars. 174 wins & 188 nominations total",
       "released": "2010-10-01",
       "poster": "posters/tt1285016.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/m/the-social-network",
+      "mcScore": 95,
+      "mcUrl": "https://www.metacritic.com/movie/the-social-network/"
     },
     {
       "id": "tt17526714",
@@ -8314,7 +8948,11 @@
       "awards": "Won 1 Oscar. 149 wins & 290 nominations total",
       "released": "2024-09-20",
       "poster": "posters/tt17526714.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 89,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_substance",
+      "mcScore": 78,
+      "mcUrl": "https://www.metacritic.com/movie/the-substance/"
     },
     {
       "id": "tt0362227",
@@ -8367,7 +9005,11 @@
       "awards": "7 wins & 8 nominations total",
       "released": "2004-06-18",
       "poster": "posters/tt0362227.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 62,
+      "rtUrl": "https://www.rottentomatoes.com/m/1133499-1133499-terminal",
+      "mcScore": 55,
+      "mcUrl": "https://www.metacritic.com/movie/the-terminal/"
     },
     {
       "id": "tt0120382",
@@ -8417,7 +9059,11 @@
       "awards": "Nominated for 3 Oscars. 42 wins & 69 nominations total",
       "released": "1998-06-05",
       "poster": "posters/tt0120382.webp",
-      "top250Rank": 123
+      "top250Rank": 123,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/truman_show",
+      "mcScore": 90,
+      "mcUrl": "https://www.metacritic.com/movie/the-truman-show/"
     },
     {
       "id": "tt11235772",
@@ -8468,7 +9114,11 @@
       "awards": "1 nomination total",
       "released": "2021-09-10",
       "poster": "posters/tt11235772.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 45,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_voyeurs_2021",
+      "mcScore": 54,
+      "mcUrl": "https://www.metacritic.com/movie/the-voyeurs/"
     },
     {
       "id": "tt29623480",
@@ -8520,7 +9170,11 @@
       "awards": "Nominated for 3 Oscars. 96 wins & 108 nominations total",
       "released": "2024-09-27",
       "poster": "posters/tt29623480.webp",
-      "top250Rank": 186
+      "top250Rank": 186,
+      "rtScore": 97,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_wild_robot",
+      "mcScore": 85,
+      "mcUrl": "https://www.metacritic.com/movie/the-wild-robot/"
     },
     {
       "id": "tt7160372",
@@ -8572,7 +9226,11 @@
       "awards": "Won 2 Oscars. 73 wins & 187 nominations total",
       "released": "2024-02-20",
       "poster": "posters/tt7160372.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_zone_of_interest",
+      "mcScore": 92,
+      "mcUrl": "https://www.metacritic.com/movie/the-zone-of-interest/"
     },
     {
       "id": "tt33095251",
@@ -8624,7 +9282,11 @@
       ],
       "released": "2026-08-21",
       "poster": "posters/tt33095251.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/m/tony_2026",
+      "mcScore": 75,
+      "mcUrl": "https://www.metacritic.com/movie/tony/"
     },
     {
       "id": "tt1745960",
@@ -8676,7 +9338,11 @@
       "awards": "Won 1 Oscar. 114 wins & 237 nominations total",
       "released": "2022-05-27",
       "poster": "posters/tt1745960.jpg",
-      "top250Rank": 154
+      "top250Rank": 154,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/m/top_gun_maverick",
+      "mcScore": 78,
+      "mcUrl": "https://www.metacritic.com/movie/top-gun-maverick/"
     },
     {
       "id": "tt29355505",
@@ -8729,7 +9395,11 @@
       "awards": "4 nominations total",
       "released": "2026-06-19",
       "poster": "posters/tt29355505.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/toy_story_5",
+      "mcScore": 73,
+      "mcUrl": "https://www.metacritic.com/movie/toy-story-5/"
     },
     {
       "id": "tt0434409",
@@ -8782,7 +9452,11 @@
       "awards": "7 wins & 29 nominations total",
       "released": "2006-03-17",
       "poster": "posters/tt0434409.webp",
-      "top250Rank": 175
+      "top250Rank": 175,
+      "rtScore": 73,
+      "rtUrl": "https://www.rottentomatoes.com/m/v_for_vendetta",
+      "mcScore": 62,
+      "mcUrl": "https://www.metacritic.com/movie/v-for-vendetta/"
     },
     {
       "id": "tt10375624",
@@ -8832,7 +9506,11 @@
       ],
       "released": "2026-06-19",
       "poster": "posters/tt10375624.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 88,
+      "rtUrl": "https://www.rottentomatoes.com/m/voicemails_for_isabelle",
+      "mcScore": 62,
+      "mcUrl": "https://www.metacritic.com/movie/voicemails-for-isabelle/"
     },
     {
       "id": "tt14364480",
@@ -8883,7 +9561,11 @@
       "awards": "8 wins & 57 nominations total",
       "released": "2025-12-12",
       "poster": "posters/tt14364480.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/m/wake_up_dead_man_a_knives_out_mystery",
+      "mcScore": 80,
+      "mcUrl": "https://www.metacritic.com/movie/wake-up-dead-man-a-knives-out-mystery/"
     },
     {
       "id": "tt27131358",
@@ -8933,7 +9615,11 @@
       "awards": "1 win & 4 nominations total",
       "released": "2024-10-18",
       "poster": "posters/tt27131358.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 79,
+      "rtUrl": "https://www.rottentomatoes.com/m/we_live_in_time",
+      "mcScore": 59,
+      "mcUrl": "https://www.metacritic.com/movie/we-live-in-time/"
     },
     {
       "id": "tt3011894",
@@ -8986,7 +9672,11 @@
       "awards": "Nominated for 1 Oscar. 50 wins & 58 nominations total",
       "released": "2014-08-21",
       "poster": "posters/tt3011894.jpg",
-      "top250Rank": 211
+      "top250Rank": 211,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/wild_tales",
+      "mcScore": 77,
+      "mcUrl": "https://www.metacritic.com/movie/wild-tales/"
     },
     {
       "id": "tt2056785",
@@ -9039,7 +9729,11 @@
       "awards": "1 win total",
       "released": "2026-10-23",
       "poster": "posters/tt2056785.jpg",
-      "top250Rank": 122
+      "top250Rank": 122,
+      "rtScore": 97,
+      "rtUrl": "https://www.rottentomatoes.com/m/wildwood",
+      "mcScore": 87,
+      "mcUrl": "https://www.metacritic.com/movie/wildwood/"
     },
     {
       "id": "tt45368240",
@@ -9087,7 +9781,11 @@
       "writer": [],
       "released": "2026-10-16",
       "poster": "posters/tt45368240.jpg",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/you_can_see_everything",
+      "mcScore": 97,
+      "mcUrl": "https://www.metacritic.com/movie/you-can-see-everything/"
     },
     {
       "id": "tt35856037",
@@ -9137,7 +9835,11 @@
       ],
       "released": "2026-09-25",
       "poster": "posters/tt35856037.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/your_mother_your_mother_your_mother",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/your-mother-your-mother-your-mother/"
     },
     {
       "id": "tt5311514",
@@ -9188,7 +9890,11 @@
       "awards": "17 wins & 28 nominations total",
       "released": "2017-04-07",
       "poster": "posters/tt5311514.webp",
-      "top250Rank": 79
+      "top250Rank": 79,
+      "rtScore": 98,
+      "rtUrl": "https://www.rottentomatoes.com/m/your_name_2017",
+      "mcScore": 81,
+      "mcUrl": "https://www.metacritic.com/movie/your-name/"
     },
     {
       "id": "tt26443597",
@@ -9240,7 +9946,11 @@
       "awards": "Nominated for 1 Oscar. 20 wins & 90 nominations total",
       "released": "2025-11-26",
       "poster": "posters/tt26443597.webp",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/m/zootopia_2",
+      "mcScore": 73,
+      "mcUrl": "https://www.metacritic.com/movie/zootopia-2/"
     }
   ],
   "series": [
@@ -9322,7 +10032,11 @@
       "isComplete": false,
       "poster": "posters/tt27497448.webp",
       "collection": "Game of Thrones Universe",
-      "top250Rank": 157
+      "top250Rank": 157,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/tv/a_knight_of_the_seven_kingdoms",
+      "mcScore": 75,
+      "mcUrl": "https://www.metacritic.com/tv/a-knight-of-the-seven-kingdoms/"
     },
     {
       "id": "tt31806037",
@@ -9399,7 +10113,11 @@
       "isComplete": true,
       "poster": "posters/tt31806037.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 97,
+      "rtUrl": "https://www.rottentomatoes.com/tv/adolescence",
+      "mcScore": 91,
+      "mcUrl": "https://www.metacritic.com/tv/adolescence/"
     },
     {
       "id": "tt13649112",
@@ -9477,7 +10195,11 @@
       "isComplete": true,
       "poster": "posters/tt13649112.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 99,
+      "rtUrl": "https://www.rottentomatoes.com/tv/baby_reindeer",
+      "mcScore": 88,
+      "mcUrl": "https://www.metacritic.com/tv/baby-reindeer/"
     },
     {
       "id": "tt0185906",
@@ -9559,7 +10281,11 @@
       "isComplete": true,
       "poster": "posters/tt0185906.jpg",
       "collection": null,
-      "top250Rank": 4
+      "top250Rank": 4,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/tv/band_of_brothers",
+      "mcScore": 87,
+      "mcUrl": "https://www.metacritic.com/tv/band-of-brothers/"
     },
     {
       "id": "tt2017109",
@@ -9699,7 +10425,11 @@
       "isComplete": true,
       "poster": "posters/tt2017109.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/tv/banshee",
+      "mcScore": 66,
+      "mcUrl": "https://www.metacritic.com/tv/banshee/"
     },
     {
       "id": "tt3032476",
@@ -9883,7 +10613,11 @@
       "isComplete": true,
       "poster": "posters/tt3032476.webp",
       "collection": "Breaking Bad Universe",
-      "top250Rank": 25
+      "top250Rank": 25,
+      "rtScore": 98,
+      "rtUrl": "https://www.rottentomatoes.com/tv/better_call_saul",
+      "mcScore": 86,
+      "mcUrl": "https://www.metacritic.com/tv/better-call-saul/"
     },
     {
       "id": "tt4301160",
@@ -9960,7 +10694,11 @@
       "isComplete": true,
       "poster": "posters/tt4301160.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 98,
+      "rtUrl": "https://www.rottentomatoes.com/tv/black_bird",
+      "mcScore": 80,
+      "mcUrl": "https://www.metacritic.com/tv/black-bird/"
     },
     {
       "id": "tt2085059",
@@ -10124,7 +10862,11 @@
       "isComplete": true,
       "poster": "posters/tt2085059.webp",
       "collection": null,
-      "top250Rank": 92
+      "top250Rank": 92,
+      "rtScore": 83,
+      "rtUrl": "https://www.rottentomatoes.com/tv/black_mirror",
+      "mcScore": 74,
+      "mcUrl": "https://www.metacritic.com/tv/black-mirror/"
     },
     {
       "id": "tt3398228",
@@ -10321,7 +11063,11 @@
       "isComplete": true,
       "poster": "posters/tt3398228.webp",
       "collection": null,
-      "top250Rank": 67
+      "top250Rank": 67,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/tv/bojack_horseman",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/tv/bojack-horseman/"
     },
     {
       "id": "tt0903747",
@@ -10494,7 +11240,11 @@
       "isComplete": true,
       "poster": "posters/tt0903747.jpg",
       "collection": "Breaking Bad Universe",
-      "top250Rank": 1
+      "top250Rank": 1,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/tv/breaking_bad",
+      "mcScore": 87,
+      "mcUrl": "https://www.metacritic.com/tv/breaking-bad/"
     },
     {
       "id": "tt7366338",
@@ -10570,7 +11320,11 @@
       "isComplete": true,
       "poster": "posters/tt7366338.jpg",
       "collection": null,
-      "top250Rank": 5
+      "top250Rank": 5,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/tv/chernobyl",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/tv/chernobyl/"
     },
     {
       "id": "tt2395695",
@@ -10653,7 +11407,11 @@
       "isComplete": false,
       "poster": "posters/tt2395695.webp",
       "collection": null,
-      "top250Rank": 10
+      "top250Rank": 10,
+      "rtScore": null,
+      "rtUrl": null,
+      "mcScore": 83,
+      "mcUrl": "https://www.metacritic.com/tv/cosmos-a-space-time-odyssey/"
     },
     {
       "id": "tt5753856",
@@ -10771,7 +11529,11 @@
       "isComplete": true,
       "poster": "posters/tt5753856.webp",
       "collection": null,
-      "top250Rank": 96
+      "top250Rank": 96,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/tv/dark",
+      "mcScore": 72,
+      "mcUrl": "https://www.metacritic.com/tv/dark/"
     },
     {
       "id": "tt19231492",
@@ -10872,7 +11634,11 @@
       "isComplete": false,
       "poster": "posters/tt19231492.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 81,
+      "rtUrl": "https://www.rottentomatoes.com/tv/dark_matter_2024",
+      "mcScore": 67,
+      "mcUrl": "https://www.metacritic.com/tv/dark-matter-2024/"
     },
     {
       "id": "tt0348914",
@@ -11001,7 +11767,11 @@
       "isComplete": true,
       "poster": "posters/tt0348914.jpg",
       "collection": null,
-      "top250Rank": 141
+      "top250Rank": 141,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/tv/deadwood",
+      "mcScore": 85,
+      "mcUrl": "https://www.metacritic.com/tv/deadwood/"
     },
     {
       "id": "tt21097264",
@@ -11074,7 +11844,11 @@
       "isComplete": true,
       "poster": "posters/tt21097264.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 86,
+      "rtUrl": "https://www.rottentomatoes.com/tv/east_of_eden_2026",
+      "mcScore": 80,
+      "mcUrl": "https://www.metacritic.com/tv/east-of-eden-2026/"
     },
     {
       "id": "tt8772296",
@@ -11192,7 +11966,11 @@
       "isComplete": true,
       "poster": "posters/tt8772296.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 78,
+      "rtUrl": "https://www.rottentomatoes.com/tv/euphoria",
+      "mcScore": 65,
+      "mcUrl": "https://www.metacritic.com/tv/euphoria/"
     },
     {
       "id": "tt12637874",
@@ -11290,7 +12068,11 @@
       "isComplete": true,
       "poster": "posters/tt12637874.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/tv/fallout",
+      "mcScore": 73,
+      "mcUrl": "https://www.metacritic.com/tv/fallout/"
     },
     {
       "id": "tt0944947",
@@ -11504,7 +12286,11 @@
       "isComplete": true,
       "poster": "posters/tt0944947.jpg",
       "collection": "Game of Thrones Universe",
-      "top250Rank": 13
+      "top250Rank": 13,
+      "rtScore": 89,
+      "rtUrl": "https://www.rottentomatoes.com/tv/game_of_thrones",
+      "mcScore": 86,
+      "mcUrl": "https://www.metacritic.com/tv/game-of-thrones/"
     },
     {
       "id": "tt13159924",
@@ -11603,7 +12389,11 @@
       "isComplete": true,
       "poster": "posters/tt13159924.webp",
       "collection": "The Boys Universe",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/tv/gen_v",
+      "mcScore": 73,
+      "mcUrl": "https://www.metacritic.com/tv/gen-v/"
     },
     {
       "id": "tt13918446",
@@ -11682,7 +12472,11 @@
       "isComplete": false,
       "poster": "posters/tt13918446.jpg",
       "collection": "Harry Potter",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 79,
+      "rtUrl": "https://www.rottentomatoes.com/tv/harry_potter_and_the_philosophers_stone",
+      "mcScore": 69,
+      "mcUrl": "https://www.metacritic.com/tv/harry-potter/"
     },
     {
       "id": "tt11198330",
@@ -11801,7 +12595,11 @@
       "isComplete": true,
       "poster": "posters/tt11198330.jpg",
       "collection": "Game of Thrones Universe",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 88,
+      "rtUrl": "https://www.rottentomatoes.com/tv/house_of_the_dragon",
+      "mcScore": 72,
+      "mcUrl": "https://www.metacritic.com/tv/house-of-the-dragon/"
     },
     {
       "id": "tt14586350",
@@ -11947,7 +12745,11 @@
       "isComplete": true,
       "poster": "posters/tt14586350.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 63,
+      "rtUrl": "https://www.rottentomatoes.com/tv/love_and_death",
+      "mcScore": 62,
+      "mcUrl": "https://www.metacritic.com/tv/love-death/"
     },
     {
       "id": "tt31137273",
@@ -12025,7 +12827,11 @@
       "isComplete": true,
       "poster": "posters/tt31137273.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/tv/margos_got_money_troubles",
+      "mcScore": 79,
+      "mcUrl": "https://www.metacritic.com/tv/margos-got-money-troubles/"
     },
     {
       "id": "tt5290382",
@@ -12127,7 +12933,11 @@
       "isComplete": false,
       "poster": "posters/tt5290382.webp",
       "collection": null,
-      "top250Rank": 148
+      "top250Rank": 148,
+      "rtScore": 97,
+      "rtUrl": "https://www.rottentomatoes.com/tv/mindhunter",
+      "mcScore": 80,
+      "mcUrl": "https://www.metacritic.com/tv/mindhunter/"
     },
     {
       "id": "tt6468322",
@@ -12284,7 +13094,11 @@
       "isComplete": false,
       "poster": "posters/tt6468322.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/tv/money_heist",
+      "mcScore": 80,
+      "mcUrl": "https://www.metacritic.com/tv/money-heist/"
     },
     {
       "id": "tt2707408",
@@ -12407,7 +13221,11 @@
       "isComplete": true,
       "poster": "posters/tt2707408.webp",
       "collection": null,
-      "top250Rank": 83
+      "top250Rank": 83,
+      "rtScore": 89,
+      "rtUrl": "https://www.rottentomatoes.com/tv/narcos",
+      "mcScore": 77,
+      "mcUrl": "https://www.metacritic.com/tv/narcos/"
     },
     {
       "id": "tt26933824",
@@ -12511,7 +13329,11 @@
       "isComplete": false,
       "poster": "posters/tt26933824.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 84,
+      "rtUrl": "https://www.rottentomatoes.com/tv/nobody_wants_this",
+      "mcScore": 70,
+      "mcUrl": "https://www.metacritic.com/tv/nobody-wants-this/"
     },
     {
       "id": "tt9059760",
@@ -12593,7 +13415,11 @@
       "isComplete": true,
       "poster": "posters/tt9059760.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/tv/normal_people",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/tv/normal-people/"
     },
     {
       "id": "tt33546863",
@@ -12674,7 +13500,11 @@
       "isComplete": false,
       "poster": "posters/tt33546863.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/tv/off_campus",
+      "mcScore": 71,
+      "mcUrl": "https://www.metacritic.com/tv/off-campus/"
     },
     {
       "id": "tt9892936",
@@ -12760,7 +13590,11 @@
       "isComplete": false,
       "poster": "posters/tt9892936.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/tv/one_hundred_years_of_solitude",
+      "mcScore": 80,
+      "mcUrl": "https://www.metacritic.com/tv/one-hundred-years-of-solitude/"
     },
     {
       "id": "tt3006802",
@@ -13003,7 +13837,11 @@
       "isComplete": true,
       "poster": "posters/tt3006802.webp",
       "collection": "Outlander",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/tv/outlander",
+      "mcScore": 76,
+      "mcUrl": "https://www.metacritic.com/tv/outlander-2014/"
     },
     {
       "id": "tt18332852",
@@ -13105,7 +13943,11 @@
       "isComplete": false,
       "poster": "posters/tt18332852.jpg",
       "collection": "Outlander",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/tv/outlander_blood_of_my_blood",
+      "mcScore": 71,
+      "mcUrl": "https://www.metacritic.com/tv/outlander-blood-of-my-blood/"
     },
     {
       "id": "tt2442560",
@@ -13262,7 +14104,11 @@
       "isComplete": true,
       "poster": "posters/tt2442560.jpg",
       "collection": "Peaky Blinders",
-      "top250Rank": 93
+      "top250Rank": 93,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/tv/peaky_blinders",
+      "mcScore": 77,
+      "mcUrl": "https://www.metacritic.com/tv/peaky-blinders/"
     },
     {
       "id": "tt22202452",
@@ -13342,7 +14188,11 @@
       "isComplete": true,
       "poster": "posters/tt22202452.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 99,
+      "rtUrl": "https://www.rottentomatoes.com/tv/pluribus",
+      "mcScore": 87,
+      "mcUrl": "https://www.metacritic.com/tv/pluribus/"
     },
     {
       "id": "tt33270420",
@@ -13422,7 +14272,11 @@
       "isComplete": true,
       "poster": "posters/tt33270420.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/tv/ponies",
+      "mcScore": 76,
+      "mcUrl": "https://www.metacritic.com/tv/ponies/"
     },
     {
       "id": "tt37692332",
@@ -13504,7 +14358,11 @@
       "isComplete": false,
       "poster": "posters/tt37692332.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 100,
+      "rtUrl": "https://www.rottentomatoes.com/tv/president_curtis",
+      "mcScore": 70,
+      "mcUrl": "https://www.metacritic.com/tv/president-curtis/"
     },
     {
       "id": "tt2861424",
@@ -13747,7 +14605,11 @@
       "isComplete": true,
       "poster": "posters/tt2861424.jpg",
       "collection": null,
-      "top250Rank": 22
+      "top250Rank": 22,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/tv/rick_and_morty",
+      "mcScore": 84,
+      "mcUrl": "https://www.metacritic.com/tv/rick-morty/"
     },
     {
       "id": "tt0384766",
@@ -13852,7 +14714,11 @@
       "isComplete": true,
       "poster": "posters/tt0384766.webp",
       "collection": null,
-      "top250Rank": 97
+      "top250Rank": 97,
+      "rtScore": 86,
+      "rtUrl": "https://www.rottentomatoes.com/tv/rome",
+      "mcScore": 70,
+      "mcUrl": "https://www.metacritic.com/tv/rome/"
     },
     {
       "id": "tt11280740",
@@ -13952,7 +14818,11 @@
       "isComplete": true,
       "poster": "posters/tt11280740.jpg",
       "collection": null,
-      "top250Rank": 125
+      "top250Rank": 125,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/tv/severance",
+      "mcScore": 85,
+      "mcUrl": "https://www.metacritic.com/tv/severance/"
     },
     {
       "id": "tt1586680",
@@ -14263,7 +15133,11 @@
       "isComplete": false,
       "poster": "posters/tt1586680.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 82,
+      "rtUrl": "https://www.rottentomatoes.com/tv/shameless",
+      "mcScore": 70,
+      "mcUrl": "https://www.metacritic.com/tv/shameless-us/"
     },
     {
       "id": "tt1475582",
@@ -14394,7 +15268,11 @@
       "isComplete": true,
       "poster": "posters/tt1475582.jpg",
       "collection": null,
-      "top250Rank": 23
+      "top250Rank": 23,
+      "rtScore": 78,
+      "rtUrl": "https://www.rottentomatoes.com/tv/sherlock",
+      "mcScore": 88,
+      "mcUrl": "https://www.metacritic.com/tv/sherlock/"
     },
     {
       "id": "tt2575988",
@@ -14568,7 +15446,11 @@
       "isComplete": true,
       "poster": "posters/tt2575988.webp",
       "collection": null,
-      "top250Rank": 250
+      "top250Rank": 250,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/tv/silicon_valley",
+      "mcScore": 84,
+      "mcUrl": "https://www.metacritic.com/tv/silicon-valley/"
     },
     {
       "id": "tt14688458",
@@ -14692,7 +15574,11 @@
       "isComplete": false,
       "poster": "posters/tt14688458.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/tv/silo",
+      "mcScore": 77,
+      "mcUrl": "https://www.metacritic.com/tv/silo/"
     },
     {
       "id": "tt1442449",
@@ -14816,7 +15702,11 @@
       "isComplete": true,
       "poster": "posters/tt1442449.webp",
       "collection": "Spartacus",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 64,
+      "rtUrl": "https://www.rottentomatoes.com/tv/spartacus",
+      "mcScore": 52,
+      "mcUrl": "https://www.metacritic.com/tv/spartacus-blood-and-sand/"
     },
     {
       "id": "tt39020004",
@@ -14882,7 +15772,11 @@
       "isComplete": true,
       "poster": "posters/tt39020004.jpg",
       "collection": "Spartacus",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 73,
+      "rtUrl": "https://www.rottentomatoes.com/tv/spartacus/s02",
+      "mcScore": 55,
+      "mcUrl": "https://www.metacritic.com/tv/spartacus-gods-of-the-arena/"
     },
     {
       "id": "tt29921437",
@@ -14964,7 +15858,11 @@
       "isComplete": false,
       "poster": "posters/tt29921437.webp",
       "collection": "Spartacus",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/tv/spartacus_house_of_ashur",
+      "mcScore": 75,
+      "mcUrl": "https://www.metacritic.com/tv/spartacus-house-of-ashur/"
     },
     {
       "id": "tt30460310",
@@ -15043,7 +15941,11 @@
       "isComplete": true,
       "poster": "posters/tt30460310.webp",
       "collection": "Spider-Man",
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/tv/spider_noir",
+      "mcScore": 72,
+      "mcUrl": "https://www.metacritic.com/tv/spider-noir/"
     },
     {
       "id": "tt10919420",
@@ -15156,7 +16058,11 @@
       "isComplete": true,
       "poster": "posters/tt10919420.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 85,
+      "rtUrl": "https://www.rottentomatoes.com/tv/squid_game",
+      "mcScore": 65,
+      "mcUrl": "https://www.metacritic.com/tv/squid-game/"
     },
     {
       "id": "tt7660850",
@@ -15295,7 +16201,11 @@
       "isComplete": true,
       "poster": "posters/tt7660850.jpg",
       "collection": null,
-      "top250Rank": 65
+      "top250Rank": 65,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/tv/succession",
+      "mcScore": 86,
+      "mcUrl": "https://www.metacritic.com/tv/succession/"
     },
     {
       "id": "tt10986410",
@@ -15442,7 +16352,11 @@
       "isComplete": false,
       "poster": "posters/tt10986410.jpg",
       "collection": null,
-      "top250Rank": 91
+      "top250Rank": 91,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/tv/ted_lasso",
+      "mcScore": 74,
+      "mcUrl": "https://www.metacritic.com/tv/ted-lasso/"
     },
     {
       "id": "tt1190634",
@@ -15579,7 +16493,11 @@
       "isComplete": false,
       "poster": "posters/tt1190634.webp",
       "collection": "The Boys Universe",
-      "top250Rank": 227
+      "top250Rank": 227,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_boys_2019",
+      "mcScore": 76,
+      "mcUrl": "https://www.metacritic.com/tv/the-boys/"
     },
     {
       "id": "tt31987295",
@@ -15658,7 +16576,11 @@
       "isComplete": true,
       "poster": "posters/tt31987295.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 100,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_chair_company",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/tv/the-chair-company/"
     },
     {
       "id": "tt4998350",
@@ -15775,7 +16697,11 @@
       "isComplete": true,
       "poster": "posters/tt4998350.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_deuce",
+      "mcScore": 85,
+      "mcUrl": "https://www.metacritic.com/tv/the-deuce/"
     },
     {
       "id": "tt32493765",
@@ -15844,7 +16770,11 @@
       "isComplete": true,
       "poster": "posters/tt32493765.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 100,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_dinosaurs_2026",
+      "mcScore": null,
+      "mcUrl": null
     },
     {
       "id": "tt6257970",
@@ -15941,7 +16871,11 @@
       "isComplete": true,
       "poster": "posters/tt6257970.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_end_of_the_f_ing_world",
+      "mcScore": 77,
+      "mcUrl": "https://www.metacritic.com/tv/the-end-of-the-fing-world/"
     },
     {
       "id": "tt31038430",
@@ -16022,7 +16956,11 @@
       "isComplete": false,
       "poster": "posters/tt31038430.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 83,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_hunting_wives",
+      "mcScore": 71,
+      "mcUrl": "https://www.metacritic.com/tv/the-hunting-wives/"
     },
     {
       "id": "tt3581920",
@@ -16120,7 +17058,11 @@
       "isComplete": true,
       "poster": "posters/tt3581920.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_last_of_us",
+      "mcScore": 83,
+      "mcUrl": "https://www.metacritic.com/tv/the-last-of-us/"
     },
     {
       "id": "tt2699128",
@@ -16240,7 +17182,11 @@
       "isComplete": true,
       "poster": "posters/tt2699128.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 91,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the-leftovers",
+      "mcScore": 76,
+      "mcUrl": "https://www.metacritic.com/tv/the-leftovers/"
     },
     {
       "id": "tt15435876",
@@ -16318,7 +17264,11 @@
       "isComplete": true,
       "poster": "posters/tt15435876.webp",
       "collection": null,
-      "top250Rank": 171
+      "top250Rank": 171,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_penguin",
+      "mcScore": 72,
+      "mcUrl": "https://www.metacritic.com/tv/the-penguin/"
     },
     {
       "id": "tt31938062",
@@ -16429,7 +17379,11 @@
       "isComplete": false,
       "poster": "posters/tt31938062.webp",
       "collection": null,
-      "top250Rank": 40
+      "top250Rank": 40,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_pitt",
+      "mcScore": 85,
+      "mcUrl": "https://www.metacritic.com/tv/the-pitt/"
     },
     {
       "id": "tt10048342",
@@ -16506,7 +17460,11 @@
       "isComplete": true,
       "poster": "posters/tt10048342.jpg",
       "collection": null,
-      "top250Rank": 212
+      "top250Rank": 212,
+      "rtScore": 96,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_queens_gambit",
+      "mcScore": 79,
+      "mcUrl": "https://www.metacritic.com/tv/the-queens-gambit/"
     },
     {
       "id": "tt23649128",
@@ -16590,7 +17548,11 @@
       "isComplete": false,
       "poster": "posters/tt23649128.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_studio",
+      "mcScore": 80,
+      "mcUrl": "https://www.metacritic.com/tv/the-studio/"
     },
     {
       "id": "tt13406094",
@@ -16702,7 +17664,11 @@
       "isComplete": true,
       "poster": "posters/tt13406094.jpg",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/tv/the_white_lotus",
+      "mcScore": 80,
+      "mcUrl": "https://www.metacritic.com/tv/the-white-lotus/"
     },
     {
       "id": "tt2356777",
@@ -16834,7 +17800,11 @@
       "isComplete": true,
       "poster": "posters/tt2356777.jpg",
       "collection": null,
-      "top250Rank": 49
+      "top250Rank": 49,
+      "rtScore": 78,
+      "rtUrl": "https://www.rottentomatoes.com/tv/true_detective",
+      "mcScore": 75,
+      "mcUrl": "https://www.metacritic.com/tv/true-detective/"
     },
     {
       "id": "tt33332385",
@@ -16915,7 +17885,11 @@
       "isComplete": true,
       "poster": "posters/tt33332385.webp",
       "collection": null,
-      "top250Rank": null
+      "top250Rank": null,
+      "rtScore": 98,
+      "rtUrl": "https://www.rottentomatoes.com/tv/widows_bay",
+      "mcScore": 78,
+      "mcUrl": "https://www.metacritic.com/tv/widows-bay/"
     }
   ]
 }
