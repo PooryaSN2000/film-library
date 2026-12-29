@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T12:09:40",
+  "generatedAt": "2026-12-29T17:58:00",
   "sourcePath": "Film Library",
   "stats": {
-    "movieCount": 177,
+    "movieCount": 196,
     "seriesCount": 66,
-    "totalTitles": 243,
+    "totalTitles": 262,
     "totalEpisodes": 1693,
-    "totalSizeBytes": 1540688650604,
+    "totalSizeBytes": 1591397536127,
     "totalSizeLabel": "1.4 TB",
-    "ratedCount": 242,
+    "ratedCount": 261,
     "resolutions": {
       "1080p": 176,
       "Unknown": 1
@@ -19,7 +19,7 @@
       "WEBRip": 3,
       "Unknown": 2
     },
-    "duplicateMovies": 1,
+    "duplicateMovies": 0,
     "duplicateSeriesFiles": 26,
     "completeSeriesCount": 47,
     "incompleteSeriesCount": 19,
@@ -39,10 +39,10 @@
       "The Boys Universe": 2,
       "Outlander": 2
     },
-    "top250MovieCount": 65,
+    "top250MovieCount": 76,
     "top250SeriesCount": 26,
-    "rtCount": 240,
-    "mcCount": 238
+    "rtCount": 259,
+    "mcCount": 256
   },
   "movies": [
     {
@@ -375,6 +375,60 @@
       "rtUrl": "https://www.rottentomatoes.com/m/american_beauty",
       "mcScore": 84,
       "mcUrl": "https://www.metacritic.com/movie/american-beauty/"
+    },
+    {
+      "id": "tt0120586",
+      "type": "movie",
+      "title": "American History X",
+      "folderName": "American History X 1998",
+      "year": 1998,
+      "releaseInfo": "1998",
+      "rating": 8.5,
+      "votes": 1296695,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "plot": "A neo-Nazi is released from prison a changed man and hopes to prevent his younger brother from following in his footsteps.",
+      "runtime": "119 min",
+      "director": [
+        "Tony Kaye"
+      ],
+      "writer": [
+        "David McKenna"
+      ],
+      "cast": [
+        "Edward Norton",
+        "Edward Furlong",
+        "Beverly D&apos;Angelo"
+      ],
+      "awards": "Nominated for 1 Oscar. 4 wins & 15 nominations total",
+      "released": "1998-11-20",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 2272068308,
+      "sizeLabel": "2.1 GB",
+      "path": "Movies/American History X 1998",
+      "imdbUrl": "https://www.imdb.com/title/tt0120586/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt0120586.jpg",
+      "top250Rank": 43,
+      "rtScore": 84,
+      "rtUrl": "https://www.rottentomatoes.com/m/american_history_x",
+      "mcScore": 62,
+      "mcUrl": "https://www.metacritic.com/movie/american-history-x/"
     },
     {
       "id": "tt0144084",
@@ -768,6 +822,62 @@
       "rtUrl": "https://www.rottentomatoes.com/m/aquaman_and_the_lost_kingdom",
       "mcScore": 42,
       "mcUrl": "https://www.metacritic.com/movie/aquaman-and-the-lost-kingdom/"
+    },
+    {
+      "id": "tt2543164",
+      "type": "movie",
+      "title": "Arrival",
+      "folderName": "Arrival 2016",
+      "year": 2016,
+      "releaseInfo": "2016",
+      "rating": 7.9,
+      "votes": 892071,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "plot": "Linguist Louise Banks leads a team of investigators when gigantic spaceships touch down around the world. As nations teeter on the verge of global war, Banks and her crew must find a way to communicate with the extraterrestrial vi...",
+      "runtime": "116 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "writer": [
+        "Eric Heisserer",
+        "Ted Chiang"
+      ],
+      "cast": [
+        "Amy Adams",
+        "Jeremy Renner",
+        "Forest Whitaker"
+      ],
+      "awards": "Won 1 Oscar. 73 wins & 276 nominations total",
+      "released": "2016-11-11",
+      "country": "Canada, United States",
+      "collection": null,
+      "sizeBytes": 3865956063,
+      "sizeLabel": "3.6 GB",
+      "path": "Movies/Arrival 2016",
+      "imdbUrl": "https://www.imdb.com/title/tt2543164/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "7.1 / 8CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt2543164.jpg",
+      "top250Rank": null,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/arrival_2016",
+      "mcScore": 81,
+      "mcUrl": "https://www.metacritic.com/movie/arrival/"
     },
     {
       "id": "tt30057084",
@@ -1219,6 +1329,63 @@
       "rtUrl": "https://www.rottentomatoes.com/m/black_swan_2010",
       "mcScore": 79,
       "mcUrl": "https://www.metacritic.com/movie/black-swan/"
+    },
+    {
+      "id": "tt1856101",
+      "type": "movie",
+      "title": "Blade Runner 2049",
+      "folderName": "Blade Runner 2049 2017",
+      "year": 2017,
+      "releaseInfo": "2017",
+      "rating": 8.0,
+      "votes": 783766,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery"
+      ],
+      "plot": "Young Blade Runner K's discovery of a long-buried secret leads him to track down former Blade Runner Rick Deckard, who's been missing for thirty years.",
+      "runtime": "164 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "writer": [
+        "Hampton Fancher",
+        "Michael Green",
+        "Philip K. Dick"
+      ],
+      "cast": [
+        "Harrison Ford",
+        "Ryan Gosling",
+        "Ana de Armas"
+      ],
+      "awards": "Won 2 Oscars. 101 wins & 164 nominations total",
+      "released": "2017-10-06",
+      "country": "United States, Canada, Spain",
+      "collection": null,
+      "sizeBytes": 1930211959,
+      "sizeLabel": "1.8 GB",
+      "path": "Movies/Blade Runner 2049 2017",
+      "imdbUrl": "https://www.imdb.com/title/tt1856101/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt1856101.webp",
+      "top250Rank": null,
+      "rtScore": 88,
+      "rtUrl": "https://www.rottentomatoes.com/m/blade_runner_2049",
+      "mcScore": 81,
+      "mcUrl": "https://www.metacritic.com/movie/blade-runner-2049/"
     },
     {
       "id": "tt32536315",
@@ -2059,6 +2226,63 @@
       "mcUrl": "https://www.metacritic.com/movie/dreams/"
     },
     {
+      "id": "tt1160419",
+      "type": "movie",
+      "title": "Dune",
+      "folderName": "Dune 2021",
+      "year": 2021,
+      "releaseInfo": "2021",
+      "rating": 8.0,
+      "votes": 1130160,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "plot": "Paul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. However, chaos ensues after a betrayal as forces clash to control melange, a precious resource.",
+      "runtime": "155 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "writer": [
+        "Jon Spaihts",
+        "Denis Villeneuve",
+        "Eric Roth"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Rebecca Ferguson",
+        "Zendaya"
+      ],
+      "awards": "Won 6 Oscars. 177 wins & 299 nominations total",
+      "released": "2021-10-22",
+      "country": "Canada, United States",
+      "collection": "Dune",
+      "sizeBytes": 1921296447,
+      "sizeLabel": "1.8 GB",
+      "path": "Movies/Dune 2021",
+      "imdbUrl": "https://www.imdb.com/title/tt1160419/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "7.1 / 8CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt1160419.webp",
+      "top250Rank": null,
+      "rtScore": 83,
+      "rtUrl": "https://www.rottentomatoes.com/m/dune_2021",
+      "mcScore": 74,
+      "mcUrl": "https://www.metacritic.com/movie/dune-part-one/"
+    },
+    {
       "id": "tt15239678",
       "type": "movie",
       "title": "Dune: Part Two",
@@ -2078,7 +2302,7 @@
         "Denis Villeneuve"
       ],
       "country": "United States, Canada, United Arab Emirates, Hungary, Italy, New Zealand, Jordan",
-      "collection": null,
+      "collection": "Dune",
       "sizeBytes": 1685332324,
       "sizeLabel": "1.6 GB",
       "path": "Movies/Dune Part Two 2024",
@@ -2170,6 +2394,55 @@
       "rtUrl": "https://www.rottentomatoes.com/m/eden_2024_2",
       "mcScore": 58,
       "mcUrl": "https://www.metacritic.com/movie/eden-2024/"
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "title": "En nombre de otro",
+      "folderName": "Proxies 2026",
+      "year": 2026,
+      "releaseInfo": "2026",
+      "rating": 7.5,
+      "votes": 24139,
+      "genres": [
+        "Thriller"
+      ],
+      "plot": "",
+      "runtime": "126 min",
+      "director": [
+        "Oriol Paulo"
+      ],
+      "writer": [],
+      "cast": [
+        "Josep Maria Alejandre",
+        "Mario Casas",
+        "Eduard Fernández"
+      ],
+      "country": "Spain",
+      "collection": null,
+      "sizeBytes": 2128280879,
+      "sizeLabel": "2.0 GB",
+      "path": "Movies/Proxies 2026",
+      "imdbUrl": "https://www.imdb.com/title/tt38973703/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "WEB-DL",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p WEB-DL"
+      },
+      "poster": "posters/tt38973703.jpg",
+      "top250Rank": null,
+      "rtScore": 80,
+      "rtUrl": "https://www.rottentomatoes.com/m/proxies",
+      "mcScore": null,
+      "mcUrl": null
     },
     {
       "id": "tt0338013",
@@ -3750,6 +4023,63 @@
       "mcUrl": "https://www.metacritic.com/movie/heart-of-the-beast/"
     },
     {
+      "id": "tt0113277",
+      "type": "movie",
+      "title": "Heat",
+      "folderName": "Heat 1995",
+      "year": 1995,
+      "releaseInfo": "1995",
+      "rating": 8.3,
+      "votes": 829513,
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "plot": "A group of high-end professional thieves start to feel the heat from the LAPD when they unknowingly leave a verbal clue at their latest heist.",
+      "runtime": "170 min",
+      "director": [
+        "Michael Mann"
+      ],
+      "writer": [
+        "Michael Mann"
+      ],
+      "cast": [
+        "Al Pacino",
+        "Robert De Niro",
+        "Val Kilmer"
+      ],
+      "awards": "15 nominations total",
+      "released": "1995-12-15",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 2844539141,
+      "sizeLabel": "2.6 GB",
+      "path": "Movies/Heat 1995",
+      "imdbUrl": "https://www.imdb.com/title/tt0113277/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [
+          "Remastered"
+        ],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt0113277.webp",
+      "top250Rank": 103,
+      "rtScore": 84,
+      "rtUrl": "https://www.rottentomatoes.com/m/heat_1995",
+      "mcScore": 76,
+      "mcUrl": "https://www.metacritic.com/movie/heat/"
+    },
+    {
       "id": "tt20215968",
       "type": "movie",
       "title": "Hit Man",
@@ -4137,6 +4467,62 @@
       "rtUrl": "https://www.rottentomatoes.com/m/inception",
       "mcScore": 74,
       "mcUrl": "https://www.metacritic.com/movie/inception/"
+    },
+    {
+      "id": "tt0361748",
+      "type": "movie",
+      "title": "Inglourious Basterds",
+      "folderName": "Inglourious Basterds 2009",
+      "year": 2009,
+      "releaseInfo": "2009",
+      "rating": 8.4,
+      "votes": 1838007,
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "plot": "In Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same.",
+      "runtime": "153 min",
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "writer": [
+        "Quentin Tarantino"
+      ],
+      "cast": [
+        "Brad Pitt",
+        "Diane Kruger",
+        "Eli Roth"
+      ],
+      "awards": "Won 1 Oscar. 134 wins & 173 nominations total",
+      "released": "2009-08-21",
+      "country": "United States, Germany",
+      "collection": null,
+      "sizeBytes": 2104296498,
+      "sizeLabel": "2.0 GB",
+      "path": "Movies/Inglourious Basterds 2009",
+      "imdbUrl": "https://www.imdb.com/title/tt0361748/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [
+          "UHD"
+        ],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt0361748.jpg",
+      "top250Rank": 67,
+      "rtScore": 89,
+      "rtUrl": "https://www.rottentomatoes.com/m/inglourious_basterds",
+      "mcScore": 69,
+      "mcUrl": "https://www.metacritic.com/movie/inglourious-basterds/"
     },
     {
       "id": "tt0278504",
@@ -4868,6 +5254,120 @@
       "mcUrl": "https://www.metacritic.com/movie/mayday-2026/"
     },
     {
+      "id": "tt0209144",
+      "type": "movie",
+      "title": "Memento",
+      "folderName": "Memento 2000",
+      "year": 2000,
+      "releaseInfo": "2001",
+      "rating": 8.4,
+      "votes": 1472510,
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "plot": "A former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife's murderer.",
+      "runtime": "113 min",
+      "director": [
+        "Christopher Nolan"
+      ],
+      "writer": [
+        "Christopher Nolan",
+        "Jonathan Nolan"
+      ],
+      "cast": [
+        "Guy Pearce",
+        "Carrie-Anne Moss",
+        "Joe Pantoliano"
+      ],
+      "awards": "Nominated for 2 Oscars. 57 wins & 59 nominations total",
+      "released": "2001-05-25",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 2686843462,
+      "sizeLabel": "2.5 GB",
+      "path": "Movies/Memento 2000",
+      "imdbUrl": "https://www.imdb.com/title/tt0209144/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [
+          "Remastered"
+        ],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt0209144.webp",
+      "top250Rank": 59,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/memento",
+      "mcScore": 83,
+      "mcUrl": "https://www.metacritic.com/movie/memento/"
+    },
+    {
+      "id": "tt0353969",
+      "type": "movie",
+      "title": "Memories of Murder",
+      "folderName": "Memories of Murder 2003",
+      "year": 2003,
+      "releaseInfo": "2003",
+      "rating": 8.1,
+      "votes": 281115,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "plot": "In a small Korean province in 1986, two detectives struggle with the case of multiple young women being found raped and murdered by an unknown culprit.",
+      "runtime": "131 min",
+      "director": [
+        "Bong Joon Ho"
+      ],
+      "writer": [
+        "Bong Joon Ho",
+        "Kwang-rim Kim",
+        "Sung-bo Shim"
+      ],
+      "cast": [
+        "Song Kang-ho",
+        "Kim Sang-kyung",
+        "Kim Roe-ha"
+      ],
+      "awards": "34 wins & 13 nominations total",
+      "released": "2003-05-02",
+      "country": "South Korea",
+      "collection": null,
+      "sizeBytes": 3440063054,
+      "sizeLabel": "3.2 GB",
+      "path": "Movies/Memories of Murder 2003",
+      "imdbUrl": "https://www.imdb.com/title/tt0353969/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt0353969.webp",
+      "top250Rank": 198,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/memories_of_murder_2003",
+      "mcScore": 82,
+      "mcUrl": "https://www.metacritic.com/movie/memories-of-murder/"
+    },
+    {
       "id": "tt11378946",
       "type": "movie",
       "title": "Michael",
@@ -5092,6 +5592,119 @@
       "rtUrl": "https://www.rottentomatoes.com/m/mr_nobody",
       "mcScore": 63,
       "mcUrl": "https://www.metacritic.com/movie/mr-nobody/"
+    },
+    {
+      "id": "tt2872718",
+      "type": "movie",
+      "title": "Nightcrawler",
+      "folderName": "Nightcrawler 2014",
+      "year": 2014,
+      "releaseInfo": "2014",
+      "rating": 7.8,
+      "votes": 690435,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "plot": "A petty thief desperate for work muscles into the world of crime journalism and becomes the star of his own story as he blurs the line between observer and participant.",
+      "runtime": "118 min",
+      "director": [
+        "Dan Gilroy"
+      ],
+      "writer": [
+        "Dan Gilroy"
+      ],
+      "cast": [
+        "Jake Gyllenhaal",
+        "Rene Russo",
+        "Bill Paxton"
+      ],
+      "awards": "Nominated for 1 Oscar. 46 wins & 126 nominations total",
+      "released": "2014-10-31",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 1720463633,
+      "sizeLabel": "1.6 GB",
+      "path": "Movies/Nightcrawler 2014",
+      "imdbUrl": "https://www.imdb.com/title/tt2872718/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt2872718.jpg",
+      "top250Rank": null,
+      "rtScore": 95,
+      "rtUrl": "https://www.rottentomatoes.com/m/nightcrawler",
+      "mcScore": 76,
+      "mcUrl": "https://www.metacritic.com/movie/nightcrawler/"
+    },
+    {
+      "id": "tt0477348",
+      "type": "movie",
+      "title": "No Country for Old Men",
+      "folderName": "No Country for Old Men 2007",
+      "year": 2007,
+      "releaseInfo": "2007",
+      "rating": 8.2,
+      "votes": 1228464,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "plot": "Violence and mayhem ensue after a hunter stumbles upon the aftermath of a drug deal gone wrong and over two million dollars in cash near the Rio Grande.",
+      "runtime": "122 min",
+      "director": [
+        "Ethan Coen",
+        "Joel Coen"
+      ],
+      "writer": [
+        "Joel Coen",
+        "Ethan Coen",
+        "Cormac McCarthy"
+      ],
+      "cast": [
+        "Tommy Lee Jones",
+        "Javier Bardem",
+        "Josh Brolin"
+      ],
+      "awards": "Won 4 Oscars. 165 wins & 139 nominations total",
+      "released": "2007-11-21",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 2814484450,
+      "sizeLabel": "2.6 GB",
+      "path": "Movies/No Country for Old Men 2007",
+      "imdbUrl": "https://www.imdb.com/title/tt0477348/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt0477348.webp",
+      "top250Rank": 152,
+      "rtScore": 93,
+      "rtUrl": "https://www.rottentomatoes.com/m/no_country_for_old_men",
+      "mcScore": 92,
+      "mcUrl": "https://www.metacritic.com/movie/no-country-for-old-men/"
     },
     {
       "id": "tt15671028",
@@ -5870,6 +6483,61 @@
       "rtUrl": "https://www.rottentomatoes.com/m/predator_badlands",
       "mcScore": 71,
       "mcUrl": "https://www.metacritic.com/movie/predator-badlands/"
+    },
+    {
+      "id": "tt1392214",
+      "type": "movie",
+      "title": "Prisoners",
+      "folderName": "Prisoners 2013",
+      "year": 2013,
+      "releaseInfo": "2013",
+      "rating": 8.2,
+      "votes": 976546,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "plot": "A desperate father takes the law into his own hands after police fail to find two kidnapped girls.",
+      "runtime": "153 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "writer": [
+        "Aaron Guzikowski"
+      ],
+      "cast": [
+        "Hugh Jackman",
+        "Jake Gyllenhaal",
+        "Viola Davis"
+      ],
+      "awards": "Nominated for 1 Oscar. 10 wins & 38 nominations total",
+      "released": "2013-09-20",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 2558538089,
+      "sizeLabel": "2.4 GB",
+      "path": "Movies/Prisoners 2013",
+      "imdbUrl": "https://www.imdb.com/title/tt1392214/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt1392214.webp",
+      "top250Rank": 150,
+      "rtScore": 82,
+      "rtUrl": "https://www.rottentomatoes.com/m/prisoners_2013",
+      "mcScore": 70,
+      "mcUrl": "https://www.metacritic.com/movie/prisoners/"
     },
     {
       "id": "tt12042730",
@@ -6821,6 +7489,62 @@
       "mcUrl": "https://www.metacritic.com/movie/splitsville/"
     },
     {
+      "id": "tt0075314",
+      "type": "movie",
+      "title": "Taxi Driver",
+      "folderName": "Taxi Driver 1976",
+      "year": 1976,
+      "releaseInfo": "1976",
+      "rating": 8.2,
+      "votes": 1052798,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "plot": "A mentally unstable veteran works as a nighttime taxi driver in New York City, where the perceived decadence and sleaze fuels his urge for violent action.",
+      "runtime": "114 min",
+      "director": [
+        "Martin Scorsese"
+      ],
+      "writer": [
+        "Paul Schrader"
+      ],
+      "cast": [
+        "Robert De Niro",
+        "Jodie Foster",
+        "Cybill Shepherd"
+      ],
+      "awards": "Nominated for 4 Oscars. 22 wins & 21 nominations total",
+      "released": "1976-02-09",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 2902650210,
+      "sizeLabel": "2.7 GB",
+      "path": "Movies/Taxi Driver 1976",
+      "imdbUrl": "https://www.imdb.com/title/tt0075314/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [
+          "Remastered"
+        ],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt0075314.jpg",
+      "top250Rank": 144,
+      "rtScore": 89,
+      "rtUrl": "https://www.rottentomatoes.com/m/taxi_driver",
+      "mcScore": 94,
+      "mcUrl": "https://www.metacritic.com/movie/taxi-driver-1976/"
+    },
+    {
       "id": "tt31723358",
       "type": "movie",
       "title": "Tell Me What You Want",
@@ -7426,6 +8150,61 @@
       "mcUrl": "https://www.metacritic.com/movie/the-father/"
     },
     {
+      "id": "tt36408401",
+      "type": "movie",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "folderName": "The Further Mis-Adventures of Cliff Booth 2026",
+      "year": 2026,
+      "releaseInfo": "2026",
+      "rating": 7.4,
+      "votes": 25634,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "plot": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
+      "runtime": "143 min",
+      "director": [
+        "David Fincher"
+      ],
+      "writer": [
+        "Quentin Tarantino"
+      ],
+      "cast": [
+        "Brad Pitt",
+        "Elizabeth Debicki",
+        "Scott Caan"
+      ],
+      "awards": "2 wins & 5 nominations total",
+      "released": "2026-12-23",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 2275985352,
+      "sizeLabel": "2.1 GB",
+      "path": "Movies/The Further Mis-Adventures of Cliff Booth 2026",
+      "imdbUrl": "https://www.imdb.com/title/tt36408401/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "WEB-DL",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p WEB-DL"
+      },
+      "poster": "posters/tt36408401.jpg",
+      "top250Rank": null,
+      "rtScore": 78,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_further_mis-adventures_of_cliff_booth",
+      "mcScore": 68,
+      "mcUrl": "https://www.metacritic.com/movie/the-further-mis-adventures-of-cliff-booth/"
+    },
+    {
       "id": "tt0119174",
       "type": "movie",
       "title": "The Game",
@@ -7878,6 +8657,63 @@
       "mcUrl": "https://www.metacritic.com/movie/the-housemaid-2025/"
     },
     {
+      "id": "tt32558705",
+      "type": "movie",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "folderName": "The Hunger Games Sunrise on the Reaping 2026",
+      "year": 2026,
+      "releaseInfo": "2026",
+      "rating": 7.4,
+      "votes": 75718,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "plot": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "runtime": "159 min",
+      "director": [
+        "Francis Lawrence"
+      ],
+      "writer": [
+        "Billy Ray",
+        "Michael Lesslie",
+        "Suzanne Collins"
+      ],
+      "cast": [
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Ralph Fiennes"
+      ],
+      "awards": "1 win & 3 nominations total",
+      "released": "2026-11-20",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 3101340668,
+      "sizeLabel": "2.9 GB",
+      "path": "Movies/The Hunger Games Sunrise on the Reaping 2026",
+      "imdbUrl": "https://www.imdb.com/title/tt32558705/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "WEB-DL",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p WEB-DL"
+      },
+      "poster": "posters/tt32558705.webp",
+      "top250Rank": null,
+      "rtScore": 66,
+      "rtUrl": "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping",
+      "mcScore": 55,
+      "mcUrl": "https://www.metacritic.com/movie/the-hunger-games-sunrise-on-the-reaping/"
+    },
+    {
       "id": "tt14173636",
       "type": "movie",
       "title": "The Invite",
@@ -7902,9 +8738,7 @@
       "sizeLabel": "1.3 GB",
       "path": "Movies/The Invite 2026",
       "imdbUrl": "https://www.imdb.com/title/tt14173636/",
-      "duplicatePaths": [
-        "Movies/The Invite 2026 (duplicate file in Movies root)"
-      ],
+      "duplicatePaths": [],
       "quality": {
         "resolution": "1080p",
         "source": "WEB-DL",
@@ -9066,6 +9900,68 @@
       "mcUrl": "https://www.metacritic.com/movie/the-truman-show/"
     },
     {
+      "id": "tt0114814",
+      "type": "movie",
+      "title": "The Usual Suspects",
+      "folderName": "The Usual Suspects 1995",
+      "year": 1995,
+      "releaseInfo": "1995",
+      "rating": 8.5,
+      "votes": 1266921,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "plot": "The sole survivor of a pier shoot-out tells the story of how a notorious criminal influenced the events that began with five criminals meeting in a seemingly random police lineup.",
+      "runtime": "106 min",
+      "director": [
+        "Bryan Singer"
+      ],
+      "writer": [
+        "Christopher McQuarrie"
+      ],
+      "cast": [
+        "Kevin Spacey",
+        "Gabriel Byrne",
+        "Chazz Palminteri"
+      ],
+      "awards": "Won 2 Oscars. 37 wins & 17 nominations total",
+      "released": "1995-08-16",
+      "country": "United States, Germany",
+      "collection": null,
+      "sizeBytes": 3083023597,
+      "sizeLabel": "2.9 GB",
+      "path": "Movies/The Usual Suspects 1995",
+      "imdbUrl": "https://www.imdb.com/title/tt0114814/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "",
+        "hdr": [
+          "DV",
+          "HDR"
+        ],
+        "audio": "5.1 / 6CH",
+        "editions": [
+          "UHD",
+          "HDR",
+          "DV"
+        ],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt0114814.webp",
+      "top250Rank": 49,
+      "rtScore": 86,
+      "rtUrl": "https://www.rottentomatoes.com/m/usual_suspects",
+      "mcScore": 76,
+      "mcUrl": "https://www.metacritic.com/movie/the-usual-suspects/"
+    },
+    {
       "id": "tt11235772",
       "type": "movie",
       "title": "The Voyeurs",
@@ -9231,6 +10127,60 @@
       "rtUrl": "https://www.rottentomatoes.com/m/the_zone_of_interest",
       "mcScore": 92,
       "mcUrl": "https://www.metacritic.com/movie/the-zone-of-interest/"
+    },
+    {
+      "id": "tt0469494",
+      "type": "movie",
+      "title": "There Will Be Blood",
+      "folderName": "There Will Be Blood 2007",
+      "year": 2007,
+      "releaseInfo": "2008",
+      "rating": 8.2,
+      "votes": 726925,
+      "genres": [
+        "Drama"
+      ],
+      "plot": "A story of family, religion, hatred, oil and madness, focusing on a turn-of-the-century prospector in the early days of the business.",
+      "runtime": "158 min",
+      "director": [
+        "Paul Thomas Anderson"
+      ],
+      "writer": [
+        "Paul Thomas Anderson",
+        "Upton Sinclair"
+      ],
+      "cast": [
+        "Daniel Day-Lewis",
+        "Paul Dano",
+        "Ciarán Hinds"
+      ],
+      "awards": "Won 2 Oscars. 114 wins & 138 nominations total",
+      "released": "2008-01-25",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 2735886590,
+      "sizeLabel": "2.5 GB",
+      "path": "Movies/There Will Be Blood 2007",
+      "imdbUrl": "https://www.imdb.com/title/tt0469494/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt0469494.jpg",
+      "top250Rank": 140,
+      "rtScore": 92,
+      "rtUrl": "https://www.rottentomatoes.com/m/there_will_be_blood",
+      "mcScore": 93,
+      "mcUrl": "https://www.metacritic.com/movie/there-will-be-blood/"
     },
     {
       "id": "tt33095251",
@@ -9622,6 +10572,60 @@
       "mcUrl": "https://www.metacritic.com/movie/we-live-in-time/"
     },
     {
+      "id": "tt2582802",
+      "type": "movie",
+      "title": "Whiplash",
+      "folderName": "Whiplash 2014",
+      "year": 2014,
+      "releaseInfo": "2014",
+      "rating": 8.5,
+      "votes": 1199708,
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "plot": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential.",
+      "runtime": "107 min",
+      "director": [
+        "Damien Chazelle"
+      ],
+      "writer": [
+        "Damien Chazelle"
+      ],
+      "cast": [
+        "Miles Teller",
+        "J.K. Simmons",
+        "Melissa Benoist"
+      ],
+      "awards": "Won 3 Oscars. 100 wins & 144 nominations total",
+      "released": "2014-10-15",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 3606777688,
+      "sizeLabel": "3.4 GB",
+      "path": "Movies/Whiplash 2014",
+      "imdbUrl": "https://www.imdb.com/title/tt2582802/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "7.1 / 8CH",
+        "editions": [],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt2582802.webp",
+      "top250Rank": 41,
+      "rtScore": 94,
+      "rtUrl": "https://www.rottentomatoes.com/m/whiplash_2014",
+      "mcScore": 89,
+      "mcUrl": "https://www.metacritic.com/movie/whiplash/"
+    },
+    {
       "id": "tt3011894",
       "type": "movie",
       "title": "Wild Tales",
@@ -9895,6 +10899,64 @@
       "rtUrl": "https://www.rottentomatoes.com/m/your_name_2017",
       "mcScore": 81,
       "mcUrl": "https://www.metacritic.com/movie/your-name/"
+    },
+    {
+      "id": "tt0443706",
+      "type": "movie",
+      "title": "Zodiac",
+      "folderName": "Zodiac 2007",
+      "year": 2007,
+      "releaseInfo": "2007",
+      "rating": 7.7,
+      "votes": 702271,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "plot": "Between 1968 and 1983, a San Francisco cartoonist becomes an amateur detective obsessed with tracking down the Zodiac Killer, an unidentified individual who terrorizes Northern California with a killing spree.",
+      "runtime": "157 min",
+      "director": [
+        "David Fincher"
+      ],
+      "writer": [
+        "James Vanderbilt",
+        "Robert Graysmith"
+      ],
+      "cast": [
+        "Jake Gyllenhaal",
+        "Robert Downey Jr.",
+        "Mark Ruffalo"
+      ],
+      "awards": "3 wins & 71 nominations total",
+      "released": "2007-03-02",
+      "country": "United States",
+      "collection": null,
+      "sizeBytes": 2716179435,
+      "sizeLabel": "2.5 GB",
+      "path": "Movies/Zodiac 2007",
+      "imdbUrl": "https://www.imdb.com/title/tt0443706/",
+      "duplicatePaths": [],
+      "quality": {
+        "resolution": "1080p",
+        "source": "BluRay",
+        "codec": "x265",
+        "bitDepth": "10bit",
+        "hdr": [],
+        "audio": "5.1 / 6CH",
+        "editions": [
+          "Director's Cut"
+        ],
+        "subs": "SoftSub",
+        "container": "MKV",
+        "qualityLabel": "1080p BluRay"
+      },
+      "poster": "posters/tt0443706.webp",
+      "top250Rank": null,
+      "rtScore": 90,
+      "rtUrl": "https://www.rottentomatoes.com/m/zodiac",
+      "mcScore": 79,
+      "mcUrl": "https://www.metacritic.com/movie/zodiac/"
     },
     {
       "id": "tt26443597",
